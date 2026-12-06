@@ -155,7 +155,7 @@
       <h1>Mix Ready — <span>từ multitrack đến Project</span> sẵn sàng chỉ trong 10 giây</h1>
       <p class="lead">Nhận file multitrack từ khách, việc đầu tiên luôn là ngồi xóa track trống, đổi tên, sắp xếp và routing từng track vào Bus, tô màu… Mix Ready làm hết những việc đó tự động, để bạn vào mix ngay khi mở DAW.</p>
       <div class="meta">
-        <span class="chip">v1.9.18</span>
+        <span class="chip">v2.0.0</span>
         <span class="chip">macOS: Apple Silicon &amp; Intel</span>
         <span class="chip">Windows 10/11</span>
         <span class="chip">7 DAW</span>
@@ -222,7 +222,8 @@
       <div class="feat"><div class="ic">🎨</div><h3>Bus &amp; màu sắc</h3><p>12 nhóm Bus với preset màu sẵn, chỉnh theo thói quen phòng thu của bạn.</p></div>
       <div class="feat"><div class="ic">🎛</div><h3>Xuất cho 7 DAW</h3><p>Tạo project trực tiếp hoặc thư mục WAV sắp sẵn để kéo thả vào DAW.</p></div>
       <div class="feat"><div class="ic">🔒</div><h3>An toàn file gốc</h3><p>Xử lý 100% trên máy, không upload, không chỉnh sửa file gốc của bạn.</p></div>
-      <div class="feat feat-new"><div class="ic">🎚</div><h3>Phát hiện mono giả (False-Mono)<span class="new">Mới · v1.9.12</span></h3><p>Nhiều file vocal, bass, guitar được xuất nhầm thành stereo dù 2 kênh L/R giống hệt nhau, làm session nặng gấp đôi và dễ pan sai. Mix Ready tự nhận ra các file này, báo cho bạn biết và gộp lại thành WAV mono 1 kênh, giữ nguyên sample rate và bit depth, rồi đặt vào track mono trong DAW.</p></div>
+      <div class="feat feat-new"><div class="ic">📊</div><h3>Auto Gain Stage<span class="new">Mới · v2.0</span></h3><p>Tự đo từng track rồi chỉnh mức về chuẩn −18 dBFS RMS (tương đương 0 VU), đỉnh không quá −6 dBFS, riêng bộ Drum canh đỉnh −10 dBFS. Plugin analog chạy đúng "điểm ngọt", mix có sẵn headroom ngay từ đầu. File gốc không bị sửa.</p></div>
+      <div class="feat"><div class="ic">🎚</div><h3>Phát hiện mono giả (False-Mono)</h3><p>Nhiều file vocal, bass, guitar được xuất nhầm thành stereo dù 2 kênh L/R giống hệt nhau, làm session nặng gấp đôi và dễ pan sai. Mix Ready tự nhận ra các file này, báo cho bạn biết và gộp lại thành WAV mono 1 kênh, giữ nguyên sample rate và bit depth, rồi đặt vào track mono trong DAW.</p></div>
     </div>
   </div>
 </section>
@@ -233,6 +234,15 @@
     <span class="eyebrow">Có gì mới</span>
     <h2>Những gì đã thay đổi</h2>
     <div class="changes">
+      <div class="change">
+        <span class="ver">v2.0.0</span>
+        <h3>Mix Ready 2.0: Auto Gain Stage</h3>
+        <ul>
+          <li><strong>Auto Gain Stage</strong>: tự chỉnh mức từng track về −18 dBFS RMS (đỉnh tối đa −6 dBFS, bộ Drum đỉnh −10 dBFS). Số dB chỉnh hiện ngay cạnh từng track, bấm ⓘ để xem giải thích. File đã chỉnh mức được ghi mới vào thư mục xuất, file gốc giữ nguyên.</li>
+          <li>Auto Routing mặc định tắt; Tự mở DAW sau khi tạo mặc định bật.</li>
+          <li>Giao diện tiếng Anh được dịch đầy đủ; sửa icon Light/Dark bị ngược.</li>
+        </ul>
+      </div>
       <div class="change">
         <span class="ver">v1.9.18</span>
         <h3>Project Ableton Live mở ổn định hơn</h3>
