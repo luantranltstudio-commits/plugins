@@ -473,17 +473,34 @@
       r=document.getElementById('promo-vol'), lbl=document.getElementById('promo-vol-val');
   if(!v||!b) return;
   v.volume=0.2;   // mặc định 20%
-  var p=v.play(); if(p&&p.catch) p.catch(function(){});   // trình duyệt chặn thì vẫn còn poster
+  var userSet=false;   // người xem đã tự bấm nút / kéo âm lượng
   function show(){
     b.textContent=v.muted?'🔇 Bật tiếng':'🔊 Tắt tiếng';
     b.setAttribute('aria-pressed',String(!v.muted));
   }
+  // Mặc định bật tiếng 20%. Trình duyệt chặn tự phát có tiếng khi khách chưa bấm gì,
+  // nên nếu bị chặn: chạy tắt tiếng, rồi tự bật tiếng ở lần bấm/chạm đầu tiên trên trang.
+  function unlock(e){
+    ['pointerdown','keydown','touchend'].forEach(function(t){ document.removeEventListener(t,unlock,true); });
+    if(userSet||(e&&(e.target===b||e.target===r))) return;   // bấm đúng nút âm thanh thì để nút tự xử lý
+    v.muted=false; v.play().catch(function(){ v.muted=true; }); show();
+  }
+  v.muted=false;
+  var p=v.play();
+  if(p&&p.catch) p.catch(function(){
+    v.muted=true; v.play().catch(function(){});   // trình duyệt chặn thì vẫn còn poster
+    show();
+    ['pointerdown','keydown','touchend'].forEach(function(t){ document.addEventListener(t,unlock,true); });
+  });
+  show();
   b.addEventListener('click',function(){
+    userSet=true;
     v.muted=!v.muted;
     if(!v.muted){ if(v.ended||v.currentTime>v.duration-1) v.currentTime=0; v.play(); }
     show();
   });
   if(r) r.addEventListener('input',function(){
+    userSet=true;
     v.volume=r.value/100;
     lbl.textContent=r.value+'%';
     if(v.muted&&r.value>0){ v.muted=false; v.play(); show(); }   // kéo âm lượng là tự bật tiếng
