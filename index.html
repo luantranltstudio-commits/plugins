@@ -59,7 +59,7 @@
   .feat-new{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:start;border-color:rgba(223,49,49,.45);background:linear-gradient(135deg,rgba(223,49,49,.10),var(--card) 55%)}
   .feat-new .ic{grid-row:span 2;margin:0}
   .feat-new h3{margin:0}
-  .changes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+  .changes{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px;max-width:760px}
   .change{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
   .change .ver{display:inline-block;font-size:13px;font-weight:800;color:var(--red2);letter-spacing:.08em;margin-bottom:8px}
   .change ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:15px}
@@ -98,9 +98,9 @@
 
   /* faq */
   details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:12px}
-  summary{cursor:pointer;font-weight:700;list-style:none}
+  summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
   summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";float:right;color:var(--red2);font-size:20px;line-height:1}
+  summary::after{content:"+";flex:none;color:var(--red2);font-size:20px;line-height:1}
   details[open] summary::after{content:"–"}
   details p{color:var(--muted);margin:10px 0 0}
 
@@ -122,7 +122,10 @@
     .grid3,.compare{grid-template-columns:1fr}
     section{padding:52px 0}
     .hero{padding:48px 0 28px}
+    .meta{gap:6px}
+    .chip{padding:5px 10px;font-size:12px}
     th:nth-child(3),td:nth-child(3){display:none}
+    details{padding:14px 16px}
   }
 
   /* video promo đầu trang: tự chạy (tắt tiếng), bấm nút để bật tiếng */
@@ -158,7 +161,6 @@
         <span class="chip">v2.0.1</span>
         <span class="chip">macOS: Apple Silicon &amp; Intel</span>
         <span class="chip">Windows 10/11</span>
-        <span class="chip">7 DAW</span>
         <span class="chip">Xử lý 100% trên máy</span>
         <span class="chip">Tiếng Việt / English</span>
       </div>
@@ -241,55 +243,6 @@
           <li>Dark/Light tự theo giao diện của máy; bấm đổi thì app nhớ lựa chọn của bạn.</li>
           <li>Số dB của Auto Gain Stage nằm ở cột riêng, không đè lên ô chọn bus. Ô tick to hơn, dễ bấm hơn.</li>
           <li>Tên app tự xuống hàng khi cửa sổ hẹp; nút Uninstall dời xuống góc dưới trang chủ.</li>
-        </ul>
-      </div>
-      <div class="change">
-        <span class="ver">v2.0.0</span>
-        <h3>Mix Ready 2.0: Auto Gain Stage</h3>
-        <ul>
-          <li><strong>Auto Gain Stage</strong>: tự chỉnh mức từng track về −18 dBFS RMS (đỉnh tối đa −6 dBFS, bộ Drum đỉnh −10 dBFS). Số dB chỉnh hiện ngay cạnh từng track, bấm ⓘ để xem giải thích. File đã chỉnh mức được ghi mới vào thư mục xuất, file gốc giữ nguyên.</li>
-          <li>Auto Routing mặc định tắt; Tự mở DAW sau khi tạo mặc định bật.</li>
-          <li>Giao diện tiếng Anh được dịch đầy đủ; sửa icon Light/Dark bị ngược.</li>
-        </ul>
-      </div>
-      <div class="change">
-        <span class="ver">v1.9.18</span>
-        <h3>Project Ableton Live mở ổn định hơn</h3>
-        <ul>
-          <li>Sửa lỗi Ableton Live 11 bị tắt đột ngột (“A serious program error”) khi mở project do Mix Ready tạo.</li>
-          <li>File <strong>.als</strong> giờ được dựng theo đúng cấu trúc của một project Live 11 thật: đủ Group lồng nhau, màu, routing.</li>
-        </ul>
-      </div>
-      <div class="change">
-        <span class="ver">v1.9.17</span>
-        <h3>Sửa lỗi mở project Ableton Live</h3>
-        <ul>
-          <li>Ableton Live 11 báo file <strong>.als</strong> bị hỏng (“Empty warp marker array”) và không mở được. Đã sửa: project Ableton giờ mở bình thường.</li>
-          <li>Đang dùng 1.9.16 thì chỉ cần mở app và bấm <strong>“Cập nhật ngay”</strong>.</li>
-        </ul>
-      </div>
-      <div class="change">
-        <span class="ver">v1.9.16</span>
-        <h3>Tự cập nhật trong app</h3>
-        <ul>
-          <li>Mỗi khi có bản mới, Mix Ready tự báo ngay lúc mở app, kèm ghi chú những gì thay đổi.</li>
-          <li>Bấm <strong>“Cập nhật ngay”</strong> là app tự tải, tự cài và mở lại. Không cần vào web tải file nữa.</li>
-          <li>Bản cập nhật có chữ ký số, app chỉ cài bản chính chủ từ Luân Trần Audio.</li>
-        </ul>
-      </div>
-      <div class="change">
-        <span class="ver">v1.9.15</span>
-        <h3>Nút “Cộng đồng” ngay trong app</h3>
-        <ul>
-          <li>Vào thẳng <strong>Nhóm Tự học Mix Master VN</strong> (36.300+ thành viên) và <strong>nhóm chat Messenger</strong> nơi Luân chia sẻ kiến thức &amp; tin tức về Mixing.</li>
-        </ul>
-      </div>
-      <div class="change">
-        <span class="ver">v1.9.12</span>
-        <h3>Phát hiện file mono giả (False-Mono)</h3>
-        <ul>
-          <li>Tự nhận ra file stereo có 2 kênh L/R giống hệt nhau và báo cho bạn.</li>
-          <li>Chọn <strong>Sum Mono</strong> để gộp thành WAV mono 1 kênh và đặt vào track mono, hoặc <strong>Giữ Stereo</strong>. File gốc không bị sửa.</li>
         </ul>
       </div>
     </div>
@@ -464,12 +417,12 @@
   <div class="wrap">
     <span class="eyebrow">Câu hỏi thường gặp</span>
     <h2>FAQ</h2>
-    <details><summary>Mix Ready có miễn phí không?</summary><p>Có. Mix Ready hoàn toàn miễn phí. Nếu app giúp ích, bạn có thể mời Luân ly cafe qua mã QR trong nút <strong>♥ Cộng đồng</strong>.</p></details>
-    <details><summary>“Mono giả” là gì, có nên sum về mono không?</summary><p>Là file stereo nhưng 2 kênh trái, phải giống hệt nhau, thường do DAW hoặc người gửi xuất nhầm từ track mono. Sum về mono giúp session nhẹ hơn, pan và xử lý chính xác hơn mà âm thanh không đổi. Nếu bạn chủ ý muốn giữ stereo (ví dụ để chèn hiệu ứng stereo ngay trên track), chỉ cần chọn Giữ Stereo.</p></details>
-    <details><summary>App có chạy trên Windows không?</summary><p>Có. Mix Ready có bản Windows (Windows 10/11, 64-bit) và bản macOS (Apple Silicon và Intel). Chọn đúng nút tải ở đầu trang.</p></details>
-    <details><summary>App có sửa hay upload file của tôi không?</summary><p>Không. Mọi xử lý diễn ra trên máy của bạn, file gốc được giữ nguyên. App tạo bản xuất mới trong thư mục bạn chọn.</p></details>
-    <details><summary>macOS báo “không thể mở vì không xác định nhà phát triển”?</summary><p>Vào System Settings › Privacy &amp; Security, kéo xuống mục Security và bấm Open Anyway. Chỉ cần làm một lần.</p></details>
-    <details><summary>Gặp lỗi hoặc muốn góp ý tính năng?</summary><p>Bấm nút ZALO ngay trong app, nhắn trực tiếp cho Luân qua Zalo bên dưới, hoặc vào nhóm chat Messenger trong nút <strong>♥ Cộng đồng</strong>.</p></details>
+    <details><summary>App có miễn phí không?</summary><p>Có. Mix Ready hoàn toàn miễn phí. Nếu app giúp ích, bạn có thể mời Luân ly cafe qua mã QR trong nút <strong>♥ Cộng đồng</strong>.</p></details>
+    <details><summary>“Mono giả” là gì?</summary><p>Là file stereo nhưng 2 kênh trái, phải giống hệt nhau, thường do DAW hoặc người gửi xuất nhầm từ track mono. Sum về mono giúp session nhẹ hơn, pan và xử lý chính xác hơn mà âm thanh không đổi. Nếu bạn chủ ý muốn giữ stereo (ví dụ để chèn hiệu ứng stereo ngay trên track), chỉ cần chọn Giữ Stereo.</p></details>
+    <details><summary>Có bản Windows không?</summary><p>Có. Mix Ready có bản Windows (Windows 10/11, 64-bit) và bản macOS (Apple Silicon và Intel). Chọn đúng nút tải ở đầu trang.</p></details>
+    <details><summary>Có sửa file gốc không?</summary><p>Không. Mọi xử lý diễn ra trên máy của bạn, file gốc được giữ nguyên. App tạo bản xuất mới trong thư mục bạn chọn.</p></details>
+    <details><summary>Mac báo chặn khi mở app?</summary><p>Vào System Settings › Privacy &amp; Security, kéo xuống mục Security và bấm Open Anyway. Chỉ cần làm một lần.</p></details>
+    <details><summary>Báo lỗi, góp ý ở đâu?</summary><p>Bấm nút ZALO ngay trong app, nhắn trực tiếp cho Luân qua Zalo bên dưới, hoặc vào nhóm chat Messenger trong nút <strong>♥ Cộng đồng</strong>.</p></details>
   </div>
 </section>
 
