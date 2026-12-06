@@ -1,19 +1,15 @@
 {
-  "version": "2.0.1",
-  "notes": "Mix Ready 2.0.1\n- Giao diện Dark/Light tự theo máy; bấm đổi thì app nhớ lựa chọn của bạn.\n- Số dB Auto Gain Stage nằm ở cột riêng, không đè lên ô chọn bus.\n- Ô tick to hơn, dễ bấm hơn.\n- Tên app tự xuống hàng khi cửa sổ hẹp; nút Uninstall dời xuống góc trang chủ.",
-  "pub_date": "2026-12-06T16:21:53.626Z",
+  "version": "2.1.0",
+  "notes": "Tài khoản Luân Trần Audio: đăng nhập 1 lần bằng Google hoặc email + mã 6 số, dùng chung cho mọi phần mềm Luân Trần Audio",
+  "pub_date": "2026-12-06T19:03:55.538Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnVwRTBWMHBNRzMyOG5WSXdrcVNLY25vUkhlb1dPUktBbUJYYzk3aFQ2ZUdxZSs0L2d4UW91NFZiMEZPV1p1dktjdjZiblRsSHduekJvZUNFbm5qd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTczOTY4CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuMQpjUDRHNG9DTVpvY0tCWlhVblRLVVgyNUFKQmRkMjJZaEVaZHp0bUErZkRJRmpUY3FtTGZvWFRuNGdvZ3krNy9WZEJoVGIvL1RydUJOaEw0L1g0ZWNEQT09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.0.1_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmtkd2FPYVZZYXl0Mm1ESy9TRS9FdjhqZ251eUcvQ3lPRDFtaGg2SUQ2MFBDVjk2YmFuUHh4dElVOTkvcnZ4cWE4UlRkVmI3dk5CdmxTeE9JMkxVY0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgzODMyCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjEuMApMdG5GQVlzeUxpN1JzeFBvWkVzZi8ydWFURmhxQ3E3Y2ViMnlTMkk1SVpZZXJaZnF4c2d5NENLZXJFS3ZidWNsdUNBSzQ2WlVGOThGZHl0NUtobVlBZz09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.1.0_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnVwRTBWMHBNRzMyOG5WSXdrcVNLY25vUkhlb1dPUktBbUJYYzk3aFQ2ZUdxZSs0L2d4UW91NFZiMEZPV1p1dktjdjZiblRsSHduekJvZUNFbm5qd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTczOTY4CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuMQpjUDRHNG9DTVpvY0tCWlhVblRLVVgyNUFKQmRkMjJZaEVaZHp0bUErZkRJRmpUY3FtTGZvWFRuNGdvZ3krNy9WZEJoVGIvL1RydUJOaEw0L1g0ZWNEQT09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.0.1_mac_universal.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmxkZk4rQXhaams1TFk4MExiMDQ0ZzZvYkY1c0dxSE1qYkxKZmtFZnRGeHlIaG04SldybzBYZSt3dTBnZ0dtYTZVKzJGZ3FFNTFaN1JudUlUcURTc0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc0MTExCWZpbGU6TWl4IFJlYWR5XzIuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMQp4amNqYnFyU1lsRDV6QnpPalpOc2N6dENsMGNxbGgzNEtUYUU5a25BcHlMRTNKUU8vNUE5M0o5aDM3TEQrRyt4clpOUlc4NGFBMnZZc05sRXBWZElBUT09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.0.1_win_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmtkd2FPYVZZYXl0Mm1ESy9TRS9FdjhqZ251eUcvQ3lPRDFtaGg2SUQ2MFBDVjk2YmFuUHh4dElVOTkvcnZ4cWE4UlRkVmI3dk5CdmxTeE9JMkxVY0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgzODMyCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjEuMApMdG5GQVlzeUxpN1JzeFBvWkVzZi8ydWFURmhxQ3E3Y2ViMnlTMkk1SVpZZXJaZnF4c2d5NENLZXJFS3ZidWNsdUNBSzQ2WlVGOThGZHl0NUtobVlBZz09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.1.0_mac_universal.app.tar.gz"
     }
   }
 }
