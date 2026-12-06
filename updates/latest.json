@@ -1,19 +1,15 @@
 {
-  "version": "1.9.16",
-  "notes": "- Thêm tự cập nhật: từ bản này, mỗi khi có bản mới app sẽ tự báo, bấm \"Cập nhật ngay\" là xong, không cần tải file.",
-  "pub_date": "2026-12-06T13:38:42.315Z",
+  "version": "1.9.17",
+  "notes": "- Sửa lỗi: file Ableton (.als) bị Live 11 báo hỏng \"Empty warp marker array\", không mở được.",
+  "pub_date": "2026-12-06T14:12:58.092Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm5iVEJncTJvZERZV2hLK1grUmNNUU05bENMdE5NRXFZaTdPQXY3WExzUkVQb01peXdhaFAxdzRUcG9WMTROWGFwWVRpUjhNRnh5NWFNZ05hTHh0YXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxNjQ0CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjkuMTYKVVRiMnBMcU1RK095cVFkR0ZNc3hKaGxCV04rZjE5TzNTaWovL3ovOTNtTWxDZ2pEZmJmT3ZrSDBGdGNNOVhSTERERFk3NTZURGhZaVVVbVdOd3JoQ0E9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_1.9.16_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhBSCswQWF0ZWZVbEV5T3drSGtuZjgyYW1WUzNNSUNXRXJ2UVZmV2tjQm1seGZxbm5mTzZ6R3BCZVdLM3BaSnFQQ0Rubll4NWx0bTN0M2ZhYURjemd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY2Mzc0CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjkuMTcKazVVWUdVaXZUM1NkNjlSblFnNE54TVB3RzQ3UThUR3RQYWoxMlJkN0VvY2R4VUJ2SDc0T0JPMTNpdGR2bVhUVjRlNjFZbjFCdk9CUHdBK3o3NWJaRHc9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_1.9.17_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm5iVEJncTJvZERZV2hLK1grUmNNUU05bENMdE5NRXFZaTdPQXY3WExzUkVQb01peXdhaFAxdzRUcG9WMTROWGFwWVRpUjhNRnh5NWFNZ05hTHh0YXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxNjQ0CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjkuMTYKVVRiMnBMcU1RK095cVFkR0ZNc3hKaGxCV04rZjE5TzNTaWovL3ovOTNtTWxDZ2pEZmJmT3ZrSDBGdGNNOVhSTERERFk3NTZURGhZaVVVbVdOd3JoQ0E9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_1.9.16_mac_universal.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnErOWtTNnJlV0gzbXNUK2RHR2ZZR3VrM1F6ekVEQ3lTSDlBRlM3WllxRmRlMHdyYWNRZE52Vm9PRzArSkR6VnV3UDdIMFlxbmcvL3VvejZSUzR0Ymd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY0MzIwCWZpbGU6TWl4IFJlYWR5XzEuOS4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjE2CnZDbVNqSlBFQnlwekpIaEc3SFF0bnkxUHZsNEVBVXJiNiswY1BQN3BOczIyVjJZZmRncFVEdEZidWVSM25MWUpxMkVNbEVSektCUFpXdUxQQm9aNEJBPT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_1.9.16_win_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhBSCswQWF0ZWZVbEV5T3drSGtuZjgyYW1WUzNNSUNXRXJ2UVZmV2tjQm1seGZxbm5mTzZ6R3BCZVdLM3BaSnFQQ0Rubll4NWx0bTN0M2ZhYURjemd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY2Mzc0CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjkuMTcKazVVWUdVaXZUM1NkNjlSblFnNE54TVB3RzQ3UThUR3RQYWoxMlJkN0VvY2R4VUJ2SDc0T0JPMTNpdGR2bVhUVjRlNjFZbjFCdk9CUHdBK3o3NWJaRHc9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_1.9.17_mac_universal.app.tar.gz"
     }
   }
 }
