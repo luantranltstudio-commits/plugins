@@ -1,19 +1,15 @@
 {
-  "version": "1.9.18",
-  "notes": "- Sửa lỗi Ableton Live 11 bị crash (\"A serious program error\") khi mở project Mix Ready tạo ra. File .als giờ dựng từ khuôn Live 11 thật.",
-  "pub_date": "2026-12-06T14:43:24.139Z",
+  "version": "2.0.0",
+  "notes": "Mix Ready 2.0\n- Mới: Auto Gain Stage – tự chỉnh mức từng track về chuẩn -18 dBFS RMS (đỉnh tối đa -6 dBFS, bộ Drum đỉnh -10 dBFS). Bấm ⓘ để xem giải thích. File gốc không bị sửa.\n- Auto Routing mặc định tắt, Tự mở DAW mặc định bật.\n- Dịch đầy đủ giao diện tiếng Anh.\n- Sửa icon Light/Dark bị ngược.",
+  "pub_date": "2026-12-06T15:35:51.891Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnNYSndzdWJ3YTFaUVBSUDIrSi9xWlVpMXA4M3QralhFSnkrZzRoS2pXakxvbkFXb1AvTVM5anI0RVIvYnU2NExwS1hadWNINXNmMFQrczc0Qng3cFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY3OTg2CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjkuMTgKNHkrVHpjcFkwU3pWejgxc2plV3lNRnUrelkzT2NiOHFuc01NTjRVME5YOVd4OG85QnZhYXBuNmJaNU5RQlBUS2RNQXN1SWtHcDBQbGpzOVlDd1ZtQkE9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_1.9.18_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhnUU50ZWR4MzJzWkIyYUcvTEN0RHB4b1luRE1ROXprWjJoKzlSZnBENjZKclRPWlRweXArRFJmMi9kRjdWdzlmRG9sNkhOcmtGV2xrYUV1dUhDakFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcxMzQ3CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuMAo5dGtLQ3dMR2VhYzdsMlZwemVaRTcwbFdJMDQ3SC9tMnRSYThJS2Y5eXhMbWlSWFBQUGZWWnMzc3NVdnBQRjI3ckZxdUdwOEZVOExTZlkvSVlFSUNEZz09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.0.0_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnNYSndzdWJ3YTFaUVBSUDIrSi9xWlVpMXA4M3QralhFSnkrZzRoS2pXakxvbkFXb1AvTVM5anI0RVIvYnU2NExwS1hadWNINXNmMFQrczc0Qng3cFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY3OTg2CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjkuMTgKNHkrVHpjcFkwU3pWejgxc2plV3lNRnUrelkzT2NiOHFuc01NTjRVME5YOVd4OG85QnZhYXBuNmJaNU5RQlBUS2RNQXN1SWtHcDBQbGpzOVlDd1ZtQkE9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_1.9.18_mac_universal.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmwwRTVzclNjNmhRT3Jwd0YwVkFpOGd2MnFtQ01seURFUVdPTjI4QnR6bFJLQWRMTjM5SUpjbXl1YTBKQnk2VW5BUHZLdi8yYUdoS0VCWEtGYUFuR2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY4MjAzCWZpbGU6TWl4IFJlYWR5XzEuOS4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjE4CjRQTndNbVdKSjhkL00zR1RJMVdUNlA0SUNvWURuSUZ1aUlJd0gweHU4ZzV1YjBXeHR3KzlEbnZjVldmUElDU21DZDNadVVkK3VSV2hmdE1wN3V6RER3PT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_1.9.18_win_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhnUU50ZWR4MzJzWkIyYUcvTEN0RHB4b1luRE1ROXprWjJoKzlSZnBENjZKclRPWlRweXArRFJmMi9kRjdWdzlmRG9sNkhOcmtGV2xrYUV1dUhDakFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcxMzQ3CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuMAo5dGtLQ3dMR2VhYzdsMlZwemVaRTcwbFdJMDQ3SC9tMnRSYThJS2Y5eXhMbWlSWFBQUGZWWnMzc3NVdnBQRjI3ckZxdUdwOEZVOExTZlkvSVlFSUNEZz09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.0.0_mac_universal.app.tar.gz"
     }
   }
 }
