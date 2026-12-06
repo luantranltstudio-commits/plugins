@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mix Ready — Chuẩn bị multitrack trước khi mix | Luân Trần Audio</title>
+<meta name="description" content="Mix Ready là app macOS miễn phí của Luân Trần Audio: tự lọc track trống, nhận diện nhạc cụ, phát hiện file mono giả, xếp bộ Drum chuẩn, tô màu Bus và xuất project cho 7 DAW chỉ trong vài giây." />
+<style>
+  :root{
+    --bg:#0E131A; --bg2:#141A22; --card:#1A212C; --line:#273142;
+    --text:#E8ECF2; --muted:#9AA5B5; --red:#DF3131; --red2:#FF4D4D; --blue:#4F7DF3;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;background:#232C3A;
+    padding:2px 6px;border-radius:5px;color:#F3C9C9}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .eyebrow{display:inline-block;color:var(--red2);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+  h1,h2,h3{line-height:1.2;margin:0}
+  h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:14px}
+  h3{font-size:20px;margin-bottom:8px}
+  p{margin:0 0 14px}
+  .lead{color:var(--muted);font-size:18px;max-width:680px}
+
+  /* top bar */
+  .bar{background:var(--red);color:#fff;text-align:center;font-size:14px;padding:9px 16px;font-weight:600}
+  .bar a{text-decoration:underline;text-underline-offset:3px}
+
+  /* hero */
+  .hero{padding:72px 0 40px;background:radial-gradient(900px 400px at 80% -10%,rgba(223,49,49,.18),transparent 60%),var(--bg)}
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+  .hero h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.02em;margin-bottom:18px}
+  .hero h1 span{color:var(--red2)}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 28px}
+  .chip{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--muted)}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{background:var(--red2)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);background:transparent}
+  .btn-ghost:hover{background:var(--bg2)}
+  .shot{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.45);background:#000}
+  .shot img{display:block;width:100%;height:auto}
+  figcaption{font-size:14px;color:var(--muted);margin-top:10px;text-align:center}
+
+  section{padding:72px 0;border-top:1px solid #18202B}
+  section.alt{background:var(--bg2)}
+
+  /* features */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+  .feat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .feat .ic{width:38px;height:38px;border-radius:10px;background:rgba(223,49,49,.14);color:var(--red2);display:grid;place-items:center;font-size:18px;margin-bottom:14px}
+  .feat p{color:var(--muted);font-size:15px;margin:0}
+  .feat-new{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:start;border-color:rgba(223,49,49,.45);background:linear-gradient(135deg,rgba(223,49,49,.10),var(--card) 55%)}
+  .feat-new .ic{grid-row:span 2;margin:0}
+  .feat-new h3{margin:0}
+  .changes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+  .change{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .change .ver{display:inline-block;font-size:13px;font-weight:800;color:var(--red2);letter-spacing:.08em;margin-bottom:8px}
+  .change ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:15px}
+  .change li{margin:6px 0}
+  .change li strong{color:var(--text)}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .new{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--red);color:#fff;vertical-align:middle;margin-left:8px;letter-spacing:.02em}
+
+  /* problem/solution */
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+  .compare div{border-radius:14px;padding:22px;border:1px solid var(--line)}
+  .compare .before{background:#1A1517;border-color:#3A2427}
+  .compare .after{background:#13201A;border-color:#22412F}
+  .compare ul{margin:10px 0 0;padding-left:20px;color:var(--muted)}
+  .compare li{margin:6px 0}
+
+  /* steps */
+  .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .toc a{font-size:14px;text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:8px;color:var(--muted)}
+  .toc a:hover{color:var(--text);border-color:var(--red)}
+  .step{display:grid;grid-template-columns:360px 1fr;gap:36px;align-items:start;margin-top:56px}
+  .step-no{font-size:13px;font-weight:800;color:var(--red2);letter-spacing:.12em}
+  .step ul{padding-left:20px;margin:8px 0 0;color:var(--muted)}
+  .step li{margin:6px 0}
+  .step li strong{color:var(--text)}
+  .note{background:rgba(79,125,243,.1);border:1px solid rgba(79,125,243,.35);border-radius:10px;padding:12px 14px;font-size:15px;color:#C9D6FB;margin-top:14px}
+  .warn{background:rgba(223,49,49,.1);border-color:rgba(223,49,49,.35);color:#F6C9C9}
+
+  /* daw table */
+  table{width:100%;border-collapse:collapse;margin-top:26px;font-size:15px}
+  th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
+  th{color:var(--muted);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+  td .tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px}
+  .tag-p{background:rgba(34,197,94,.15);color:#6EE7A0}
+  .tag-w{background:rgba(79,125,243,.15);color:#9DB6FA}
+
+  /* faq */
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:12px}
+  summary{cursor:pointer;font-weight:700;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--red2);font-size:20px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin:10px 0 0}
+
+  /* cta */
+  .cta{text-align:center}
+  .cta .lead{margin:0 auto 26px}
+  .cta .btns{justify-content:center}
+  footer{padding:30px 0 40px;color:#6B7687;font-size:14px;text-align:center;border-top:1px solid #18202B}
+
+  @media (max-width:900px){
+    .grid3{grid-template-columns:1fr 1fr}
+    .step{grid-template-columns:1fr;gap:18px;margin-top:44px}
+  }
+  @media (max-width:620px){
+    body{font-size:15px}
+    .feat-new{grid-template-columns:1fr}
+    .changes{grid-template-columns:1fr}
+    .feat-new .ic{grid-row:auto}
+    .grid3,.compare{grid-template-columns:1fr}
+    section{padding:52px 0}
+    .hero{padding:48px 0 28px}
+    th:nth-child(3),td:nth-child(3){display:none}
+  }
+</style>
+</head>
+<body>
+
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">App miễn phí · macOS</span>
+      <h1>Mix Ready — <span>dọn multitrack</span> trong 10 giây</h1>
+      <p class="lead">Nhận file multitrack từ khách, việc đầu tiên luôn là ngồi xóa track trống, đổi tên, xếp lại bộ trống, tô màu Bus… Mix Ready làm hết những việc đó tự động, để bạn vào mix ngay khi mở DAW.</p>
+      <div class="meta">
+        <span class="chip">v1.9.15</span>
+        <span class="chip">Apple Silicon &amp; Intel</span>
+        <span class="chip">7 DAW</span>
+        <span class="chip">Xử lý 100% trên máy</span>
+        <span class="chip">Tiếng Việt / English</span>
+      </div>
+      <div class="btns">
+        <a class="btn btn-red" href="https://drive.google.com/file/d/1AG7pJoejrLn9_csNvZwZ71iOtzQ6Rj1I/view?usp=drive_link" target="_blank" rel="noopener">⬇ Tải về (macOS)</a>
+        <a class="btn btn-ghost" href="#huong-dan">Xem hướng dẫn</a>
+      </div>
+    </div>
+    <figure class="shot">
+      <img src="img/03-import.jpg" alt="Mix Ready đã nạp multitrack: track được nhóm theo Bus DRUM, BASS, PIANO PAD với màu riêng, cột Export Settings bên phải" />
+    </figure>
+  </div>
+</header>
+
+<!-- WHY -->
+<section class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Vì sao cần Mix Ready</span>
+    <h2>Bớt 15 phút việc tay chân cho mỗi bài</h2>
+    <p class="lead">Mỗi phòng thu gửi file một kiểu. Mix Ready đưa tất cả về cùng một chuẩn trước khi bạn mở session.</p>
+    <div class="compare">
+      <div class="before">
+        <h3>Trước đây</h3>
+        <ul>
+          <li>Mở từng file để biết track nào trống</li>
+          <li>Đoán “Audio 12.wav” là nhạc cụ gì</li>
+          <li>Kéo bộ trống về đúng thứ tự từng bài</li>
+          <li>Tô màu, đặt tên Bus thủ công mỗi lần</li>
+          <li>Không biết track stereo nào thật ra chỉ là mono bị xuất thành 2 kênh</li>
+        </ul>
+      </div>
+      <div class="after">
+        <h3>Với Mix Ready</h3>
+        <ul>
+          <li>Track dưới <code>-80 dBFS</code> tự bị bỏ chọn</li>
+          <li>Tên file không rõ được gắn nhãn <em>Cần nghe thử</em></li>
+          <li>Drum tự xếp: kick › snare › hihat › OH › room › tom</li>
+          <li>Bus và màu đồng bộ, xuất thẳng ra DAW</li>
+          <li>File mono giả tự được phát hiện và gộp lại thành mono chuẩn</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Tính năng</span>
+    <h2>Mọi thứ cần có trước khi mix</h2>
+    <div class="grid3">
+      <div class="feat"><div class="ic">🔇</div><h3>Lọc track trống</h3><p>Phát hiện file không có tín hiệu và loại khỏi bản xuất, không cần mở từng file.</p></div>
+      <div class="feat"><div class="ic">🎧</div><h3>Nghe thử Peak</h3><p>Bấm ▶ để nghe ngay đoạn lớn nhất của track, kiểm tra nhanh nội dung.</p></div>
+      <div class="feat"><div class="ic">🥁</div><h3>Xếp Drum chuẩn</h3><p>Bộ trống luôn đúng thứ tự, bài nào mở ra cũng quen tay như nhau.</p></div>
+      <div class="feat"><div class="ic">🎨</div><h3>Bus &amp; màu sắc</h3><p>12 nhóm Bus với preset màu sẵn, chỉnh theo thói quen phòng thu của bạn.</p></div>
+      <div class="feat"><div class="ic">🎛</div><h3>Xuất cho 7 DAW</h3><p>Tạo project trực tiếp hoặc thư mục WAV sắp sẵn để kéo thả vào DAW.</p></div>
+      <div class="feat"><div class="ic">🔒</div><h3>An toàn file gốc</h3><p>Xử lý 100% trên máy, không upload, không chỉnh sửa file gốc của bạn.</p></div>
+      <div class="feat feat-new"><div class="ic">🎚</div><h3>Phát hiện mono giả (False-Mono)<span class="new">Mới · v1.9.12</span></h3><p>Nhiều file vocal, bass, guitar được xuất nhầm thành stereo dù 2 kênh L/R giống hệt nhau, làm session nặng gấp đôi và dễ pan sai. Mix Ready tự nhận ra các file này, báo cho bạn biết và gộp lại thành WAV mono 1 kênh, giữ nguyên sample rate và bit depth, rồi đặt vào track mono trong DAW.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S NEW -->
+<section class="alt" id="co-gi-moi">
+  <div class="wrap">
+    <span class="eyebrow">Có gì mới</span>
+    <h2>Những gì đã thay đổi</h2>
+    <div class="changes">
+      <div class="change">
+        <span class="ver">v1.9.15</span>
+        <h3>Nút “Cộng đồng” ngay trong app</h3>
+        <ul>
+          <li>Vào thẳng <strong>Nhóm Tự học Mix Master VN</strong> (36.300+ thành viên) và <strong>nhóm chat Messenger</strong> nơi Luân chia sẻ kiến thức &amp; tin tức về Mixing.</li>
+        </ul>
+      </div>
+      <div class="change">
+        <span class="ver">v1.9.12</span>
+        <h3>Phát hiện file mono giả (False-Mono)</h3>
+        <ul>
+          <li>Tự nhận ra file stereo có 2 kênh L/R giống hệt nhau và báo cho bạn.</li>
+          <li>Chọn <strong>Sum Mono</strong> để gộp thành WAV mono 1 kênh và đặt vào track mono, hoặc <strong>Giữ Stereo</strong>. File gốc không bị sửa.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TUTORIAL -->
+<section id="huong-dan">
+  <div class="wrap">
+    <span class="eyebrow">Hướng dẫn sử dụng</span>
+    <h2>Từ thư mục multitrack đến session sẵn sàng</h2>
+    <p class="lead">Tất cả ảnh bên dưới chụp trực tiếp từ Mix Ready v1.9.15 với một bài multitrack mẫu 16 track.</p>
+    <nav class="toc">
+      <a href="#cai-dat">1. Cài đặt</a>
+      <a href="#nap">2. Nạp multitrack</a>
+      <a href="#kiem-tra">3. Kiểm tra track</a>
+      <a href="#mono-gia">Mono giả</a>
+      <a href="#bus">4. Bus &amp; màu</a>
+      <a href="#xuat">5. Xuất project</a>
+      <a href="#tuy-chinh">6. Giao diện &amp; gỡ cài đặt</a>
+      <a href="#cong-dong">7. Cộng đồng</a>
+    </nav>
+
+    <div class="step" id="cai-dat">
+      <div>
+        <div class="step-no">BƯỚC 1</div>
+        <h3>Cài đặt &amp; mở lần đầu</h3>
+        <ul>
+          <li>Mở file <code>.dmg</code>, kéo <strong>Mix Ready.app</strong> vào thư mục <strong>Applications</strong>.</li>
+          <li>Bấm đúp mở app. Nếu macOS báo chặn, vào <strong>System Settings › Privacy &amp; Security</strong>, kéo xuống mục <strong>Security</strong> và bấm <strong>Open Anyway</strong>.</li>
+          <li>Chỉ cần làm một lần, những lần sau app mở bình thường.</li>
+        </ul>
+        <div class="note">Luôn mở app từ thư mục Applications, không chạy trực tiếp trong Downloads.</div>
+      </div>
+      <figure class="shot"><img src="img/open-anyway.jpg" alt="Nút Open Anyway trong System Settings › Privacy & Security" loading="lazy" /></figure>
+    </div>
+
+    <div class="step" id="nap">
+      <div>
+        <div class="step-no">BƯỚC 2</div>
+        <h3>Nạp thư mục multitrack</h3>
+        <ul>
+          <li>Kéo thả thư mục multitrack vào khung giữa màn hình.</li>
+          <li>Hoặc bấm <strong>Chọn thư mục Multitrack</strong> rồi chọn thư mục chứa các file WAV.</li>
+          <li>App chỉ đọc file, không sửa hay di chuyển file gốc.</li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="img/01-home.jpg" alt="Màn hình chính Mix Ready với khung thả thư mục và nút Chọn thư mục Multitrack" loading="lazy" /></figure>
+    </div>
+
+    <div class="step" id="kiem-tra">
+      <div>
+        <div class="step-no">BƯỚC 3</div>
+        <h3>Kiểm tra track &amp; nghe thử</h3>
+        <ul>
+          <li><strong>Track trống</strong> bị làm mờ, gắn nhãn <em>Không tiếng</em> và tự bỏ chọn. Góc trên báo số file đã bỏ.</li>
+          <li><strong>Tên file không rõ</strong> như <code>Audio 12.wav</code> được đưa vào nhóm <em>OTHER</em> với nhãn <em>Cần nghe thử</em>.</li>
+          <li>Bấm <strong>▶</strong> ở đầu mỗi track để nghe đoạn Peak, sau đó đổi Bus bằng ô chọn bên phải nếu cần.</li>
+          <li>Tick / bỏ tick ô vuông để giữ hoặc loại track khỏi bản xuất.</li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="img/04-detect.jpg" alt="Danh sách track: pad bị đánh dấu Không tiếng, vocal double gắn nhãn Mono giả, audio 12 gắn nhãn Cần nghe thử" loading="lazy" /></figure>
+    </div>
+
+    <div class="step">
+      <div>
+        <div class="step-no">MẸO</div>
+        <h3>Nghe Peak để xác nhận nhạc cụ</h3>
+        <p style="color:var(--muted)">Nút ▶ chuyển sang màu xanh khi đang phát. Bấm lần nữa để dừng. Cách này nhanh hơn nhiều so với mở file trong DAW chỉ để nghe xem đó là gì.</p>
+      </div>
+      <figure class="shot"><img src="img/05-peak.jpg" alt="Nút nghe Peak đang phát trên track lead vocal" loading="lazy" /></figure>
+    </div>
+
+    <div class="step" id="mono-gia">
+      <div>
+        <div class="step-no">MỚI Ở v1.9.12</div>
+        <h3>Xử lý file mono giả (False-Mono)</h3>
+        <ul>
+          <li>Khi nạp thư mục, app kiểm tra mọi file stereo. File nào có 2 kênh L/R giống hệt nhau sẽ hiện trong bảng <strong>Phát hiện file mono giả</strong>.</li>
+          <li>Mặc định mỗi file được chọn <strong>Sum Mono</strong>: khi xuất, app gộp thành WAV mono 1 kênh và đặt vào track mono trong DAW.</li>
+          <li>Muốn giữ nguyên 2 kênh, bấm <strong>Giữ Stereo</strong> cho từng file, hoặc <strong>Giữ Stereo tất cả</strong>. Bấm <strong>Xong</strong> để đóng bảng.</li>
+          <li>Đổi ý sau đó cũng được: bấm nhãn cam <em>Mono giả → Mono</em> / <em>Mono giả → Stereo</em> trên track để chuyển qua lại.</li>
+        </ul>
+        <div class="note">File gốc không bị sửa. Với Studio Pro 8, Ableton và Reaper, file mono được ghi vào thư mục <code>&lt;tên project&gt; (Mono Audio)</code> cạnh file project. Với Cubase, Pro Tools, Logic và FL Studio, file mono nằm luôn trong thư mục xuất.</div>
+      </div>
+      <figure class="shot"><img src="img/08-false-mono.jpg" alt="Bảng Phát hiện 1 file mono giả, file Vocal Double được chọn Sum Mono, kèm các nút Giữ Stereo tất cả, Sum Mono tất cả và Xong" loading="lazy" /></figure>
+    </div>
+
+    <div class="step" id="bus">
+      <div>
+        <div class="step-no">BƯỚC 4</div>
+        <h3>Chỉnh Bus &amp; bảng màu</h3>
+        <ul>
+          <li>Bấm biểu tượng bảng màu cạnh chữ <strong>Multitrack Import</strong>.</li>
+          <li>Chọn preset có sẵn hoặc tự đổi màu cho 12 Bus: DRUM, BASS, PIANO PAD, GTR, STRINGS, BRASS, BGV, VOCAL, SFX, OTHER, INST, 2BUS.</li>
+          <li>Bấm <strong>Xong (Tự động lưu)</strong>, lần sau app nhớ luôn.</li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="img/06-buscolor.jpg" alt="Bảng Preset & Tùy chỉnh màu Bus với 12 nhóm Bus và mã màu" loading="lazy" /></figure>
+    </div>
+
+    <div class="step" id="xuat">
+      <div>
+        <div class="step-no">BƯỚC 5</div>
+        <h3>Thiết lập Export &amp; xuất</h3>
+        <ul>
+          <li><strong>Thư mục lưu:</strong> chọn nơi lưu, hoặc tick <em>Lưu ngay trong thư mục multitrack</em>.</li>
+          <li><strong>Chọn DAW</strong> và đặt <strong>Tên project</strong>.</li>
+          <li><strong>Đánh số track:</strong> không đánh số, <code>01 → hết bài</code> hoặc <code>01 → hết group</code>.</li>
+          <li>Bấm nút <strong>Xuất</strong>. Khung xanh hiện ra báo số track đã tạo và đường dẫn thư mục.</li>
+        </ul>
+        <div class="note">Với Cubase / Nuendo: chọn hết file WAV trong thư mục xuất, kéo vào vùng trống của Project và chọn <strong>Different Tracks</strong> để giữ đúng thứ tự Drum &amp; Bus.</div>
+      </div>
+      <figure class="shot"><img src="img/07-export.jpg" alt="Export Settings cho Cubase và thông báo đã tạo xong 14 track" loading="lazy" /></figure>
+    </div>
+
+    <h3 style="margin-top:64px">DAW được hỗ trợ</h3>
+    <table>
+      <thead><tr><th>DAW</th><th>Kiểu xuất</th><th>Định dạng</th></tr></thead>
+      <tbody>
+        <tr><td>Studio Pro 8</td><td><span class="tag tag-p">Project</span></td><td><code>.song</code></td></tr>
+        <tr><td>Ableton Live 11 / 12</td><td><span class="tag tag-p">Project</span></td><td><code>.als</code></td></tr>
+        <tr><td>Reaper</td><td><span class="tag tag-p">Project</span></td><td><code>.rpp</code></td></tr>
+        <tr><td>Cubase / Nuendo</td><td><span class="tag tag-w">Thư mục WAV</span></td><td>Kéo thả</td></tr>
+        <tr><td>Pro Tools</td><td><span class="tag tag-w">Thư mục WAV</span></td><td>Kéo thả</td></tr>
+        <tr><td>Logic Pro</td><td><span class="tag tag-w">Thư mục WAV</span></td><td>Kéo thả</td></tr>
+        <tr><td>FL Studio</td><td><span class="tag tag-w">Thư mục WAV</span></td><td>Kéo thả</td></tr>
+      </tbody>
+    </table>
+
+    <div class="step" id="tuy-chinh">
+      <div>
+        <div class="step-no">BƯỚC 6</div>
+        <h3>Giao diện, backup &amp; gỡ cài đặt</h3>
+        <ul>
+          <li>Góc phải trên cùng: đổi <strong>Light / Dark</strong> và <strong>VI / EN</strong>.</li>
+          <li>Cài đặt và bảng màu tự lưu tại <code>~/Library/Application Support/LuanTranAudio/MixReady/settings.json</code>.</li>
+          <li><strong>Uninstall</strong> có 2 chế độ: giữ lại preset (kèm nút lưu / khôi phục file Backup <code>.json</code>) hoặc xóa sạch toàn bộ dữ liệu.</li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="img/09-uninstall.jpg" alt="Hộp thoại Gỡ cài đặt Mix Ready với 2 lựa chọn và nút Backup" loading="lazy" /></figure>
+    </div>
+
+    <div class="step" id="cong-dong">
+      <div>
+        <div class="step-no">BƯỚC 7 · MỚI Ở v1.9.15</div>
+        <h3>Tham gia cộng đồng Luân Trần Audio</h3>
+        <ul>
+          <li>Bấm nút <strong>♥ Cộng đồng</strong> ở góc phải trên cùng.</li>
+          <li><strong>Nhóm Tự học Mix Master VN by Luân Trần Audio:</strong> nhóm Facebook 36.300+ thành viên để hỏi đáp, chia sẻ kinh nghiệm.</li>
+          <li><strong>Nhóm chat nội bộ Luân Trần Audio:</strong> nhóm chat Messenger Luân chia sẻ các kiến thức &amp; tin tức liên quan tới Mixing.</li>
+        </ul>
+        <div class="links">
+          <a class="btn btn-ghost" href="https://www.facebook.com/groups/tuhocmixmaster" target="_blank" rel="noopener">Vào nhóm Facebook →</a>
+          <a class="btn btn-ghost" href="https://m.me/ch/AbajJVP7cjH_MOMU/?send_source=cm%3Acopy_invite_link" target="_blank" rel="noopener">Vào nhóm chat Messenger →</a>
+        </div>
+      </div>
+      <figure class="shot"><img src="img/10-community.jpg" alt="Bảng Cộng đồng Luân Trần Audio với link nhóm Facebook và nhóm chat Messenger" loading="lazy" /></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Câu hỏi thường gặp</span>
+    <h2>FAQ</h2>
+    <details><summary>Mix Ready có miễn phí không?</summary><p>Có. Mix Ready hoàn toàn miễn phí. Nếu app giúp ích, bạn có thể mời Luân ly cafe qua mã QR trong nút <strong>♥ Cộng đồng</strong>.</p></details>
+    <details><summary>“Mono giả” là gì, có nên sum về mono không?</summary><p>Là file stereo nhưng 2 kênh trái, phải giống hệt nhau, thường do DAW hoặc người gửi xuất nhầm từ track mono. Sum về mono giúp session nhẹ hơn, pan và xử lý chính xác hơn mà âm thanh không đổi. Nếu bạn chủ ý muốn giữ stereo (ví dụ để chèn hiệu ứng stereo ngay trên track), chỉ cần chọn Giữ Stereo.</p></details>
+    <details><summary>App có chạy trên Windows không?</summary><p>Hiện tại Mix Ready chỉ có bản macOS, chạy được trên cả Apple Silicon và Intel.</p></details>
+    <details><summary>App có sửa hay upload file của tôi không?</summary><p>Không. Mọi xử lý diễn ra trên máy của bạn, file gốc được giữ nguyên. App tạo bản xuất mới trong thư mục bạn chọn.</p></details>
+    <details><summary>macOS báo “không thể mở vì không xác định nhà phát triển”?</summary><p>Vào System Settings › Privacy &amp; Security, kéo xuống mục Security và bấm Open Anyway. Chỉ cần làm một lần.</p></details>
+    <details><summary>Gặp lỗi hoặc muốn góp ý tính năng?</summary><p>Bấm nút ZALO ngay trong app, nhắn trực tiếp cho Luân qua Zalo bên dưới, hoặc vào nhóm chat Messenger trong nút <strong>♥ Cộng đồng</strong>.</p></details>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <span class="eyebrow">Học mix cùng Luân</span>
+    <h2>Dọn file xong rồi, giờ mix sao cho hay?</h2>
+    <p class="lead">Khóa video Mixing Cơ bản học một lần dùng mãi, hoặc lớp trực tiếp Cơ bản &amp; Nâng cao cùng Luân.</p>
+    <div class="btns">
+      <a class="btn btn-red" href="https://filidy.art/mixing-co-ban?ref=luantran" target="_blank" rel="noopener">Xem khóa video →</a>
+      <a class="btn btn-ghost" href="https://zalo.me/0783183707" target="_blank" rel="noopener">Nhắn Zalo</a>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
