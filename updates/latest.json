@@ -1,7 +1,7 @@
 {
   "version": "1.9.18",
   "notes": "- Sửa lỗi Ableton Live 11 bị crash (\"A serious program error\") khi mở project Mix Ready tạo ra. File .als giờ dựng từ khuôn Live 11 thật.",
-  "pub_date": "2026-12-06T14:39:51.823Z",
+  "pub_date": "2026-12-06T14:43:24.139Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnNYSndzdWJ3YTFaUVBSUDIrSi9xWlVpMXA4M3QralhFSnkrZzRoS2pXakxvbkFXb1AvTVM5anI0RVIvYnU2NExwS1hadWNINXNmMFQrczc0Qng3cFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY3OTg2CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjkuMTgKNHkrVHpjcFkwU3pWejgxc2plV3lNRnUrelkzT2NiOHFuc01NTjRVME5YOVd4OG85QnZhYXBuNmJaNU5RQlBUS2RNQXN1SWtHcDBQbGpzOVlDd1ZtQkE9PQo=",
@@ -10,6 +10,10 @@
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnNYSndzdWJ3YTFaUVBSUDIrSi9xWlVpMXA4M3QralhFSnkrZzRoS2pXakxvbkFXb1AvTVM5anI0RVIvYnU2NExwS1hadWNINXNmMFQrczc0Qng3cFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY3OTg2CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjkuMTgKNHkrVHpjcFkwU3pWejgxc2plV3lNRnUrelkzT2NiOHFuc01NTjRVME5YOVd4OG85QnZhYXBuNmJaNU5RQlBUS2RNQXN1SWtHcDBQbGpzOVlDd1ZtQkE9PQo=",
       "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_1.9.18_mac_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmwwRTVzclNjNmhRT3Jwd0YwVkFpOGd2MnFtQ01seURFUVdPTjI4QnR6bFJLQWRMTjM5SUpjbXl1YTBKQnk2VW5BUHZLdi8yYUdoS0VCWEtGYUFuR2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY4MjAzCWZpbGU6TWl4IFJlYWR5XzEuOS4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjE4CjRQTndNbVdKSjhkL00zR1RJMVdUNlA0SUNvWURuSUZ1aUlJd0gweHU4ZzV1YjBXeHR3KzlEbnZjVldmUElDU21DZDNadVVkK3VSV2hmdE1wN3V6RER3PT0K",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_1.9.18_win_x64-setup.exe"
     }
   }
 }
