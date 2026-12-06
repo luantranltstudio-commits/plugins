@@ -128,10 +128,20 @@
   /* video promo đầu trang: tự chạy (tắt tiếng), bấm nút để bật tiếng */
   .promo{position:relative;order:-1;aspect-ratio:16/9}
   .promo video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
-  .promo-sound{position:absolute;right:14px;bottom:14px;border:1px solid rgba(255,255,255,.25);
-    background:rgba(14,19,26,.72);color:#fff;font-family:inherit;font-size:14px;font-weight:600;line-height:1;padding:10px 14px;
-    border-radius:999px;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .promo-audio{position:absolute;right:14px;bottom:14px;display:flex;align-items:center;gap:10px;
+    border:1px solid rgba(255,255,255,.25);background:rgba(14,19,26,.72);border-radius:999px;padding:4px 14px 4px 4px;
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .promo-sound{border:0;background:transparent;color:#fff;font-family:inherit;font-size:14px;font-weight:600;line-height:1;
+    padding:8px 10px;border-radius:999px;cursor:pointer}
   .promo-sound:hover{background:rgba(223,49,49,.85)}
+  .promo-vol{width:90px;accent-color:var(--red);cursor:pointer;margin:0}
+  .promo-vol-val{color:#fff;font-size:12px;font-variant-numeric:tabular-nums;min-width:32px;text-align:right;opacity:.85}
+  @media (max-width:560px){
+    .promo-audio{right:8px;bottom:8px;gap:6px;padding:2px 10px 2px 2px}
+    .promo-sound{font-size:12px;padding:6px 8px}
+    .promo-vol{width:64px}
+    .promo-vol-val{font-size:11px;min-width:28px}
+  }
 </style>
 </head>
 <body>
@@ -160,7 +170,11 @@
     </div>
     <figure class="shot promo">
       <video id="promo" src="img/mixready-promo.mp4" poster="img/mixready-promo-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Video giới thiệu Mix Ready"></video>
-      <button type="button" class="promo-sound" id="promo-sound" aria-pressed="false">🔇 Bật tiếng</button>
+      <div class="promo-audio">
+        <button type="button" class="promo-sound" id="promo-sound" aria-pressed="false">🔇 Bật tiếng</button>
+        <input type="range" class="promo-vol" id="promo-vol" min="0" max="100" value="20" aria-label="Âm lượng video">
+        <span class="promo-vol-val" id="promo-vol-val">20%</span>
+      </div>
     </figure>
   </div>
 </header>
@@ -439,14 +453,24 @@
 
 <script>
 (function(){
-  var v=document.getElementById('promo'), b=document.getElementById('promo-sound');
+  var v=document.getElementById('promo'), b=document.getElementById('promo-sound'),
+      r=document.getElementById('promo-vol'), lbl=document.getElementById('promo-vol-val');
   if(!v||!b) return;
+  v.volume=0.2;   // mặc định 20%
   var p=v.play(); if(p&&p.catch) p.catch(function(){});   // trình duyệt chặn thì vẫn còn poster
+  function show(){
+    b.textContent=v.muted?'🔇 Bật tiếng':'🔊 Tắt tiếng';
+    b.setAttribute('aria-pressed',String(!v.muted));
+  }
   b.addEventListener('click',function(){
     v.muted=!v.muted;
     if(!v.muted){ if(v.ended||v.currentTime>v.duration-1) v.currentTime=0; v.play(); }
-    b.textContent=v.muted?'🔇 Bật tiếng':'🔊 Tắt tiếng';
-    b.setAttribute('aria-pressed',String(!v.muted));
+    show();
+  });
+  if(r) r.addEventListener('input',function(){
+    v.volume=r.value/100;
+    lbl.textContent=r.value+'%';
+    if(v.muted&&r.value>0){ v.muted=false; v.play(); show(); }   // kéo âm lượng là tự bật tiếng
   });
 })();
 </script>
