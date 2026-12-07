@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "base_url": "https://luantranltstudio-commits.github.io/plugins/",
+  "products": [
+    {
+      "id": "lta2bus",
+      "name": "LTA 2Bus",
+      "kind": "plugin",
+      "icon": "bus",
+      "color": "#ff8a3d",
+      "category": { "vi": "Mix bus", "en": "Mix bus" },
+      "tagline": { "vi": "Chain mix bus 1 núm: nén, tone, loudness", "en": "One-knob mix bus chain: glue, tone, loudness" },
+      "description": {
+        "vi": "Đặt lên bus tổng, vặn Amount là bài nhạc chặt, sáng và to hơn. Có Auto Input, A/B và Compare cùng độ to.",
+        "en": "Put it on your mix bus and turn Amount: tighter, brighter and louder. Auto Input, A/B and level-matched Compare."
+      },
+      "formats": ["VST3", "AU", "AAX"],
+      "bundle": "LTA 2Bus",
+      "feed": "updates/lta2bus.json",
+      "feed_kind": "plugin",
+      "pkg_ids": ["com.luantranaudio.lta2bus.vst3", "com.luantranaudio.lta2bus.au", "com.luantranaudio.lta2bus.aax"]
+    },
+    {
+      "id": "lta-equalizer",
+      "name": "LTA Equalizer",
+      "kind": "plugin",
+      "icon": "eq",
+      "color": "#3dd6c6",
+      "category": { "vi": "EQ", "en": "EQ" },
+      "tagline": { "vi": "EQ 24 band: Zero Latency, Natural, Linear Phase", "en": "24-band EQ: Zero Latency, Natural and Linear Phase" },
+      "description": {
+        "vi": "EQ đa năng cho mix và master, phổ trực quan, kéo thả điểm band ngay trên đồ thị.",
+        "en": "A versatile EQ for mixing and mastering with a live analyzer and drag-to-edit bands."
+      },
+      "formats": ["VST3", "AU", "AAX"],
+      "bundle": "LTA Equalizer",
+      "feed": "updates/lta-equalizer.json",
+      "feed_kind": "plugin",
+      "pkg_ids": ["com.luantranaudio.lta-equalizer.vst3", "com.luantranaudio.lta-equalizer.au", "com.luantranaudio.lta-equalizer.aax"]
+    },
+    {
+      "id": "mixready",
+      "name": "Mix Ready",
+      "kind": "app",
+      "icon": "app",
+      "color": "#7c8cff",
+      "category": { "vi": "Ứng dụng", "en": "App" },
+      "tagline": { "vi": "Dọn multitrack trước khi mix, xuất project cho 7 DAW", "en": "Prep multitracks before mixing, export sessions for 7 DAWs" },
+      "description": {
+        "vi": "Lọc track im lặng, đặt tên, xếp drum, chia bus, phát hiện mono giả rồi xuất thẳng ra project DAW.",
+        "en": "Removes silent tracks, names, orders drums, routes buses, catches fake stereo and exports a DAW session."
+      },
+      "formats": [],
+      "app_name": "Mix Ready",
+      "win_exe": "mix-ready.exe",
+      "win_silent_args": ["/S"],
+      "feed": "updates/latest.json",
+      "feed_kind": "tauri",
+      "downloads": { "macos": "download/MixReady_mac.dmg", "windows": "download/MixReady_win_setup.exe" }
+    }
+  ]
+}
