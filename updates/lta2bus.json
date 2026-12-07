@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "notes": "Phiên bản đầu tiên",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.0.0"
+  "version": "1.0.1",
+  "notes": "Tên hãng đổi thành LTA; sửa nút cập nhật bị kẹt chữ Downloading sau khi tải xong",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.0.1"
 }
