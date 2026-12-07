@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "notes": "Phiên bản đầu tiên: cài, cập nhật, gỡ mọi plugin & app Luân Trần Audio ở một chỗ",
-  "pub_date": "2026-12-07T09:22:21.623Z",
+  "version": "1.1.0",
+  "notes": "Giao diện mới Signature Dark: thanh menu kính, thẻ máy màu riêng từng sản phẩm, LED báo cập nhật",
+  "pub_date": "2026-12-07T16:33:13.676Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm5OcWdRVFZ6dTljZ3drTko1OXZMdXNsV0NMRzE5eUlGUHA1MkEvRWE1SHE5VEIxMnhPb2RSMjBoU210Q3g5eDdVV3pPVDFXQXYxR0VoTW93eXBjZ0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM1MzQxCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKQkZuOFptdStPV0tsby83cW9abjQ3SjJQKy94MFhnS2dCUm5XSDRhU24yRG9nMGZaeWJ5bTRxSWdzZTFNQ2lQRnR0UTllZjdPZng5RHVlUzFzQTRjQnc9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.0.0_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnZKSExTV0hjWnZPUlpwTFVNZy9uUUtRNXRqNjRpRzVFenpFdkxiUiswaGlnWHVVK04rSHRKRVI2aDJXVWpMQjdRdVN1RkcrNVhZemV0WHZwbyszYWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYxMTkwCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKZloybWJFWUw0REdvamt2TjgxbmNVL0k4eTZVYm1DbVNMTjdLcTlVYlZuMFVUZzJGWEc2Tk9WdjUxdzdWRlRJOXRyZnFRNXhBbTIySDVHT1Z0M0JURFE9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.1.0_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm5OcWdRVFZ6dTljZ3drTko1OXZMdXNsV0NMRzE5eUlGUHA1MkEvRWE1SHE5VEIxMnhPb2RSMjBoU210Q3g5eDdVV3pPVDFXQXYxR0VoTW93eXBjZ0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM1MzQxCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKQkZuOFptdStPV0tsby83cW9abjQ3SjJQKy94MFhnS2dCUm5XSDRhU24yRG9nMGZaeWJ5bTRxSWdzZTFNQ2lQRnR0UTllZjdPZng5RHVlUzFzQTRjQnc9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.0.0_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnZKSExTV0hjWnZPUlpwTFVNZy9uUUtRNXRqNjRpRzVFenpFdkxiUiswaGlnWHVVK04rSHRKRVI2aDJXVWpMQjdRdVN1RkcrNVhZemV0WHZwbyszYWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYxMTkwCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKZloybWJFWUw0REdvamt2TjgxbmNVL0k4eTZVYm1DbVNMTjdLcTlVYlZuMFVUZzJGWEc2Tk9WdjUxdzdWRlRJOXRyZnFRNXhBbTIySDVHT1Z0M0JURFE9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.1.0_mac_universal.app.tar.gz"
     }
   }
 }

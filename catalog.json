@@ -7,7 +7,7 @@
       "name": "LTA 2Bus",
       "kind": "plugin",
       "icon": "bus",
-      "color": "#ff8a3d",
+      "color": "#f0913a",
       "category": { "vi": "Mix bus", "en": "Mix bus" },
       "tagline": { "vi": "Chain mix bus 1 núm: nén, tone, loudness", "en": "One-knob mix bus chain: glue, tone, loudness" },
       "description": {
@@ -25,7 +25,7 @@
       "name": "LTA Equalizer",
       "kind": "plugin",
       "icon": "eq",
-      "color": "#3dd6c6",
+      "color": "#44bfb0",
       "category": { "vi": "EQ", "en": "EQ" },
       "tagline": { "vi": "EQ 24 band: Zero Latency, Natural, Linear Phase", "en": "24-band EQ: Zero Latency, Natural and Linear Phase" },
       "description": {
@@ -43,7 +43,7 @@
       "name": "Mix Ready",
       "kind": "app",
       "icon": "app",
-      "color": "#7c8cff",
+      "color": "#cfcabe",
       "category": { "vi": "Ứng dụng", "en": "App" },
       "tagline": { "vi": "Dọn multitrack trước khi mix, xuất project cho 7 DAW", "en": "Prep multitracks before mixing, export sessions for 7 DAWs" },
       "description": {
