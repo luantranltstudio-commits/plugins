@@ -67,6 +67,38 @@
       ]
     },
     {
+      "id": "lta-meter",
+      "name": "LTA Meter",
+      "kind": "plugin",
+      "icon": "meter",
+      "color": "#5bd68a",
+      "category": {
+        "vi": "Đo loudness",
+        "en": "Loudness meter"
+      },
+      "tagline": {
+        "vi": "Đo LUFS, true peak, LRA; xem realtime trên điện thoại",
+        "en": "LUFS, true peak and LRA, live on your phone"
+      },
+      "description": {
+        "vi": "Meter loudness chuẩn EBU R128 cho bus tổng: LUFS, true peak, LRA, lịch sử, phổ. Quét QR để xem trên điện thoại hoặc iPad, có nhắc nghỉ tai. Đo được cả file nhạc và kiểm tra file có bị nén không.",
+        "en": "EBU R128 loudness meter for your mix bus: LUFS, true peak, LRA, history and spectrum. Scan a QR code to watch it on a phone or iPad, with a rest reminder. Also measures music files and spots lossy sources."
+      },
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "bundle": "LTA Meter",
+      "feed": "updates/lta-meter.json",
+      "feed_kind": "plugin",
+      "pkg_ids": [
+        "com.luantranaudio.lta-meter.vst3",
+        "com.luantranaudio.lta-meter.au",
+        "com.luantranaudio.lta-meter.aax"
+      ]
+    },
+    {
       "id": "mixready",
       "name": "Mix Ready",
       "kind": "app",

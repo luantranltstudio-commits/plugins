@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "notes": "First test build: LUFS / true peak / LRA meter, file analysis, live view on phone and iPad (scan QR), rest reminder.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.0"
+}
