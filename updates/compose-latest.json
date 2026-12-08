@@ -1,0 +1,11 @@
+{
+  "version": "0.1.1",
+  "notes": "release.sh: chỉ cập nhật mục của app trong danh mục web, không chép cả danh mục Hub",
+  "pub_date": "2026-12-08T07:41:37.823Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm4wNlVBNVkzZzh1UDdneHNxbVpjYjZ6SWR3LzgyTXFqem9TM1JoNmlDdUhTUHh0ZFppaS9pbDhobmxTRTVvWFVidDBvMXoxVWpieVh1VGR6bzZJTWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE1Njk2CWZpbGU6TFRBIENvbXBvc2VfMC4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xCjNlanBtSXBDZFRaYktuUUJwMFkvOU1GMjdFMmpmZzlzSTdTVG9jY1U0OFNPaDB4dStHcTVQZStDUmZFaUJVNjdnVkFBSmtHR0tKSG5XaDJlaFRya0JRPT0K",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTACompose_0.1.1_win_x64-setup.exe"
+    }
+  }
+}
