@@ -35,35 +35,35 @@
       ]
     },
     {
-      "id": "lta-equalizer",
-      "name": "LTA Equalizer",
+      "id": "lta-vocal",
+      "name": "LTA Vocal",
       "kind": "plugin",
-      "icon": "eq",
-      "color": "#44bfb0",
+      "icon": "vocal",
+      "color": "#e4d8bd",
       "category": {
-        "vi": "EQ",
-        "en": "EQ"
+        "vi": "Vocal EQ",
+        "en": "Vocal EQ"
       },
       "tagline": {
-        "vi": "EQ 24 band: Zero Latency, Natural, Linear Phase",
-        "en": "24-band EQ: Zero Latency, Natural and Linear Phase"
+        "vi": "EQ dành cho vocal: 24 band dynamic, Air, Tape Shimmer",
+        "en": "Vocal EQ: 24-band dynamic, Air and Tape Shimmer"
       },
       "description": {
-        "vi": "EQ đa năng cho mix và master, phổ trực quan, kéo thả điểm band ngay trên đồ thị.",
-        "en": "A versatile EQ for mixing and mastering with a live analyzer and drag-to-edit bands."
+        "vi": "EQ dành riêng cho vocal: 24 band có dynamic, núm Air làm giọng sáng và thoáng, nút Shimmer thêm chất băng từ.",
+        "en": "An EQ made for vocals: 24 dynamic bands, an Air knob for open, airy highs and a Shimmer switch for tape character."
       },
       "formats": [
         "VST3",
         "AU",
         "AAX"
       ],
-      "bundle": "LTA Equalizer",
-      "feed": "updates/lta-equalizer.json",
+      "bundle": "LTA Vocal",
+      "feed": "updates/lta-vocal.json",
       "feed_kind": "plugin",
       "pkg_ids": [
-        "com.luantranaudio.lta-equalizer.vst3",
-        "com.luantranaudio.lta-equalizer.au",
-        "com.luantranaudio.lta-equalizer.aax"
+        "com.luantranaudio.lta-vocal.vst3",
+        "com.luantranaudio.lta-vocal.au",
+        "com.luantranaudio.lta-vocal.aax"
       ]
     },
     {
