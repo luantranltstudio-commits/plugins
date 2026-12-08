@@ -8,17 +8,31 @@
       "kind": "plugin",
       "icon": "bus",
       "color": "#f0913a",
-      "category": { "vi": "Mix bus", "en": "Mix bus" },
-      "tagline": { "vi": "Chain mix bus 1 núm: nén, tone, loudness", "en": "One-knob mix bus chain: glue, tone, loudness" },
+      "category": {
+        "vi": "Mix bus",
+        "en": "Mix bus"
+      },
+      "tagline": {
+        "vi": "Chain mix bus 1 núm: nén, tone, loudness",
+        "en": "One-knob mix bus chain: glue, tone, loudness"
+      },
       "description": {
         "vi": "Đặt lên bus tổng, vặn Amount là bài nhạc chặt, sáng và to hơn. Có Auto Input, A/B và Compare cùng độ to.",
         "en": "Put it on your mix bus and turn Amount: tighter, brighter and louder. Auto Input, A/B and level-matched Compare."
       },
-      "formats": ["VST3", "AU", "AAX"],
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX"
+      ],
       "bundle": "LTA 2Bus",
       "feed": "updates/lta2bus.json",
       "feed_kind": "plugin",
-      "pkg_ids": ["com.luantranaudio.lta2bus.vst3", "com.luantranaudio.lta2bus.au", "com.luantranaudio.lta2bus.aax"]
+      "pkg_ids": [
+        "com.luantranaudio.lta2bus.vst3",
+        "com.luantranaudio.lta2bus.au",
+        "com.luantranaudio.lta2bus.aax"
+      ]
     },
     {
       "id": "lta-equalizer",
@@ -26,17 +40,31 @@
       "kind": "plugin",
       "icon": "eq",
       "color": "#44bfb0",
-      "category": { "vi": "EQ", "en": "EQ" },
-      "tagline": { "vi": "EQ 24 band: Zero Latency, Natural, Linear Phase", "en": "24-band EQ: Zero Latency, Natural and Linear Phase" },
+      "category": {
+        "vi": "EQ",
+        "en": "EQ"
+      },
+      "tagline": {
+        "vi": "EQ 24 band: Zero Latency, Natural, Linear Phase",
+        "en": "24-band EQ: Zero Latency, Natural and Linear Phase"
+      },
       "description": {
         "vi": "EQ đa năng cho mix và master, phổ trực quan, kéo thả điểm band ngay trên đồ thị.",
         "en": "A versatile EQ for mixing and mastering with a live analyzer and drag-to-edit bands."
       },
-      "formats": ["VST3", "AU", "AAX"],
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX"
+      ],
       "bundle": "LTA Equalizer",
       "feed": "updates/lta-equalizer.json",
       "feed_kind": "plugin",
-      "pkg_ids": ["com.luantranaudio.lta-equalizer.vst3", "com.luantranaudio.lta-equalizer.au", "com.luantranaudio.lta-equalizer.aax"]
+      "pkg_ids": [
+        "com.luantranaudio.lta-equalizer.vst3",
+        "com.luantranaudio.lta-equalizer.au",
+        "com.luantranaudio.lta-equalizer.aax"
+      ]
     },
     {
       "id": "mixready",
@@ -44,8 +72,14 @@
       "kind": "app",
       "icon": "app",
       "color": "#cfcabe",
-      "category": { "vi": "Ứng dụng", "en": "App" },
-      "tagline": { "vi": "Dọn multitrack trước khi mix, xuất project cho 7 DAW", "en": "Prep multitracks before mixing, export sessions for 7 DAWs" },
+      "category": {
+        "vi": "Ứng dụng",
+        "en": "App"
+      },
+      "tagline": {
+        "vi": "Dọn multitrack trước khi mix, xuất project cho 7 DAW",
+        "en": "Prep multitracks before mixing, export sessions for 7 DAWs"
+      },
       "description": {
         "vi": "Lọc track im lặng, đặt tên, xếp drum, chia bus, phát hiện mono giả rồi xuất thẳng ra project DAW.",
         "en": "Removes silent tracks, names, orders drums, routes buses, catches fake stereo and exports a DAW session."
@@ -53,30 +87,46 @@
       "formats": [],
       "app_name": "Mix Ready",
       "win_exe": "mix-ready.exe",
-      "win_silent_args": ["/S"],
+      "win_silent_args": [
+        "/S"
+      ],
       "feed": "updates/latest.json",
       "feed_kind": "tauri",
-      "downloads": { "macos": "download/MixReady_mac.dmg", "windows": "download/MixReady_win_setup.exe" }
+      "downloads": {
+        "macos": "download/MixReady_mac.dmg",
+        "windows": "download/MixReady_win_setup.exe"
+      }
     },
     {
       "id": "nhap",
-      "name": "Nháp",
+      "name": "LTA Compose",
       "kind": "app",
       "icon": "app",
       "color": "#ff5d4f",
-      "category": { "vi": "Sáng tác", "en": "Songwriting" },
-      "tagline": { "vi": "Phác bài hát theo bậc: hợp âm, giai điệu, lời", "en": "Sketch songs by scale degree: chords, melody, lyrics" },
+      "category": {
+        "vi": "Sáng tác",
+        "en": "Songwriting"
+      },
+      "tagline": {
+        "vi": "Phác bài hát theo bậc: hợp âm, giai điệu, lời",
+        "en": "Sketch songs by scale degree: chords, melody, lyrics"
+      },
       "description": {
         "vi": "Viết hợp âm và giai điệu bằng phím 1–7, nghe ngay, chia đoạn và phương án, kiểm tra dấu thanh lời Việt, xuất MIDI/WAV. Lưu bài lên mây bằng tài khoản Luân Trần Audio.",
         "en": "Write chords and melodies with keys 1–7, hear them instantly, arrange sections and variants, check Vietnamese lyric tones, export MIDI/WAV. Cloud save with your Luân Trần Audio account."
       },
       "formats": [],
-      "app_name": "Nháp",
-      "win_exe": "nhap.exe",
-      "win_silent_args": ["/S"],
-      "feed": "updates/nhap-latest.json",
+      "app_name": "LTA Compose",
+      "win_exe": "lta-compose.exe",
+      "win_silent_args": [
+        "/S"
+      ],
+      "feed": "updates/compose-latest.json",
       "feed_kind": "tauri",
-      "downloads": { "macos": "download/Nhap_mac.dmg", "windows": "download/Nhap_win_setup.exe" }
+      "downloads": {
+        "macos": "download/LTACompose_mac.dmg",
+        "windows": "download/LTACompose_win_setup.exe"
+      }
     }
   ]
 }
