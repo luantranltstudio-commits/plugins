@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
-  "notes": "Giao diện mới chia 5 khu theo đường tín hiệu (Input, Glue, Color, Space, Loudness). Amount tách thành 3 núm Glue / Color / Space để chỉnh riêng nén, màu tiếng và độ rộng; để 3 núm bằng nhau thì nghe như bản cũ. Thêm meter sweet spot cho Input và meter nén 3 band.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.0.2"
+  "version": "1.0.3",
+  "notes": "Giao diện màu mới: nhôm đen, chữ kem, nhấn đỏ cam. Khu Space có thêm đồng hồ độ rộng stereo: mono sáng đèn giữa, càng rộng càng lan ra hai bên, đỏ là nên kiểm tra mono. Âm thanh giữ nguyên.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.0.3"
 }
