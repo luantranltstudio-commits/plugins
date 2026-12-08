@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "notes": "First test build: LUFS / true peak / LRA meter, file analysis, live view on phone and iPad (scan QR), rest reminder.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.0"
+  "version": "1.0.1",
+  "notes": "New layout: Integrated is the main panel with the spectrum beside it, then true peak (green, orange near 0 dBTP, red over), stereo and history. PHONE is now WIRELESS, with the same layout on phone and tablet. First Windows version.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.1"
 }
