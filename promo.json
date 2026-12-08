@@ -1,0 +1,13 @@
+{
+  "enabled": false,
+  "label": { "vi": "Gợi ý cho bạn", "en": "Recommended" },
+  "items": [
+    {
+      "image": "https://luantranltstudio-commits.github.io/plugins/img/ten-anh.jpg",
+      "title": { "vi": "Tên sản phẩm", "en": "Product name" },
+      "text": { "vi": "Một câu giới thiệu ngắn", "en": "One short line" },
+      "cta": { "vi": "Xem ngay", "en": "Learn more" },
+      "url": "https://link-affiliate-cua-ban"
+    }
+  ]
+}
