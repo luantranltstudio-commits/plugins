@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
-  "notes": "Giao diện màu mới: nhôm đen, chữ kem, nhấn đỏ cam. Khu Space có thêm đồng hồ độ rộng stereo: mono sáng đèn giữa, càng rộng càng lan ra hai bên, đỏ là nên kiểm tra mono. Âm thanh giữ nguyên.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.0.3"
+  "version": "1.0.4",
+  "notes": "Mở plugin là ở trạng thái tối ưu và an toàn: Auto tự chỉnh Input về sweet spot khi phát nhạc lần đầu, Loudness mặc định 0 dB. Đèn LIMIT thành cột dọc sáng từ trên xuống cho dễ đọc. Project cũ mở lên giữ nguyên thông số.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.0.4"
 }
