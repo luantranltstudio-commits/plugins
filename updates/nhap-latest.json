@@ -1,11 +1,19 @@
 {
   "version": "0.1.0",
-  "notes": "Bản cài: thêm mô tả ngắn (chạy build Windows lần đầu)",
-  "pub_date": "2026-12-08T07:07:41.976Z",
+  "notes": "Bản đầu tiên: sáng tác theo bậc (phím 1–7), chia đoạn và phương án, liên ba, chọn nhiều nốt, tiếng piano thật, kiểm tra dấu thanh lời Việt, xuất MIDI/WAV, đăng nhập tài khoản Luân Trần Audio, lưu bài lên mây",
+  "pub_date": "2026-12-08T07:11:29.057Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnVjSjRPeis5czRrWUoyZXAvcHJQMmU3c3gwbkR1Q2QvS0IwekRCRDlqbkxZSjdlVm1vWldnRVc3ZnhMc291Y1J1WjRyYjdHb1JhMUhpTEJLTnl5aWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEzNjYwCWZpbGU6TmjDoXBfMC4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4wCmMvd0xjRDBmMXFMQ2NjcHNPV29nMTBTQUY3b3FiOFQ5cy95dTJvZ3gyM2FaaFRkM0YzR2x4d0J0Ym9LQXBqdm9OUTVsd2hqQWVsUjBmbjlvSXZRcEFnPT0K",
       "url": "https://luantranltstudio-commits.github.io/plugins/updates/Nhap_0.1.0_win_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhic1hBRWlVTTNXbEY4clJseHFkMHpUOGFtWGNydWhlR0YrYTVmT1FPQ01ad2YybTFNdDljbTVVTnJRRSsxbjFxSEpkdXhVQUwzZGNGTVV5VThoT1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEzODgzCWZpbGU6TmjDoXAuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wClRVNjhGa3ZlWmFlblRTZm9rWXcwNm0rNDZHeURjL2tqZUsyQ2xwdFdrdlBndnh4K1dEK25QNDcxemViYml5U3VhNlNWSGl5MEIzK3JPbElzSkZDQkR3PT0K",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/Nhap_0.1.0_mac_universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhic1hBRWlVTTNXbEY4clJseHFkMHpUOGFtWGNydWhlR0YrYTVmT1FPQ01ad2YybTFNdDljbTVVTnJRRSsxbjFxSEpkdXhVQUwzZGNGTVV5VThoT1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEzODgzCWZpbGU6TmjDoXAuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wClRVNjhGa3ZlWmFlblRTZm9rWXcwNm0rNDZHeURjL2tqZUsyQ2xwdFdrdlBndnh4K1dEK25QNDcxemViYml5U3VhNlNWSGl5MEIzK3JPbElzSkZDQkR3PT0K",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/Nhap_0.1.0_mac_universal.app.tar.gz"
     }
   }
 }

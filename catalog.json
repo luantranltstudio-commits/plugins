@@ -57,6 +57,26 @@
       "feed": "updates/latest.json",
       "feed_kind": "tauri",
       "downloads": { "macos": "download/MixReady_mac.dmg", "windows": "download/MixReady_win_setup.exe" }
+    },
+    {
+      "id": "nhap",
+      "name": "Nháp",
+      "kind": "app",
+      "icon": "app",
+      "color": "#ff5d4f",
+      "category": { "vi": "Sáng tác", "en": "Songwriting" },
+      "tagline": { "vi": "Phác bài hát theo bậc: hợp âm, giai điệu, lời", "en": "Sketch songs by scale degree: chords, melody, lyrics" },
+      "description": {
+        "vi": "Viết hợp âm và giai điệu bằng phím 1–7, nghe ngay, chia đoạn và phương án, kiểm tra dấu thanh lời Việt, xuất MIDI/WAV. Lưu bài lên mây bằng tài khoản Luân Trần Audio.",
+        "en": "Write chords and melodies with keys 1–7, hear them instantly, arrange sections and variants, check Vietnamese lyric tones, export MIDI/WAV. Cloud save with your Luân Trần Audio account."
+      },
+      "formats": [],
+      "app_name": "Nháp",
+      "win_exe": "nhap.exe",
+      "win_silent_args": ["/S"],
+      "feed": "updates/nhap-latest.json",
+      "feed_kind": "tauri",
+      "downloads": { "macos": "download/Nhap_mac.dmg", "windows": "download/Nhap_win_setup.exe" }
     }
   ]
 }
