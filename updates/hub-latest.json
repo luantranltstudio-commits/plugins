@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "- Giao diện tủ rack analog: mặt nhôm xước, ốc chrome, hông gỗ sồi\n- Mỗi máy có biểu tượng riêng chuyển động (bật/tắt bằng nút CHUYỂN ĐỘNG)\n- 4 tab: Thư viện tổng / Plugin / App / Sắp ra mắt\n- LTA Equalizer đổi tên thành LTA Vocal",
-  "pub_date": "2026-12-08T08:15:33.475Z",
+  "version": "1.2.1",
+  "notes": "- Thêm LTA Meter (đo loudness, xem realtime trên điện thoại) vào thư viện, có mặt máy kim LU riêng",
+  "pub_date": "2026-12-08T13:07:34.399Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnNjNU52Mkx0cVVEZk8waEp6R1hyMVRVMnBpMnYzNDR6Q2hKbkdDSUNLSE5lNVdxbHVVMWthQ2VwMDYzc3ZpeHF2Umx1dE9qS0paQ0tkUU1XUkxOdEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE3NzMwCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjAKckFYS2R4SlpMc0RxelF5TkIrWEd5anNZY3FITU5MSFZhMXB5TGtEYnBiazh0WUV1YmdleExOOVg4RGNreEFqUVpESE1MNEtIQmZjTUZ3QWFyUENQQWc9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.0_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmdaS3lEbmRseStNYXkzV0ZMbE9QMDUrS0l4SmhOeW1LaGI4SnY1K1pEOFZMTEsxMUIxMzRJYXRxV3VXTFBkV25mUEczdWlWQzQwQXI2dVBlVytqN2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM1MjUwCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEKbjdjTUZadklNRHNTL1F3b1BzYXhmeitTZU9zZUpPWkhidm5lNCtCQkppaGdaOE5oZVBRN3d0SXAvcXBwVExqd3ErQlJHOHBrZzZ2TkwzazNDaGwwQWc9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.1_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnNjNU52Mkx0cVVEZk8waEp6R1hyMVRVMnBpMnYzNDR6Q2hKbkdDSUNLSE5lNVdxbHVVMWthQ2VwMDYzc3ZpeHF2Umx1dE9qS0paQ0tkUU1XUkxOdEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE3NzMwCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjAKckFYS2R4SlpMc0RxelF5TkIrWEd5anNZY3FITU5MSFZhMXB5TGtEYnBiazh0WUV1YmdleExOOVg4RGNreEFqUVpESE1MNEtIQmZjTUZ3QWFyUENQQWc9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.0_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmdaS3lEbmRseStNYXkzV0ZMbE9QMDUrS0l4SmhOeW1LaGI4SnY1K1pEOFZMTEsxMUIxMzRJYXRxV3VXTFBkV25mUEczdWlWQzQwQXI2dVBlVytqN2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM1MjUwCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEKbjdjTUZadklNRHNTL1F3b1BzYXhmeitTZU9zZUpPWkhidm5lNCtCQkppaGdaOE5oZVBRN3d0SXAvcXBwVExqd3ErQlJHOHBrZzZ2TkwzazNDaGwwQWc9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.1_mac_universal.app.tar.gz"
     }
   }
 }
