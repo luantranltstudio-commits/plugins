@@ -1,5 +1,6 @@
 {
   "version": "1.0.5",
   "notes": "Sửa Auto: không còn đẩy Input quá tay ở bài có intro nhỏ, gặp đoạn to hơn sẽ tự hạ Input. Ba thanh nén LOW / MID / HIGH có vùng xanh cho biết mix đang cân bằng. Âm thanh giữ nguyên.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.0.5"
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.0.5",
+  "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_win_setup.exe?v=1.0.5"
 }
