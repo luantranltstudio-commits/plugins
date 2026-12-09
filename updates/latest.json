@@ -1,19 +1,15 @@
 {
-  "version": "2.1.0",
-  "notes": "Tài khoản Luân Trần Audio: đăng nhập 1 lần bằng Google hoặc email + mã 6 số, dùng chung cho mọi phần mềm Luân Trần Audio",
-  "pub_date": "2026-12-06T19:09:07.362Z",
+  "version": "2.2.0",
+  "notes": "- Giao diện mới gọn hơn: các tính năng nổi bật hiện thành thẻ có công tắc\n- Tempo & Key: app tự đo từ track của bạn, kèm độ tự tin, cảnh báo bài có tempo không ổn định (thu live)\n- Tự khớp transient với metronome để metronome gõ đúng nhịp bài\n- Thanh tiến trình và hoạt cảnh 8-bit khi quét multitrack và khi tạo project\n- Xong project hiện bảng tóm tắt, bấm để mở trong DAW\n- Bảng cập nhật có thêm Để sau / Bỏ qua bản này",
+  "pub_date": "2026-12-09T07:56:43.464Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmtkd2FPYVZZYXl0Mm1ESy9TRS9FdjhqZ251eUcvQ3lPRDFtaGg2SUQ2MFBDVjk2YmFuUHh4dElVOTkvcnZ4cWE4UlRkVmI3dk5CdmxTeE9JMkxVY0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgzODMyCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjEuMApMdG5GQVlzeUxpN1JzeFBvWkVzZi8ydWFURmhxQ3E3Y2ViMnlTMkk1SVpZZXJaZnF4c2d5NENLZXJFS3ZidWNsdUNBSzQ2WlVGOThGZHl0NUtobVlBZz09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.1.0_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhBQzhoVWdqVzIwUitzcysxRmZxMHNRczVpS1kvMlJxUGo2clZOdTBMU1A3Y09QclQyRnBocVdqdko2Z3I1UnhYWWJpRUhBcjZwVU8xTmdsR29QblFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzMDAwCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMApwOERrU3dHUDI3VVpyN2FrWDVIeHNWWWRic2pYMnhZeUxOWkFqYVVjS2dBVXFrMlFpOVYyeElHYzFsZUN2TUN0R05NdlQrdXgyM3V6ZkNYL2tTZzNBZz09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.0_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmtkd2FPYVZZYXl0Mm1ESy9TRS9FdjhqZ251eUcvQ3lPRDFtaGg2SUQ2MFBDVjk2YmFuUHh4dElVOTkvcnZ4cWE4UlRkVmI3dk5CdmxTeE9JMkxVY0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgzODMyCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjEuMApMdG5GQVlzeUxpN1JzeFBvWkVzZi8ydWFURmhxQ3E3Y2ViMnlTMkk1SVpZZXJaZnF4c2d5NENLZXJFS3ZidWNsdUNBSzQ2WlVGOThGZHl0NUtobVlBZz09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.1.0_mac_universal.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmw3S0ZUVnorMHl4Q2l5S2tabmtGSTRiVUdaUW80WnF4WVcvcmtZMlVXSnZUWEpHU3VOcmFZZ3FMYStwVkdDNWoreFVIdm1mbEZobjZWOXEyNStKOFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg0MTQ2CWZpbGU6TWl4IFJlYWR5XzIuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjEuMApYTnpBQVVHWjdScXRRczNGOFFnOU5UTEFOYS9jVENBWUFKc3F6dUlkM0xWL2FLdFhGeGVqa3QyNHZEZFpjckpsSU0xM1kxVWdVeXFvWGZEMGlqNWpBQT09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.1.0_win_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhBQzhoVWdqVzIwUitzcysxRmZxMHNRczVpS1kvMlJxUGo2clZOdTBMU1A3Y09QclQyRnBocVdqdko2Z3I1UnhYWWJpRUhBcjZwVU8xTmdsR29QblFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzMDAwCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMApwOERrU3dHUDI3VVpyN2FrWDVIeHNWWWRic2pYMnhZeUxOWkFqYVVjS2dBVXFrMlFpOVYyeElHYzFsZUN2TUN0R05NdlQrdXgyM3V6ZkNYL2tTZzNBZz09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.0_mac_universal.app.tar.gz"
     }
   }
 }
