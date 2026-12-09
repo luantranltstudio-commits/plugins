@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LTA 2Bus – User Manual</title>
+<style>
+:root {
+  --bg: #0b0b0b; --panel: #141414; --panel2: #1a1a1a; --line: rgba(255,255,255,.08);
+  --text: #f1ebdd; --mid: #c3bcae; --dim: #8a9099; --accent: #ff5a3c; --accentHi: #ffb09a;
+  --green: #5bd68a; --warn: #ff9a1f; --danger: #ff2b2b; --hot: #ffc247;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 400 16px/1.65 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif; }
+a { color: var(--accentHi); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 80px; }
+header.hero { padding: 56px 0 28px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.eyebrow { font: 800 12px/1 -apple-system, sans-serif; letter-spacing: .3em; color: var(--accent); }
+h1 { font: 900 clamp(40px, 8vw, 64px)/1.02 -apple-system, "Inter", sans-serif; letter-spacing: -.02em; margin: 14px 0 12px; }
+h1 b { color: var(--accent); }
+.lead { color: var(--mid); font-size: 18px; max-width: 640px; margin: 0; }
+.meta { color: var(--dim); font-size: 13px; margin-top: 14px; }
+nav.toc { margin: 28px 0 8px; padding: 18px 20px; background: var(--panel); border-radius: 12px; border: 1px solid var(--line); }
+nav.toc b { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .22em; color: var(--dim); margin-bottom: 12px; }
+nav.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 28px; font-size: 15px; }
+nav.toc li { margin: 3px 0; break-inside: avoid; }
+nav.toc a { color: var(--text); text-decoration: none; }
+nav.toc a:hover { color: var(--accentHi); }
+h2 { font: 800 26px/1.2 -apple-system, "Inter", sans-serif; margin: 56px 0 14px; padding-top: 8px; display: flex; align-items: center; gap: 12px; }
+h2::before { content: ""; width: 4px; height: 22px; border-radius: 2px; background: var(--accent); flex: none; }
+h3 { font: 700 18px/1.3 -apple-system, "Inter", sans-serif; margin: 30px 0 8px; color: var(--text); }
+p, li { color: #e4ddcf; }
+ul, ol { padding-left: 22px; }
+li { margin: 5px 0; }
+.ui { font: 800 .78em/1 -apple-system, sans-serif; letter-spacing: .12em; padding: 3px 7px; border-radius: 5px;
+  background: #222; border: 1px solid rgba(255,255,255,.12); color: var(--text); white-space: nowrap; }
+.c-green { color: var(--green); font-weight: 700; } .c-warn { color: var(--warn); font-weight: 700; }
+.c-red { color: var(--danger); font-weight: 700; } .c-acc { color: var(--accent); font-weight: 700; } .c-hot { color: var(--hot); font-weight: 700; }
+figure { margin: 18px 0 8px; }
+figure img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+figure.phone { max-width: 340px; }
+figure.crop-s { max-width: 560px; }
+figure.crop-xs { max-width: 400px; }
+figure.tall { max-width: 300px; }
+figure.half { max-width: 340px; }
+figcaption { color: var(--dim); font-size: 13px; margin-top: 8px; }
+.tip, .note { padding: 14px 16px; border-radius: 10px; margin: 16px 0; font-size: 15px; }
+.tip { background: rgba(91,214,138,.07); border: 1px solid rgba(91,214,138,.3); }
+.note { background: rgba(255,154,31,.07); border: 1px solid rgba(255,154,31,.35); }
+.tip > b:first-child, .note > b:first-child { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .2em; margin-bottom: 8px; }
+.tip > b:first-child { color: var(--green); } .note > b:first-child { color: var(--warn); }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 520px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 800 11px/1.2 -apple-system, sans-serif; letter-spacing: .16em; color: var(--dim); text-transform: uppercase; }
+td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 10px 0 10px 48px; border-bottom: 1px solid var(--line); margin: 0; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 10px; width: 30px; height: 30px; border-radius: 50%;
+  border: 1.5px solid var(--accent); color: var(--accent); font: 800 14px/27px -apple-system, sans-serif; text-align: center; }
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 16px 0; font: 800 12px/1 -apple-system, sans-serif; letter-spacing: .14em; }
+.flow span { padding: 8px 10px; border-radius: 6px; background: var(--panel2); border: 1px solid var(--line); }
+.flow i { color: var(--accent); font-style: normal; }
+.review { margin-top: 64px; padding: 20px 22px; border-radius: 12px; border: 1px dashed rgba(255,90,60,.55); background: rgba(255,90,60,.05); }
+.review h2 { margin-top: 0; font-size: 20px; }
+footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (max-width: 640px) { nav.toc ol { columns: 1; } h2 { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">LUÂN TRẦN AUDIO · USER MANUAL</div>
+  <h1>LTA <b>2BUS</b></h1>
+  <p class="lead">LTA 2Bus goes on your mix bus (the 2-bus). It balances the mix and holds it together, adds warmth and weight, opens up the top end and makes the song louder without clipping. There are only a few knobs, each one drives its own section, and lamps tell you whether you are in the right range or overdoing it.</p>
+  <div class="meta">Version 1.1.0 · Mac (VST3, AU) · Windows (VST3) · <a href="index.html">Tiếng Việt</a></div>
+</header>
+
+<nav class="toc">
+  <b>CONTENTS</b>
+  <ol>
+    <li><a href="#install">Installing and signing in</a></li>
+    <li><a href="#what">What the plugin does</a></li>
+    <li><a href="#start">Get started in 1 minute</a></li>
+    <li><a href="#layout">What is on the screen</a></li>
+    <li><a href="#input">INPUT and AUTO GAIN</a></li>
+    <li><a href="#glue">RADIO READY: balancing the three bands</a></li>
+    <li><a href="#color">COLOR: warmth and weight</a></li>
+    <li><a href="#space">SPACE: wider highs</a></li>
+    <li><a href="#loudness">LOUDNESS: making it louder</a></li>
+    <li><a href="#details">DETAILS: Bass, Mid, Treble, Width</a></li>
+    <li><a href="#compare">A/B, COMPARE and presets</a></li>
+    <li><a href="#meters">Reading the meters</a></li>
+    <li><a href="#tips">Tips</a></li>
+    <li><a href="#other">Window size, updates, bug reports</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#specs">Specifications</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+<h2 id="install">Installing and signing in</h2>
+<p>The easiest way is through <b>LTA Hub</b>: open the Hub, find LTA 2Bus and click install. When a new version is out, the Hub lets you know so you can update.</p>
+<div class="table-wrap"><table>
+  <tr><th>Computer</th><th>Plugin format</th><th>Notes</th></tr>
+  <tr><td>Mac (macOS 11 or later)</td><td>VST3, AU</td><td>Runs on Apple chips (M1, M2…) and Intel</td></tr>
+  <tr><td>Windows 10, 11 (64-bit)</td><td>VST3</td><td></td></tr>
+</table></div>
+<p>A Pro Tools version (AAX) is coming in a later release.</p>
+<p><b>Sign-in:</b> you sign in once, in <b>LTA Hub</b>, home to every LTA app and plugin. If you are not signed in, the plugin shows a "Sign in to LTA Hub to continue" cover with an <span class="ui">Open LTA Hub</span> button (if Hub is not installed, the button opens the Hub download page). Once you sign in to Hub the cover goes away on its own, no need to reopen the plugin. The plugin works offline for up to 30 days; after that, just connect to the internet again.</p>
+<div class="note"><b>NOTE</b>While the cover is showing, audio is still processed normally with your saved settings; only the interface is locked. Reopened projects (including ones you receive from others) play back correctly.</div>
+
+<!-- 2 -->
+<h2 id="what">What the plugin does</h2>
+<p>Once the individual tracks are mixed, a song often still feels "loose": the drums sit in one place, the vocal in another, the top end is a little dull and the whole thing is quieter than your reference. Mix engineers usually fix this with a chain of plugins on the mix bus: a compressor for glue, saturation for warmth, EQ, stereo widening and a limiter for loudness. LTA 2Bus puts that whole chain in one plugin, already tuned so every stage works with the others.</p>
+<p>Audio flows through the plugin from left to right, exactly like the sections on the faceplate:</p>
+<div class="flow"><span>INPUT</span><i>→</i><span>RADIO READY</span><i>→</i><span>COLOR</span><i>→</i><span>SPACE</span><i>→</i><span>LOUDNESS</span><i>→</i><span>OUTPUT</span></div>
+<div class="table-wrap"><table>
+  <tr><th>Section</th><th>What it does</th><th>What you hear</th></tr>
+  <tr><td><b>INPUT</b></td><td>Sets the level going into the plugin to its "sweet spot".</td><td>No change in tone; it just lets the later sections work as intended.</td></tr>
+  <tr><td><b>RADIO READY</b></td><td>Compresses the low, mid and high bands separately to even out the mix.</td><td>The mix sounds balanced, holds together and feels tighter, finished like a record on the radio.</td></tr>
+  <tr><td><b>COLOR</b></td><td>Gentle saturation in each band.</td><td>Warmer, thicker, more body.</td></tr>
+  <tr><td><b>SPACE</b></td><td>Lifts the sides of the mid and high bands.</td><td>An open, wider top end, while the centre (vocal, kick, bass) stays solid.</td></tr>
+  <tr><td><b>LOUDNESS</b></td><td>Pushes the signal into a limiter.</td><td>A louder song whose peaks never go over 0 dB.</td></tr>
+  <tr><td><b>DETAILS</b></td><td>3-band EQ and overall stereo width.</td><td>More or less low end, mids, highs; a narrower or wider mix.</td></tr>
+</table></div>
+<p>LTA 2Bus is made for the <b>mix bus</b>: a song that is being mixed, not yet mastered. You can mix "into" it from the start (put the plugin on the mix bus first, then mix the tracks), or insert it near the end.</p>
+
+<!-- 3 -->
+<h2 id="start">Get started in 1 minute</h2>
+<ol class="steps">
+  <li>Insert LTA 2Bus on your <b>mix bus</b> (called Master, Stereo Out or 2-Bus depending on your DAW). If there is already a limiter or a meter on the mix bus, put LTA 2Bus <b>before</b> them.</li>
+  <li>Play the fullest part of the song (the chorus, for example). The plugin listens for about 10 seconds and sets <b>Gain</b> for you. The <span class="ui">AUTO GAIN</span> button turns green, and the lamp under the Gain knob turns green and reads <span class="c-green">SWEET SPOT</span>.</li>
+  <li>Turn <b>Amount</b> (the big knob in the middle) to hear the mix come together. The default is 50%, pointer straight up. Watch the LOW, MID and HIGH bars: a bar that stops inside its green box is about right.</li>
+  <li>Turn up <b>Drive</b> if you want the mix warmer and thicker. Turn up <b>Spread</b> if you want the top end wider and more open.</li>
+  <li>Turn up <b>Push</b> to make the song louder. The default is 0, where the limiter only catches peaks. The <span class="c-hot">HOT</span> lamp getting brighter means you are squeezing a lot; <span class="c-red">CLIP</span> lighting up means you have gone too far.</li>
+  <li>Press <span class="ui">COMPARE</span> to hear the original <b>at the same loudness</b>. If the processed version really sounds better (not just louder), your settings are right.</li>
+</ol>
+<div class="tip"><b>TIP</b>Not sure where to start? Open the preset menu in the top bar, try <span class="ui">Gentle</span>, <span class="ui">Punch</span> or <span class="ui">Warm</span>, and adjust from there.</div>
+
+<!-- 4 -->
+<h2 id="layout">What is on the screen</h2>
+<figure><img src="img/main.jpg" alt="LTA 2Bus main window"><figcaption>The main window while music is playing.</figcaption></figure>
+<div class="table-wrap"><table>
+  <tr><th>Where</th><th>What</th></tr>
+  <tr><td>Top bar</td><td>Presets, A/B, language button, bug report button, <span class="ui">COMPARE</span>, <span class="ui">DETAILS</span>, window size.</td></tr>
+  <tr><td>INPUT section (left)</td><td>The <b>Gain</b> knob, the input meter and the <span class="ui">AUTO GAIN</span> button.</td></tr>
+  <tr><td>RADIO READY section (centre)</td><td>The big <b>Amount</b> knob and the LOW, MID, HIGH compression bars.</td></tr>
+  <tr><td>COLOR and SPACE sections</td><td>The <b>Drive</b> and <b>Spread</b> knobs, each section with its own <span class="ui">BYPASS</span> button. Under Spread is the stereo width meter.</td></tr>
+  <tr><td>LOUDNESS section (right)</td><td>The <b>Push</b> knob, a <span class="ui">BYPASS</span> button, the LIMIT column, the LAST and MAX readouts, and the HOT and CLIP lamps.</td></tr>
+  <tr><td>Bottom bar</td><td>Version, CPU load, <b>LUFS</b>, <b>PEAK</b> and <b>OUTPUT</b>.</td></tr>
+</table></div>
+<h3>Top bar</h3>
+<figure><img src="img/topbar.jpg" alt="Top bar."><figcaption>Top bar.</figcaption></figure>
+<ul>
+  <li><b>Preset name</b> and the ◀ ▶ arrows: choose a preset (see <a href="#compare">A/B, COMPARE and presets</a>).</li>
+  <li><span class="ui">A</span> <span class="ui">B</span>: two sets of settings to compare.</li>
+  <li><span class="ui">EN</span> / <span class="ui">VI</span>: choose the language (English or Tiếng Việt) for messages, tooltips and menus. The choice is shared by every LTA plugin and LTA Hub. Section and knob names stay in English, like real hardware.</li>
+  <li><b>Bug icon</b>: report a bug to Luân Trần Audio.</li>
+  <li><span class="ui">COMPARE</span>: hear the original at the same loudness.</li>
+  <li><span class="ui">DETAILS</span>: opens an extra row with the Bass, Mid, Treble and Width knobs.</li>
+  <li><b>Percentage box</b> (100%): window size.</li>
+  <li><b>Update tag</b>: only appears when a new version is available.</li>
+</ul>
+<h3>Bottom bar</h3>
+<figure><img src="img/bottombar.jpg" alt="Bottom bar."><figcaption>Bottom bar.</figcaption></figure>
+<p>On the left are the version number and the CPU load of the plugin. On the right are loudness (<b>LUFS</b>), the output peak (<b>PEAK</b>) and the <b>OUTPUT</b> level (see <a href="#meters">Reading the meters</a>).</p>
+<p>All your settings (knobs, A/B, the selected preset, window size, whether DETAILS is open) are saved with the project. Reopen the project and everything is as you left it.</p>
+
+<!-- 5 -->
+<h2 id="input">INPUT and AUTO GAIN</h2>
+<figure class="tall"><img src="img/input.jpg" alt="The INPUT section"><figcaption>The INPUT section: Gain knob, input meter, AUTO GAIN switched on.</figcaption></figure>
+<p>Compressors and saturation react to <b>how loud the signal coming in is</b>. With the Amount knob in the same position, a loud input gets compressed a lot and a quiet input hardly at all. That is why LTA 2Bus has a "sweet spot" at an input level of <b>−18 LUFS</b>: at that level the knobs, and the green zones on the meters, behave exactly as designed.</p>
+<h3>Input meter</h3>
+<ul>
+  <li>The LED bar runs from −30 to −6 LUFS, 1 dB per LED. The green bracket underneath (−21 to −15) is the sweet spot.</li>
+  <li>The round lamp and the text below it tell you what to do:
+    <ul>
+      <li><span class="c-green">SWEET SPOT</span>: the input level is right.</li>
+      <li><span class="c-acc">TURN UP x dB</span>: the input is too quiet, turn Gain up by that many dB.</li>
+      <li><span class="c-red">TURN DOWN x dB</span>: the input is too loud, turn Gain down by that many dB.</li>
+      <li>PLAY THE MIX: no audio yet, start playback.</li>
+    </ul>
+  </li>
+  <li>The lamp and the advice follow the average loudness of roughly the last 1.5 seconds, so they do not jump around with every drum hit.</li>
+</ul>
+<h3>AUTO GAIN</h3>
+<p>You do not have to set Gain yourself. Every time you insert a new instance, <span class="ui">AUTO GAIN</span> switches on and waits for music:</p>
+<div class="table-wrap"><table>
+  <tr><th>Button reads</th><th>Meaning</th></tr>
+  <tr><td>WAITING FOR AUDIO</td><td>Waiting for you to play something.</td></tr>
+  <tr><td>MEASURING x%</td><td>Listening. The plugin needs about <b>10 seconds of music</b>; silent parts do not count.</td></tr>
+  <tr><td><span class="c-green">ON · WATCHING LEVEL</span></td><td>Gain has been set. From now on the plugin keeps watching: if a part of the song is much louder (a quiet intro followed by a very loud chorus, say), it <b>lowers</b> Gain on its own. It never raises Gain by itself.</td></tr>
+  <tr><td>OFF · CLICK TO RUN</td><td>Auto is off. Click to measure again from scratch.</td></tr>
+</table></div>
+<ul>
+  <li>Click the button while Auto is on to switch it off. Gain stays where it was set.</li>
+  <li><b>Turning the Gain knob by hand switches Auto off</b>, so the two of you never fight over the knob.</li>
+  <li>When you reopen an old project, Auto does not run again; Gain stays exactly as you saved it.</li>
+  <li>Gain ranges from −12 to +12 dB. It only changes the level going into the plugin, not the final output level (that is what OUTPUT is for).</li>
+</ul>
+<div class="tip"><b>TIP</b>For Auto to hear the song correctly, play the part with <b>the most instruments</b>. If Auto happened to measure a quiet intro, click the button twice (off, then on) while the chorus is playing to measure again.</div>
+
+<!-- 6 -->
+<h2 id="glue">RADIO READY: balancing the three bands</h2>
+<figure class="tall"><img src="img/glue.jpg" alt="The RADIO READY section"><figcaption>The RADIO READY section: the Amount knob and the LOW, MID, HIGH compression bars. All three bands are inside their green zones.</figcaption></figure>
+<p>RADIO READY brings the mix to a <b>balanced</b>, ready-to-release state. Inside it is a <b>3-band</b> compressor: low (LOW), mid (MID) and high (HIGH). Each band is compressed on its own, so a strong kick or bass does not pull the vocal and hi-hats down with it the way a single full-range compressor would. The band split is linear-phase: when the three bands are added back together, nothing gets out of phase.</p>
+<ul>
+  <li><b>Amount knob</b> (0–100%): turn it up for more compression, a tighter, more balanced mix. The plugin makes up the level lost to compression automatically.</li>
+  <li><b>The red marks from about 75% upward</b> are the dense zone. It works for music that should feel thick and pushed (EDM, heavy rock), but it can easily take the punch out of a mix.</li>
+  <li><b>The default, 50%</b> (pointer straight up), is a safe setting for most songs.</li>
+</ul>
+<h3>The LOW, MID and HIGH bars</h3>
+<p>Each bar lights from left to right and shows how many dB that band is being compressed (0 to 3 dB). The number on the right is the current gain reduction. Each bar has a <b>green box</b>: that is how much a well-balanced mix is compressed at the default 50%. The box <b>stays put</b>, it does not follow the knob: turn Amount until the LOW and MID bars sit in their green boxes and the mix is balanced (the HIGH bar usually stays still, see the note below). LEDs before the box are orange, inside it green, past it red.</p>
+<p>At an Amount of 50%, where a bar stops against its box also tells you how that band sits in the mix:</p>
+<ul>
+  <li>The bar stops <b>inside the green box</b> and the number is <span class="c-green">green</span>: that band is being compressed by a healthy amount.</li>
+  <li>The bar stops <b>before the green box</b>, only <span class="c-acc">orange</span> LEDs lit: that band is compressed less than usual. Often that band is a little thin in the mix.</li>
+  <li>The bar runs <b>past the green box</b> into the <span class="c-red">red</span>: that band is compressed more than usual. Often that band is too strong in the mix (bass too loud, mids too thick).</li>
+</ul>
+<div class="note"><b>A STILL HIGH BAR IS NORMAL</b>On a typical mix the high band is barely compressed at all. The HIGH bar only moves when the top end is harsh (hi-hats, strong "s" sounds). Then RADIO READY tames that harshness for you.</div>
+<p>These three bars help you check the <b>low, mid and high balance</b> of your mix. One band in the red while the other two are green is a sign to turn that band down on the source tracks (or with Bass, Mid, Treble under DETAILS).</p>
+
+<!-- 7 -->
+<h2 id="color">COLOR: warmth and weight</h2>
+<figure class="half"><img src="img/color.jpg" alt="The COLOR section"><figcaption>The COLOR section: Drive knob and BYPASS button.</figcaption></figure>
+<p>COLOR is saturation: a very gentle distortion, like audio passing through analog gear. The result is a warmer, thicker mix that "sits forward", with quiet details lifted a little.</p>
+<ul>
+  <li><b>Drive knob</b> (0–100): turn it up for more warmth and weight. The default is 50.</li>
+  <li>The saturation works <b>on each band separately</b> (low, mid, high), both <b>before and after</b> the compressor. Because the bands are split, a loud bass does not smear distortion into the vocal or the top end, so the sound stays clean even with Drive turned up.</li>
+  <li><span class="ui">BYPASS</span> button: switches off just the COLOR section so you can hear the difference. A lit button means COLOR is off, and the Drive knob dims. The plugin's latency does not change when you press it, so you can toggle it freely during playback.</li>
+</ul>
+<figure class="crop-s"><img src="img/bypass.jpg" alt="COLOR and LOUDNESS bypassed"><figcaption>COLOR and LOUDNESS bypassed: their BYPASS buttons light up red-orange and that section's knobs and meters dim. SPACE is still running.</figcaption></figure>
+
+<!-- 8 -->
+<h2 id="space">SPACE: wider highs</h2>
+<figure class="half"><img src="img/space.jpg" alt="The SPACE section"><figcaption>The SPACE section: Spread knob, BYPASS button and stereo width meter.</figcaption></figure>
+<p>SPACE lifts the <b>sides</b> of the mid and high bands. The top end opens up and gets wider, while the centre (vocal, kick, bass, snare) stays where it is. The low band is left alone, so the bass stays solid and nothing drops out in mono.</p>
+<ul>
+  <li><b>Spread knob</b> (0–100): turn it up for a wider sound. The default is 50.</li>
+  <li><span class="ui">BYPASS</span> button: switches off just the SPACE section, like the COLOR bypass.</li>
+</ul>
+<h3>Width meter</h3>
+<p>The row of LEDs under the Spread knob shows <b>how wide the output is</b>. A mono signal lights only the centre LED; the wider the mix, the further the LEDs spread to both sides.</p>
+<ul>
+  <li><span class="c-green">Green</span>: normal width. A typical mix lights about 4 green LEDs on each side.</li>
+  <li><span class="c-acc">Orange</span>: quite wide.</li>
+  <li><span class="c-red">Red</span>: the sides are as loud as the centre. Check the mix in mono to make sure nothing disappears on phone speakers or small Bluetooth speakers.</li>
+</ul>
+
+<!-- 9 -->
+<h2 id="loudness">LOUDNESS: making it louder</h2>
+<figure class="tall"><img src="img/loudness.jpg" alt="The LOUDNESS section with Push at +5 dB"><figcaption>The LOUDNESS section with Push at +5 dB: the LIMIT column shows about 4 dB of limiting and the HOT lamp is lit.</figcaption></figure>
+<p>The last section is a limiter. It keeps the peaks <b>from ever going above −0.1 dBFS</b>, including peaks that fall between two samples (true peaks), so the output never clips.</p>
+<ul>
+  <li><b>Push knob</b> (0 to +12 dB): pushes the signal into the limiter. However many dB you turn it up, the song gets about that much louder while the limiter shaves off the peaks.</li>
+  <li><b>Default 0 dB:</b> the limiter only catches stray peaks and hardly changes the sound.</li>
+  <li><span class="ui">BYPASS</span> button: switches off both Push and the limiter. With it off, peaks can go above 0 dB, so keep an eye on the PEAK readout.</li>
+</ul>
+<h3>The LIMIT column, LAST and MAX</h3>
+<ul>
+  <li>The <b>LIMIT column</b> lights from the top down and shows how many dB the limiter is reducing (0 to 6 dB, 0.5 dB per LED).</li>
+  <li><b>LAST</b>: the most recent limiting. The number is held so you have time to read it, and goes back to 0 after 3 seconds without limiting.</li>
+  <li><b>MAX</b>: the heaviest limiting since the last reset. It turns red at 3 dB or more. <b>Click MAX</b> to reset it.</li>
+</ul>
+<h3>The HOT and CLIP lamps</h3>
+<ul>
+  <li><span class="c-hot">HOT</span> starts to glow when the combined gain reduction of RADIO READY and the limiter goes past about 1.5 dB, and is fully lit at about 4.5 dB. It tells you the mix is being squeezed hard.</li>
+  <li><span class="c-red">CLIP</span> lights when the limiter alone reduces 3 dB or more. This is <b>not real clipping</b> (the limiter still holds the peaks below 0 dB); it is a reminder that pushing further easily brings audible distortion and loses drum punch.</li>
+</ul>
+<div class="tip"><b>TIP</b>CLIP flashing now and then on the biggest drum hits is fine. If it stays lit, lower Push by 1–2 dB. On a mix bus, 1–3 dB of limiting is enough for a loud, tidy mix; save the real loudness for mastering.</div>
+
+<!-- 10 -->
+<h2 id="details">DETAILS: Bass, Mid, Treble, Width</h2>
+<figure><img src="img/details.jpg" alt="The window with DETAILS open"><figcaption>Press DETAILS to open an extra row with the Bass, Mid, Treble and Width knobs.</figcaption></figure>
+<p>Press <span class="ui">DETAILS</span> in the top bar to open an extra row of knobs. Press it again to close it. The knobs keep working while the row is closed.</p>
+<div class="table-wrap"><table>
+  <tr><th>Knob</th><th>What it does</th><th>Range</th></tr>
+  <tr><td><b>Bass</b></td><td>Adds or removes low end (shelf, around 180 Hz and below).</td><td class="num">−6 to +6 dB</td></tr>
+  <tr><td><b>Mid</b></td><td>Adds or removes midrange (wide bell, around 640 Hz).</td><td class="num">−6 to +6 dB</td></tr>
+  <tr><td><b>Treble</b></td><td>Adds or removes top end (shelf, around 10 kHz and above).</td><td class="num">−6 to +6 dB</td></tr>
+  <tr><td><b>Width</b></td><td>Stereo width of the whole mix. 100% leaves it unchanged, 0% is mono, 200% is twice as wide.</td><td class="num">0 to 200%</td></tr>
+</table></div>
+<ul>
+  <li><b>Bass, Mid and Treble come before RADIO READY.</b> Turn up Bass and more low end goes into the compressor, so the LOW bar compresses more too. That is how mix bus EQ works on analog consoles: the EQ "drives" the compressor.</li>
+  <li><b>Width comes after LOUDNESS</b>, just before OUTPUT. Unlike Spread (which only widens the mids and highs), Width widens or narrows <b>the whole mix</b>, bass included.</li>
+</ul>
+<div class="note"><b>NOTE</b>Width above 120% can easily make the mix thin in mono. If you want a wider mix, try Spread first, since Spread leaves the low end alone.</div>
+
+<!-- 11 -->
+<h2 id="compare">A/B, COMPARE and presets</h2>
+<h3>COMPARE: hear the original at the same loudness</h3>
+<figure><img src="img/compare.jpg" alt="COMPARE switched on"><figcaption>With COMPARE on, the button reads ORIGINAL and the faceplate gets an orange outline: you are hearing the original.</figcaption></figure>
+<p>Our ears always think the louder version is the "better" one. That is why comparing before and after with your DAW's bypass button often leads to overdoing it. <span class="ui">COMPARE</span> solves this:</p>
+<ul>
+  <li>Press <span class="ui">COMPARE</span>: you hear <b>the unprocessed original</b>, matched to <b>the same loudness</b> as the processed signal. The button changes to <span class="ui">ORIGINAL</span> and the faceplate gets an orange outline.</li>
+  <li>Press it again to go back to the processed sound.</li>
+  <li>The original is delayed by exactly the plugin's latency, so the music does not skip when you switch.</li>
+  <li>Loudness is matched over the last 3 seconds and changes smoothly over about 1 second, so right after you press it you may hear the level glide slightly. That is normal.</li>
+</ul>
+<div class="tip"><b>TIP</b>If the original sounds more natural and open when you press COMPARE, you are overdoing it. Bring Amount, Drive or Push down until the processed version is clearly better.</div>
+
+<h3>A/B: two sets of settings</h3>
+<ul>
+  <li><span class="ui">A</span> and <span class="ui">B</span> are two separate sets of settings. The first time you press B, it is copied from A; then change B however you like.</li>
+  <li>Switch between A and B to compare two approaches. The lit button is the one in use.</li>
+  <li>Both sets are saved with the project.</li>
+</ul>
+
+<h3>Presets</h3>
+<p>Click the preset name to open the menu, or click ◀ ▶ to step through presets quickly.</p>
+<div class="table-wrap"><table>
+  <tr><th>Preset</th><th>Use it when</th></tr>
+  <tr><td>Default</td><td>A safe starting point: Radio Ready, Color and Space at 50%, Push at 0 dB.</td></tr>
+  <tr><td>Gentle</td><td>Light compression and a natural sound. Good for ballads and acoustic music.</td></tr>
+  <tr><td>Punch</td><td>Tight, punchy drums with a little extra low end.</td></tr>
+  <tr><td>Warm</td><td>Warmer, rounder, a softer top end.</td></tr>
+  <tr><td>Bright &amp; Open</td><td>Brighter, airier and a little wider.</td></tr>
+  <tr><td>Wide</td><td>Wider, with an open top end.</td></tr>
+  <tr><td>Loud</td><td>Dense and loud, for pop, EDM, rap.</td></tr>
+  <tr><td>Clean Loud</td><td>Loud with little change in tone: light compression and saturation, mostly the limiter.</td></tr>
+</table></div>
+<ul>
+  <li><b>Presets do not change Gain or OUTPUT.</b> Gain has already been set to your song by AUTO GAIN, so changing presets does not mess up the input level.</li>
+  <li>Choosing a preset switches COLOR, SPACE and LOUDNESS back on if you had bypassed any of them.</li>
+  <li><b>Saving your own preset:</b> choose <span class="ui">Save preset...</span>, type a name and click Save. Your presets appear under "My presets" in the menu.</li>
+  <li><span class="ui">Show preset folder</span> opens the folder that holds your presets, so you can back them up or copy them to another computer. On Mac: <code>~/Library/Audio/Presets/Luan Tran Audio/LTA 2Bus</code>. On Windows: <code>Documents\Luan Tran Audio\LTA 2Bus Presets</code>.</li>
+</ul>
+
+<!-- 12 -->
+<h2 id="meters">Reading the meters</h2>
+<div class="table-wrap"><table>
+  <tr><th>Meter</th><th>Where</th><th>Tells you</th></tr>
+  <tr><td>Input level</td><td>INPUT section</td><td>How loud the signal entering the plugin is (after the Gain knob), in LUFS. A green lamp means you are at the −18 LUFS sweet spot. See <a href="#input">INPUT</a>.</td></tr>
+  <tr><td>LOW, MID, HIGH</td><td>RADIO READY section</td><td>How many dB each band is being compressed (0–3 dB). The green box is where a balanced mix sits. See <a href="#glue">RADIO READY</a>.</td></tr>
+  <tr><td>Width</td><td>SPACE section</td><td>How wide the output is. Red means check in mono. See <a href="#space">SPACE</a>.</td></tr>
+  <tr><td>LIMIT, LAST, MAX</td><td>LOUDNESS section</td><td>How many dB the limiter is reducing, plus the latest and the heaviest limiting. See <a href="#loudness">LOUDNESS</a>.</td></tr>
+  <tr><td>HOT, CLIP</td><td>LOUDNESS section</td><td>HOT: lots of total gain reduction. CLIP: the limiter is reducing 3 dB or more. Not real clipping.</td></tr>
+  <tr><td>LUFS</td><td>Bottom bar</td><td>Loudness of <b>the last 3 seconds</b> at the output (short-term). Handy for a quick comparison with a reference track.</td></tr>
+  <tr><td>PEAK</td><td>Bottom bar</td><td>The highest peak at the output, in dBFS, held for about 1.5 seconds so you can read it.</td></tr>
+  <tr><td>CPU</td><td>Bottom bar</td><td>The share of processing time the plugin is using (on one CPU core).</td></tr>
+</table></div>
+<h3>OUTPUT</h3>
+<p>The <b>OUTPUT</b> number in the bottom right corner is the final output level (−12 to +12 dB). Hover over the number and <b>drag up or down</b> to change it. OUTPUT comes <b>after the limiter</b>, so:</p>
+<ul>
+  <li>Lowering OUTPUT is the safe way to match levels with the plugins after it, or to leave headroom for mastering.</li>
+  <li>Raising OUTPUT above 0 dB can push peaks over 0 dBFS. If you want the song louder, use Push.</li>
+</ul>
+<div class="tip"><b>TIP</b>This plugin has no integrated (whole-song) LUFS or detailed true-peak meter. To measure the whole song carefully before release, put <b>LTA Meter</b> at the end of the mix bus, after LTA 2Bus.</div>
+
+<!-- 13 -->
+<h2 id="tips">Tips</h2>
+<ul>
+  <li><b>Mix into the plugin.</b> Put LTA 2Bus on the mix bus from the start and mix the tracks while listening through it. The balance is then set against the final sound, and you will not have to rebalance when you add the plugin near the end.</li>
+  <li><b>Gain first, then the other knobs.</b> Until the input lamp is green, the green zones on the three RADIO READY bars do not mean what they should.</li>
+  <li><b>Adjust one section at a time, and use bypass to listen.</b> Set RADIO READY first, then COLOR and SPACE. Bypass each section to hear what it adds.</li>
+  <li><b>Always check with COMPARE.</b> The processed version should sound better at the same loudness, not just louder.</li>
+  <li><b>A red band on RADIO READY is a mix hint.</b> Red on LOW is usually kick or bass too loud. Red on MID is usually guitars, keys or pads too thick. Fix it on the source tracks before reaching for EQ on the mix bus.</li>
+  <li><b>Sending the mix to mastering?</b> Keep Push at 0 or low and lower OUTPUT by 1–3 dB, so the mastering engineer has room to work. If you master it yourself you can push harder, but watch the CLIP lamp and listen with COMPARE.</li>
+  <li><b>Listen in mono once</b> after adjusting Spread or Width, especially if the width meter shows red.</li>
+  <li><b>Save presets per genre or per client</b> so next time you open the plugin you have a familiar starting point.</li>
+</ul>
+
+<!-- 14 -->
+<h2 id="other">Window size, updates, bug reports</h2>
+<ul>
+  <li><b>Window size:</b> click the percentage box in the top right corner and choose 80%, 100%, 125%, 150% or 200%. Use 80% on a small laptop screen and 125% or more on a big one.</li>
+  <li><b>Tooltips:</b> hover over a knob, button or meter to see a short explanation.</li>
+  <li><b>Updates:</b> when a new version is out, the top bar shows an "Update" tag with the version number. Click it to download and install. You can also update through LTA Hub.</li>
+  <li><b>Bug reports:</b> click the bug icon in the top bar (to the left of COMPARE), describe the problem and click send.
+    <ul>
+      <li>The plugin attaches a screenshot of its window automatically. You can add up to 3 images (click the add-image button or drag them in).</li>
+      <li>The report automatically includes the plugin version, operating system, DAW, sample rate and buffer size, so Luân Trần Audio can find the bug faster. You do not need to write these down yourself.</li>
+    </ul>
+  </li>
+</ul>
+
+<!-- 15 -->
+<h2 id="faq">FAQ</h2>
+<h3>The mix got much louder when I switched the plugin on. Does that mean it sounds better?</h3>
+<p>Not necessarily. Louder always sounds "better" at first. Press <span class="ui">COMPARE</span> to hear the original at the same loudness before you decide.</p>
+<h3>The input lamp never turns green?</h3>
+<p>Check the <span class="ui">AUTO GAIN</span> button: if it reads OFF, click it to measure again, or turn Gain as the TURN UP / TURN DOWN advice says. If the mix is far too quiet or too loud (Gain already at −12 or +12 dB), adjust your track faders or the fader before the plugin.</p>
+<h3>The HIGH bar never lights?</h3>
+<p>That is normal. The high band of a typical mix is barely compressed. The HIGH bar only moves when the top end is harsh.</p>
+<h3>I turn Amount but do not hear much difference?</h3>
+<p>The input may be too low (orange input lamp, TURN UP). Get the input to SWEET SPOT first. Also, RADIO READY is designed to compress softly, to "glue" rather than "squash", so the difference is usually clearest in how tight the drums feel and how well the mix holds together, not in how loud it is.</p>
+<h3>CLIP is lit. Is my mix distorting?</h3>
+<p>No. In LTA 2Bus, CLIP means the limiter is reducing 3 dB or more; the output peaks are still held below 0 dB. It is a reminder that you are squeezing hard, so listen again and check the drums still have punch.</p>
+<h3>Can I use LTA 2Bus for mastering?</h3>
+<p>LTA 2Bus is designed and tuned for the mix bus, on songs that are not yet mastered. You can still turn up Push to make the song louder, but on a song that is already mastered (already loud, already limited), the plugin will squeeze far too much. Do not put it on a mastered file.</p>
+<h3>Does the plugin add latency?</h3>
+<p>Yes, about 3.8 ms. Your DAW compensates for it automatically, so everything stays in time. The latency is low enough to leave the plugin on while recording.</p>
+<h3>Does pressing a section's BYPASS cause a jump in the audio?</h3>
+<p>No. The plugin's latency stays the same when you bypass COLOR, SPACE or LOUDNESS, so you can toggle them freely during playback.</p>
+<h3>Does it work on mono tracks?</h3>
+<p>Yes, the plugin runs in both mono and stereo. On a mono track, SPACE, Width and the width meter have no effect.</p>
+
+<!-- 16 -->
+<h2 id="specs">Specifications</h2>
+<div class="table-wrap"><table>
+  <tr><th>Item</th><th>Specification</th></tr>
+  <tr><td>Formats</td><td>Mac: VST3, AU (Apple Silicon and Intel). Windows: VST3 (64-bit).</td></tr>
+  <tr><td>Channels</td><td>Stereo, mono</td></tr>
+  <tr><td>CPU</td><td class="num">under 1% of one core, about 0.7% (48 kHz, 512 buffer, Apple-chip Mac)</td></tr>
+  <tr><td>Latency</td><td class="num">about 3.8 ms at 48 kHz (compensated by the DAW)</td></tr>
+  <tr><td>Signal chain</td><td>Gain → 3-band EQ → linear-phase 3-band split → per band (saturation → compression → saturation, side lift) → Push → true-peak limiter → Width → Output</td></tr>
+  <tr><td>Limiter ceiling</td><td class="num">−0.1 dBFS, fixed</td></tr>
+  <tr><td>Saturation</td><td>4× oversampling, separate per band</td></tr>
+  <tr><td>Input sweet spot</td><td class="num">−18 LUFS (±3)</td></tr>
+  <tr><td>Ranges</td><td>Gain, Output: ±12 dB · Amount, Drive, Spread: 0–100% · Push: 0 to +12 dB · Bass, Mid, Treble: ±6 dB · Width: 0–200%</td></tr>
+</table></div>
+<p>CPU and latency figures were measured with Luân Trần Audio's internal benchmark tool, using 10 seconds of stereo noise, median of 7 runs.</p>
+
+<footer>LTA 2Bus · Luân Trần Audio · User manual, version 1.1.0</footer>
+</div>
+</body>
+</html>

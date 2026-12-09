@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LTA 2Bus – Hướng dẫn sử dụng</title>
+<style>
+:root {
+  --bg: #0b0b0b; --panel: #141414; --panel2: #1a1a1a; --line: rgba(255,255,255,.08);
+  --text: #f1ebdd; --mid: #c3bcae; --dim: #8a9099; --accent: #ff5a3c; --accentHi: #ffb09a;
+  --green: #5bd68a; --warn: #ff9a1f; --danger: #ff2b2b; --hot: #ffc247;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 400 16px/1.65 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif; }
+a { color: var(--accentHi); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 80px; }
+header.hero { padding: 56px 0 28px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.eyebrow { font: 800 12px/1 -apple-system, sans-serif; letter-spacing: .3em; color: var(--accent); }
+h1 { font: 900 clamp(40px, 8vw, 64px)/1.02 -apple-system, "Inter", sans-serif; letter-spacing: -.02em; margin: 14px 0 12px; }
+h1 b { color: var(--accent); }
+.lead { color: var(--mid); font-size: 18px; max-width: 640px; margin: 0; }
+.meta { color: var(--dim); font-size: 13px; margin-top: 14px; }
+nav.toc { margin: 28px 0 8px; padding: 18px 20px; background: var(--panel); border-radius: 12px; border: 1px solid var(--line); }
+nav.toc b { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .22em; color: var(--dim); margin-bottom: 12px; }
+nav.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 28px; font-size: 15px; }
+nav.toc li { margin: 3px 0; break-inside: avoid; }
+nav.toc a { color: var(--text); text-decoration: none; }
+nav.toc a:hover { color: var(--accentHi); }
+h2 { font: 800 26px/1.2 -apple-system, "Inter", sans-serif; margin: 56px 0 14px; padding-top: 8px; display: flex; align-items: center; gap: 12px; }
+h2::before { content: ""; width: 4px; height: 22px; border-radius: 2px; background: var(--accent); flex: none; }
+h3 { font: 700 18px/1.3 -apple-system, "Inter", sans-serif; margin: 30px 0 8px; color: var(--text); }
+p, li { color: #e4ddcf; }
+ul, ol { padding-left: 22px; }
+li { margin: 5px 0; }
+.ui { font: 800 .78em/1 -apple-system, sans-serif; letter-spacing: .12em; padding: 3px 7px; border-radius: 5px;
+  background: #222; border: 1px solid rgba(255,255,255,.12); color: var(--text); white-space: nowrap; }
+.c-green { color: var(--green); font-weight: 700; } .c-warn { color: var(--warn); font-weight: 700; }
+.c-red { color: var(--danger); font-weight: 700; } .c-acc { color: var(--accent); font-weight: 700; } .c-hot { color: var(--hot); font-weight: 700; }
+figure { margin: 18px 0 8px; }
+figure img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+figure.phone { max-width: 340px; }
+figure.crop-s { max-width: 560px; }
+figure.crop-xs { max-width: 400px; }
+figure.tall { max-width: 300px; }
+figure.half { max-width: 340px; }
+figcaption { color: var(--dim); font-size: 13px; margin-top: 8px; }
+.tip, .note { padding: 14px 16px; border-radius: 10px; margin: 16px 0; font-size: 15px; }
+.tip { background: rgba(91,214,138,.07); border: 1px solid rgba(91,214,138,.3); }
+.note { background: rgba(255,154,31,.07); border: 1px solid rgba(255,154,31,.35); }
+.tip > b:first-child, .note > b:first-child { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .2em; margin-bottom: 8px; }
+.tip > b:first-child { color: var(--green); } .note > b:first-child { color: var(--warn); }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 520px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 800 11px/1.2 -apple-system, sans-serif; letter-spacing: .16em; color: var(--dim); text-transform: uppercase; }
+td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 10px 0 10px 48px; border-bottom: 1px solid var(--line); margin: 0; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 10px; width: 30px; height: 30px; border-radius: 50%;
+  border: 1.5px solid var(--accent); color: var(--accent); font: 800 14px/27px -apple-system, sans-serif; text-align: center; }
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 16px 0; font: 800 12px/1 -apple-system, sans-serif; letter-spacing: .14em; }
+.flow span { padding: 8px 10px; border-radius: 6px; background: var(--panel2); border: 1px solid var(--line); }
+.flow i { color: var(--accent); font-style: normal; }
+.review { margin-top: 64px; padding: 20px 22px; border-radius: 12px; border: 1px dashed rgba(255,90,60,.55); background: rgba(255,90,60,.05); }
+.review h2 { margin-top: 0; font-size: 20px; }
+footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (max-width: 640px) { nav.toc ol { columns: 1; } h2 { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">LUÂN TRẦN AUDIO · HƯỚNG DẪN SỬ DỤNG</div>
+  <h1>LTA <b>2BUS</b></h1>
+  <p class="lead">LTA 2Bus là plugin đặt trên kênh mix tổng (mix bus, 2-bus). Nó làm cho bài mix dính lại với nhau, ấm và dày hơn, thoáng hơn ở dải cao, và to hơn mà không vỡ tiếng. Bạn chỉ cần vài núm, mỗi núm điều khiển một khu riêng, có đèn chỉ cho bạn biết đang vặn vừa hay quá tay.</p>
+  <div class="meta">Phiên bản 1.1.0 · Mac (VST3, AU) · Windows (VST3) · <a href="en.html">English</a></div>
+</header>
+
+<nav class="toc">
+  <b>MỤC LỤC</b>
+  <ol>
+    <li><a href="#cai-dat">Cài đặt và đăng nhập</a></li>
+    <li><a href="#de-lam-gi">Plugin dùng để làm gì</a></li>
+    <li><a href="#bat-dau">Bắt đầu trong 1 phút</a></li>
+    <li><a href="#giao-dien">Các phần trên màn hình</a></li>
+    <li><a href="#input">INPUT và AUTO GAIN</a></li>
+    <li><a href="#glue">RADIO READY: cân bằng ba dải</a></li>
+    <li><a href="#color">COLOR: độ ấm, độ dày</a></li>
+    <li><a href="#space">SPACE: mở rộng dải cao</a></li>
+    <li><a href="#loudness">LOUDNESS: làm to bài</a></li>
+    <li><a href="#details">DETAILS: Bass, Mid, Treble, Width</a></li>
+    <li><a href="#so-sanh">A/B, COMPARE và preset</a></li>
+    <li><a href="#meter">Đọc các meter</a></li>
+    <li><a href="#meo">Mẹo dùng</a></li>
+    <li><a href="#khac">Cỡ giao diện, cập nhật, báo lỗi</a></li>
+    <li><a href="#faq">Câu hỏi thường gặp</a></li>
+    <li><a href="#thong-so">Thông số kỹ thuật</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+<h2 id="cai-dat">Cài đặt và đăng nhập</h2>
+<p>Cách dễ nhất là cài qua <b>LTA Hub</b>: mở Hub, tìm LTA 2Bus, bấm cài. Khi có bản mới, Hub sẽ báo để bạn cập nhật.</p>
+<div class="table-wrap"><table>
+  <tr><th>Máy</th><th>Định dạng plugin</th><th>Ghi chú</th></tr>
+  <tr><td>Mac (macOS 11 trở lên)</td><td>VST3, AU</td><td>Chạy trên cả chip Apple (M1, M2…) và Intel</td></tr>
+  <tr><td>Windows 10, 11 (64-bit)</td><td>VST3</td><td></td></tr>
+</table></div>
+<p>Bản cho Pro Tools (AAX) sẽ có ở bản sau.</p>
+<p><b>Đăng nhập:</b> bạn đăng nhập một lần trong <b>LTA Hub</b>, nơi chứa toàn bộ phần mềm của LTA. Nếu chưa đăng nhập, plugin hiện lớp phủ "Đăng nhập LTA Hub để tiếp tục" với nút <span class="ui">Mở LTA Hub</span> (chưa cài Hub thì nút mở trang tải Hub). Đăng nhập xong trong Hub là lớp phủ tự tắt, không cần mở lại plugin. Plugin dùng được offline tới 30 ngày; quá hạn thì chỉ cần nối mạng lại.</p>
+<div class="note"><b>LƯU Ý</b>Khi lớp phủ đang hiện, âm thanh vẫn được xử lý bình thường theo cách chỉnh đã lưu, chỉ giao diện bị khoá. Project mở lại (kể cả project nhận từ người khác) vẫn phát đúng.</div>
+
+<!-- 2 -->
+<h2 id="de-lam-gi">Plugin dùng để làm gì</h2>
+<p>Khi mix xong từng kênh, bài thường vẫn còn "rời rạc": trống một nơi, vocal một nẻo, dải cao hơi tối, cả bài nghe nhỏ hơn bài tham khảo. Kỹ sư mix thường xử lý chuyện này bằng một chuỗi plugin trên mix bus: compressor để dính, saturation để ấm, EQ, mở rộng stereo và limiter để to. LTA 2Bus gom cả chuỗi đó vào một plugin, đã cân chỉnh sẵn để các khâu hợp nhau.</p>
+<p>Tiếng đi qua plugin theo thứ tự từ trái sang phải, đúng như các khu trên mặt máy:</p>
+<div class="flow"><span>INPUT</span><i>→</i><span>RADIO READY</span><i>→</i><span>COLOR</span><i>→</i><span>SPACE</span><i>→</i><span>LOUDNESS</span><i>→</i><span>OUTPUT</span></div>
+<div class="table-wrap"><table>
+  <tr><th>Khu</th><th>Làm gì</th><th>Bạn nghe thấy</th></tr>
+  <tr><td><b>INPUT</b></td><td>Chỉnh mức tiếng vào plugin cho đúng "điểm ngọt".</td><td>Không đổi màu tiếng, chỉ để các khu sau làm việc đúng.</td></tr>
+  <tr><td><b>RADIO READY</b></td><td>Nén riêng 3 dải trầm, trung, cao để cân lại bài.</td><td>Bài cân bằng, dính lại, chắc hơn, nghe hoàn chỉnh như bản phát trên radio.</td></tr>
+  <tr><td><b>COLOR</b></td><td>Bão hoà (saturation) nhẹ ở từng dải.</td><td>Ấm hơn, dày hơn, có "da thịt" hơn.</td></tr>
+  <tr><td><b>SPACE</b></td><td>Đẩy phần hai bên (side) của dải trung và cao.</td><td>Dải cao thoáng, rộng ra, phần giữa (vocal, kick, bass) vẫn giữ chắc.</td></tr>
+  <tr><td><b>LOUDNESS</b></td><td>Đẩy tiếng vào limiter.</td><td>Bài to hơn mà đỉnh không vượt 0 dB.</td></tr>
+  <tr><td><b>DETAILS</b></td><td>EQ 3 dải và độ rộng stereo tổng.</td><td>Thêm bớt trầm, trung, cao; bài hẹp lại hay rộng ra.</td></tr>
+</table></div>
+<p>LTA 2Bus được làm cho <b>mix bus</b>: bài đang mix, chưa master. Bạn có thể mix "xuyên qua" nó ngay từ đầu (đặt plugin lên mix bus rồi mới mix các kênh), hoặc chèn vào lúc gần xong.</p>
+
+<!-- 3 -->
+<h2 id="bat-dau">Bắt đầu trong 1 phút</h2>
+<ol class="steps">
+  <li>Chèn LTA 2Bus vào <b>mix bus</b> (kênh Master, Stereo Out hay 2-Bus tuỳ DAW). Nếu trên mix bus đã có limiter hay meter, đặt LTA 2Bus <b>trước</b> chúng.</li>
+  <li>Phát đoạn nhạc đầy đủ nhất của bài (điệp khúc chẳng hạn). Plugin tự nghe khoảng 10 giây rồi đặt mức <b>Gain</b> cho bạn. Nút <span class="ui">AUTO GAIN</span> chuyển xanh, đèn dưới núm Gain chuyển xanh và ghi <span class="c-green">SWEET SPOT</span>.</li>
+  <li>Vặn <b>Amount</b> (núm to ở giữa) để nghe bài cân lại. Mặc định là 50%, kim chỉ thẳng lên trên. Nhìn ba thanh LOW, MID, HIGH: thanh dừng trong ô viền xanh là vừa.</li>
+  <li>Vặn <b>Drive</b> nếu muốn bài ấm, dày hơn. Vặn <b>Spread</b> nếu muốn dải cao rộng, thoáng hơn.</li>
+  <li>Vặn <b>Push</b> để làm bài to lên. Mặc định là 0, limiter chỉ bắt đỉnh. Đèn <span class="c-hot">HOT</span> sáng dần nghĩa là đang ép nhiều; <span class="c-red">CLIP</span> sáng là đã quá tay.</li>
+  <li>Bấm <span class="ui">COMPARE</span> để nghe lại bài gốc <b>ở cùng độ to</b>. Nếu bài qua plugin hay hơn thật (chứ không chỉ to hơn), bạn đã chỉnh đúng.</li>
+</ol>
+<div class="tip"><b>MẸO</b>Chưa biết bắt đầu từ đâu? Mở menu preset ở thanh trên, thử <span class="ui">Gentle</span>, <span class="ui">Punch</span> hay <span class="ui">Warm</span>, rồi chỉnh tiếp từ đó.</div>
+
+<!-- 4 -->
+<h2 id="giao-dien">Các phần trên màn hình</h2>
+<figure><img src="img/main.jpg" alt="Giao diện chính LTA 2Bus"><figcaption>Giao diện chính khi đang phát nhạc.</figcaption></figure>
+<div class="table-wrap"><table>
+  <tr><th>Vị trí</th><th>Có gì</th></tr>
+  <tr><td>Thanh trên cùng</td><td>Preset, A/B, nút ngôn ngữ, nút báo lỗi, <span class="ui">COMPARE</span>, <span class="ui">DETAILS</span>, cỡ giao diện.</td></tr>
+  <tr><td>Khu INPUT (trái)</td><td>Núm <b>Gain</b>, meter mức vào, nút <span class="ui">AUTO GAIN</span>.</td></tr>
+  <tr><td>Khu RADIO READY (giữa)</td><td>Núm to <b>Amount</b> và ba thanh nén LOW, MID, HIGH.</td></tr>
+  <tr><td>Khu COLOR và SPACE</td><td>Núm <b>Drive</b>, núm <b>Spread</b>, mỗi khu có nút <span class="ui">BYPASS</span>. Dưới Spread là meter độ rộng stereo.</td></tr>
+  <tr><td>Khu LOUDNESS (phải)</td><td>Núm <b>Push</b>, nút <span class="ui">BYPASS</span>, cột LIMIT, số LAST và MAX, đèn HOT và CLIP.</td></tr>
+  <tr><td>Thanh dưới cùng</td><td>Phiên bản, mức CPU, <b>LUFS</b>, <b>PEAK</b> và <b>OUTPUT</b>.</td></tr>
+</table></div>
+<h3>Thanh trên cùng</h3>
+<figure><img src="img/topbar.jpg" alt="Thanh trên cùng."><figcaption>Thanh trên cùng.</figcaption></figure>
+<ul>
+  <li><b>Tên preset</b> và hai mũi tên ◀ ▶: chọn preset (mục <a href="#so-sanh">A/B, COMPARE và preset</a>).</li>
+  <li><span class="ui">A</span> <span class="ui">B</span>: hai bộ thiết lập để so sánh.</li>
+  <li><span class="ui">EN</span> / <span class="ui">VI</span>: chọn ngôn ngữ (English hoặc Tiếng Việt) cho thông báo, chú thích khi rê chuột và menu. Lựa chọn dùng chung cho mọi plugin LTA và LTA Hub. Tên các khu và các núm giữ tiếng Anh như máy thật. Ở tiếng Việt, SWEET SPOT hiện là <span class="c-green">VỪA ĐẸP</span>, TURN UP / TURN DOWN là TĂNG / GIẢM.</li>
+  <li><b>Biểu tượng con bọ</b>: báo lỗi cho Luân Trần Audio.</li>
+  <li><span class="ui">COMPARE</span>: nghe bài gốc ở cùng độ to.</li>
+  <li><span class="ui">DETAILS</span>: mở thêm hàng núm Bass, Mid, Treble, Width.</li>
+  <li><b>Ô phần trăm</b> (100%): cỡ giao diện.</li>
+  <li><b>Nhãn Update</b>: chỉ hiện khi có bản mới.</li>
+</ul>
+<h3>Thanh dưới cùng</h3>
+<figure><img src="img/bottombar.jpg" alt="Thanh dưới cùng."><figcaption>Thanh dưới cùng.</figcaption></figure>
+<p>Bên trái là số phiên bản và mức CPU plugin đang dùng. Bên phải là độ to <b>LUFS</b>, đỉnh <b>PEAK</b> ở đầu ra và mức <b>OUTPUT</b> (mục <a href="#meter">Đọc các meter</a>).</p>
+<p>Mọi thiết lập (núm, A/B, preset đang chọn, cỡ giao diện, DETAILS đóng hay mở) được lưu cùng project. Mở lại project là mọi thứ như cũ.</p>
+
+<!-- 5 -->
+<h2 id="input">INPUT và AUTO GAIN</h2>
+<figure class="tall"><img src="img/input.jpg" alt="Khu INPUT"><figcaption>Khu INPUT: núm Gain, meter mức vào, nút AUTO GAIN đang bật.</figcaption></figure>
+<p>Compressor và saturation phản ứng theo <b>mức tiếng đi vào</b>. Cùng vị trí núm Amount, bài vào to sẽ bị nén nhiều, bài vào nhỏ gần như không bị nén. Vì vậy LTA 2Bus có một "điểm ngọt" ở mức vào <b>−18 LUFS</b>: ở mức này các núm và các vùng xanh trên meter cho đúng tác dụng như được thiết kế.</p>
+<h3>Meter mức vào</h3>
+<ul>
+  <li>Thanh đèn chạy từ −30 tới −6 LUFS, mỗi đèn 1 dB. Vùng có ngoặc xanh bên dưới (−21 tới −15) là điểm ngọt.</li>
+  <li>Đèn tròn và chữ bên dưới cho bạn biết cần làm gì:
+    <ul>
+      <li><span class="c-green">SWEET SPOT</span>: mức vào đã đúng.</li>
+      <li><span class="c-acc">TURN UP x dB</span>: tiếng vào nhỏ, vặn Gain lên chừng đó dB.</li>
+      <li><span class="c-red">TURN DOWN x dB</span>: tiếng vào to, vặn Gain xuống chừng đó dB.</li>
+      <li>PLAY THE MIX: chưa có tiếng, hãy phát nhạc.</li>
+    </ul>
+  </li>
+  <li>Đèn và lời khuyên đi theo độ to trung bình khoảng 1,5 giây gần nhất, nên không nhảy loạn theo từng tiếng trống.</li>
+</ul>
+<h3>AUTO GAIN</h3>
+<p>Bạn không cần tự vặn Gain. Mỗi lần chèn plugin mới, <span class="ui">AUTO GAIN</span> tự bật và chờ nhạc:</p>
+<div class="table-wrap"><table>
+  <tr><th>Nút ghi</th><th>Nghĩa là</th></tr>
+  <tr><td>WAITING FOR AUDIO</td><td>Đang chờ bạn phát nhạc.</td></tr>
+  <tr><td>MEASURING x%</td><td>Đang nghe. Plugin cần khoảng <b>10 giây có nhạc</b>, những đoạn im lặng không tính.</td></tr>
+  <tr><td><span class="c-green">ON · WATCHING LEVEL</span></td><td>Đã đặt Gain xong. Từ giờ plugin vẫn canh: nếu bài có đoạn to hơn hẳn (ví dụ intro nhỏ rồi điệp khúc rất to), nó tự <b>hạ</b> Gain xuống. Nó không bao giờ tự tăng Gain lên.</td></tr>
+  <tr><td>OFF · CLICK TO RUN</td><td>Auto đang tắt. Bấm vào để đo lại từ đầu.</td></tr>
+</table></div>
+<ul>
+  <li>Bấm nút khi Auto đang bật để tắt nó. Gain giữ nguyên ở mức đã đặt.</li>
+  <li><b>Bạn vặn núm Gain bằng tay thì Auto tự tắt</b>, để không giành núm với bạn.</li>
+  <li>Mở lại project cũ: Auto không tự chạy lại, Gain giữ đúng như lúc bạn lưu.</li>
+  <li>Gain chỉnh được từ −12 tới +12 dB. Nút Gain chỉ đổi mức vào plugin, không đổi mức ra cuối cùng (đó là việc của OUTPUT).</li>
+</ul>
+<div class="tip"><b>MẸO</b>Để Auto nghe đúng, hãy phát đoạn <b>đầy đủ nhạc cụ nhất</b> của bài. Nếu Auto nghe trúng đoạn intro nhỏ, bạn có thể bấm nút hai lần (tắt rồi bật) khi đang ở điệp khúc để đo lại.</div>
+
+<!-- 6 -->
+<h2 id="glue">RADIO READY: cân bằng ba dải</h2>
+<figure class="tall"><img src="img/glue.jpg" alt="Khu RADIO READY"><figcaption>Khu RADIO READY: núm Amount và ba thanh nén LOW, MID, HIGH. Cả ba dải đang nằm trong vùng xanh.</figcaption></figure>
+<p>RADIO READY đưa bài về trạng thái <b>cân bằng</b>, sẵn sàng phát. Bên trong là một compressor chia <b>3 dải</b>: trầm (LOW), trung (MID), cao (HIGH). Mỗi dải được nén riêng, nên tiếng kick, bass mạnh không kéo cả vocal và hi-hat nhỏ xuống theo như khi nén cả bài một lần. Bộ chia dải là loại linear-phase: khi cộng ba dải lại, tiếng không bị lệch pha.</p>
+<ul>
+  <li><b>Núm Amount</b> (0–100%): vặn lên thì nén nhiều hơn, bài cân, dính và chắc hơn. Plugin tự bù lại độ to bị mất khi nén.</li>
+  <li><b>Vạch đỏ từ khoảng 75% trở lên</b> là vùng nén dày. Dùng được cho nhạc cần đặc, cần "đè" (EDM, rock nặng), nhưng dễ làm bài mất lực.</li>
+  <li><b>Mặc định 50%</b> (kim chỉ thẳng lên trên) là mức an toàn cho phần lớn bài.</li>
+</ul>
+<h3>Ba thanh LOW, MID, HIGH</h3>
+<p>Mỗi thanh sáng từ trái sang phải, cho thấy dải đó đang bị nén bao nhiêu dB (0 tới 3 dB). Số bên phải là mức nén hiện tại. Mỗi thanh có một <b>ô viền xanh</b>: đó là mức nén của một bài mix cân đối ở mức mặc định 50%. Ô này <b>đứng yên</b>, không dịch theo núm: vặn Amount tới khi thanh LOW và MID nằm trong ô xanh là bài đã được cân (thanh HIGH thường đứng yên, xem lưu ý bên dưới). Đèn trước ô có màu cam, trong ô màu xanh, sau ô màu đỏ.</p>
+<p>Ở mức Amount 50%, vị trí của thanh so với ô còn cho biết dải đó trong mix đang thế nào:</p>
+<ul>
+  <li>Thanh dừng <b>trong ô xanh</b>, số màu <span class="c-green">xanh</span>: dải đó đang được nén vừa phải.</li>
+  <li>Thanh dừng <b>trước ô xanh</b>, chỉ có đèn <span class="c-acc">cam</span>: dải đó bị nén ít hơn bình thường. Thường là dải đó trong mix đang hơi mỏng.</li>
+  <li>Thanh chạy <b>qua ô xanh</b> tới đèn <span class="c-red">đỏ</span>: dải đó bị nén nhiều hơn bình thường. Thường là dải đó trong mix đang dư (bass quá to, tiếng trung quá dày).</li>
+</ul>
+<div class="note"><b>THANH HIGH ĐỨNG YÊN LÀ BÌNH THƯỜNG</b>Trên một bài mix thường, dải cao gần như không bị nén. Thanh HIGH chỉ chạy khi dải cao đang gắt, chói (hi-hat, tiếng "s" quá mạnh). Lúc đó RADIO READY nén bớt chỗ gắt đó cho bạn.</div>
+<p>Ba thanh này giúp bạn kiểm tra <b>cân bằng trầm, trung, cao</b> của bản mix. Một dải đỏ trong khi hai dải kia xanh là dấu hiệu nên giảm dải đó ở kênh gốc (hoặc dùng Bass, Mid, Treble trong DETAILS).</p>
+
+<!-- 7 -->
+<h2 id="color">COLOR: độ ấm, độ dày</h2>
+<figure class="half"><img src="img/color.jpg" alt="Khu COLOR"><figcaption>Khu COLOR: núm Drive và nút BYPASS.</figcaption></figure>
+<p>COLOR là bão hoà (saturation): làm méo rất nhẹ, giống tiếng đi qua máy analog. Kết quả là bài ấm, dày và "nổi" hơn, các tiếng nhỏ được kéo lên một chút.</p>
+<ul>
+  <li><b>Núm Drive</b> (0–100): vặn lên thì ấm, dày hơn. Mặc định 50.</li>
+  <li>Bão hoà được làm <b>riêng từng dải</b> (trầm, trung, cao), cả <b>trước và sau</b> compressor. Nhờ tách dải, tiếng bass to không làm méo lây sang vocal hay dải cao, nên tiếng vẫn sạch dù Drive cao.</li>
+  <li>Nút <span class="ui">BYPASS</span>: tắt riêng khu COLOR để nghe khác biệt. Nút sáng nghĩa là COLOR đang tắt, núm Drive mờ đi. Độ trễ của plugin không đổi khi bấm, nên bạn bật tắt thoải mái giữa lúc phát.</li>
+</ul>
+<figure class="crop-s"><img src="img/bypass.jpg" alt="COLOR và LOUDNESS đang bypass"><figcaption>COLOR và LOUDNESS đang bypass: nút BYPASS sáng đỏ cam, các núm và meter của khu đó mờ đi. SPACE vẫn đang chạy.</figcaption></figure>
+
+<!-- 8 -->
+<h2 id="space">SPACE: mở rộng dải cao</h2>
+<figure class="half"><img src="img/space.jpg" alt="Khu SPACE"><figcaption>Khu SPACE: núm Spread, nút BYPASS và meter độ rộng stereo.</figcaption></figure>
+<p>SPACE đẩy phần <b>hai bên</b> (side) của dải trung và dải cao lên. Dải cao thoáng và rộng ra, còn phần giữa (vocal, kick, bass, snare) giữ nguyên chỗ. Dải trầm không bị đụng tới, nên bass vẫn chắc và nghe mono không bị hụt.</p>
+<ul>
+  <li><b>Núm Spread</b> (0–100): vặn lên thì rộng hơn. Mặc định 50.</li>
+  <li>Nút <span class="ui">BYPASS</span>: tắt riêng khu SPACE, giống nút BYPASS của COLOR.</li>
+</ul>
+<h3>Meter độ rộng</h3>
+<p>Hàng đèn dưới núm Spread cho biết <b>tiếng ở đầu ra rộng cỡ nào</b>. Bài mono chỉ sáng đèn giữa; bài càng rộng thì đèn càng lan ra hai bên.</p>
+<ul>
+  <li><span class="c-green">Xanh</span>: độ rộng bình thường. Một bài mix thường sáng khoảng 4 đèn xanh mỗi bên.</li>
+  <li><span class="c-acc">Cam</span>: khá rộng.</li>
+  <li><span class="c-red">Đỏ</span>: phần hai bên to ngang phần giữa. Nên thử nghe mono để chắc bài không bị mất tiếng trên loa điện thoại, loa bluetooth.</li>
+</ul>
+
+<!-- 9 -->
+<h2 id="loudness">LOUDNESS: làm to bài</h2>
+<figure class="tall"><img src="img/loudness.jpg" alt="Khu LOUDNESS khi Push +5 dB"><figcaption>Khu LOUDNESS khi Push +5 dB: cột LIMIT đang ép khoảng 4 dB, đèn HOT sáng.</figcaption></figure>
+<p>Khu cuối là một limiter. Nó giữ cho đỉnh tín hiệu <b>không bao giờ vượt −0,1 dBFS</b>, kể cả những đỉnh nằm giữa hai mẫu số (true peak), nên bài không bị clip ở đầu ra.</p>
+<ul>
+  <li><b>Núm Push</b> (0 tới +12 dB): đẩy tiếng vào limiter. Vặn lên bao nhiêu dB, bài to lên gần chừng đó, limiter sẽ ép bớt đỉnh.</li>
+  <li><b>Mặc định 0 dB:</b> limiter chỉ bắt những đỉnh lọt qua, gần như không làm đổi tiếng.</li>
+  <li>Nút <span class="ui">BYPASS</span>: tắt cả Push lẫn limiter. Khi tắt, đỉnh có thể vượt 0 dB, hãy để ý số PEAK.</li>
+</ul>
+<h3>Cột LIMIT, LAST và MAX</h3>
+<ul>
+  <li><b>Cột LIMIT</b> sáng từ trên xuống, cho thấy limiter đang ép bao nhiêu dB (0 tới 6 dB, mỗi đèn 0,5 dB).</li>
+  <li><b>LAST</b>: lần ép gần nhất. Số được giữ lại để bạn kịp đọc, và về 0 sau 3 giây không ép.</li>
+  <li><b>MAX</b>: lần ép mạnh nhất từ lần reset trước. Số đổi đỏ khi từ 3 dB trở lên. <b>Bấm vào MAX</b> để reset.</li>
+</ul>
+<h3>Đèn HOT và CLIP</h3>
+<ul>
+  <li><span class="c-hot">HOT</span> sáng dần khi tổng mức nén của RADIO READY và limiter cộng lại vượt khoảng 1,5 dB, và sáng hẳn khi tới khoảng 4,5 dB. Nó báo bài đang bị ép nhiều.</li>
+  <li><span class="c-red">CLIP</span> sáng khi riêng limiter ép từ 3 dB trở lên. Đây <b>không phải clip thật</b> (limiter vẫn giữ đỉnh dưới 0 dB), mà là lời nhắc: ép nữa dễ nghe thấy méo, mất lực trống.</li>
+</ul>
+<div class="tip"><b>MẸO</b>Đèn CLIP thỉnh thoảng chớp ở cú trống mạnh nhất thì không sao. Nếu nó sáng liên tục, hạ Push xuống 1–2 dB. Trên mix bus, limiter ép khoảng 1–3 dB là đủ để nghe bài to, gọn; phần làm to thật sự để dành cho khâu master.</div>
+
+<!-- 10 -->
+<h2 id="details">DETAILS: Bass, Mid, Treble, Width</h2>
+<figure><img src="img/details.jpg" alt="Giao diện khi mở DETAILS"><figcaption>Bấm DETAILS để mở thêm hàng núm Bass, Mid, Treble và Width ở dưới.</figcaption></figure>
+<p>Bấm <span class="ui">DETAILS</span> ở thanh trên để mở thêm một hàng núm. Bấm lần nữa để đóng. Các núm vẫn làm việc khi hàng này đóng.</p>
+<div class="table-wrap"><table>
+  <tr><th>Núm</th><th>Làm gì</th><th>Khoảng chỉnh</th></tr>
+  <tr><td><b>Bass</b></td><td>Thêm hoặc bớt dải trầm (dạng shelf, quanh 180 Hz trở xuống).</td><td class="num">−6 tới +6 dB</td></tr>
+  <tr><td><b>Mid</b></td><td>Thêm hoặc bớt dải trung (dạng chuông rộng, quanh 640 Hz).</td><td class="num">−6 tới +6 dB</td></tr>
+  <tr><td><b>Treble</b></td><td>Thêm hoặc bớt dải cao (dạng shelf, quanh 10 kHz trở lên).</td><td class="num">−6 tới +6 dB</td></tr>
+  <tr><td><b>Width</b></td><td>Độ rộng stereo của cả bài. 100% là giữ nguyên, 0% là mono, 200% là rộng gấp đôi.</td><td class="num">0 tới 200%</td></tr>
+</table></div>
+<ul>
+  <li><b>Bass, Mid, Treble nằm trước RADIO READY.</b> Tăng Bass thì dải trầm vào compressor to hơn, nên thanh LOW cũng nén nhiều hơn. Đây là cách EQ trên mix bus của các máy analog: EQ "đẩy" vào compressor.</li>
+  <li><b>Width nằm sau LOUDNESS</b>, ngay trước OUTPUT. Khác với Spread (chỉ mở dải trung và cao), Width mở hoặc thu hẹp <b>cả bài</b>, kể cả bass.</li>
+</ul>
+<div class="note"><b>LƯU Ý</b>Width trên 120% dễ làm bài bị mỏng khi nghe mono. Muốn bài rộng hơn thì thử Spread trước, vì Spread không đụng tới dải trầm.</div>
+
+<!-- 11 -->
+<h2 id="so-sanh">A/B, COMPARE và preset</h2>
+<h3>COMPARE: nghe bài gốc ở cùng độ to</h3>
+<figure><img src="img/compare.jpg" alt="Khi bật COMPARE"><figcaption>Khi bật COMPARE, nút đổi thành ORIGINAL và mặt máy có viền cam: bạn đang nghe bài gốc.</figcaption></figure>
+<p>Tai người luôn thấy bản to hơn là bản "hay hơn". Vì vậy so bài trước và sau plugin bằng nút bypass của DAW thường làm bạn chỉnh quá tay. <span class="ui">COMPARE</span> giải quyết chuyện này:</p>
+<ul>
+  <li>Bấm <span class="ui">COMPARE</span>: bạn nghe <b>bài gốc chưa qua xử lý</b>, được chỉnh về <b>cùng độ to</b> với bài đã qua plugin. Nút đổi thành <span class="ui">ORIGINAL</span>, mặt máy có viền cam.</li>
+  <li>Bấm lần nữa để quay lại nghe bài đã xử lý.</li>
+  <li>Bài gốc được làm trễ đúng bằng độ trễ của plugin, nên khi bật tắt, nhạc không bị nhảy nhịp.</li>
+  <li>Độ to được so theo 3 giây gần nhất và chuyển mượt trong khoảng 1 giây, nên đôi khi bạn sẽ nghe mức tiếng trượt nhẹ ngay sau khi bấm. Đó là bình thường.</li>
+</ul>
+<div class="tip"><b>MẸO</b>Nếu bật COMPARE mà bạn thấy bài gốc nghe tự nhiên, thoáng hơn, nghĩa là bạn đang vặn quá tay. Hạ Amount, Drive hoặc Push xuống tới khi bản qua plugin hay hơn rõ ràng.</div>
+
+<h3>A/B: hai bộ thiết lập</h3>
+<ul>
+  <li><span class="ui">A</span> và <span class="ui">B</span> là hai bộ thiết lập riêng. Lần đầu bấm B, B được chép từ A, rồi bạn chỉnh B tuỳ ý.</li>
+  <li>Bấm qua lại giữa A và B để so hai cách chỉnh. Nút đang sáng là bộ đang dùng.</li>
+  <li>Cả hai bộ được lưu cùng project.</li>
+</ul>
+
+<h3>Preset</h3>
+<p>Bấm vào tên preset để mở menu, hoặc bấm ◀ ▶ để chuyển nhanh qua từng preset.</p>
+<div class="table-wrap"><table>
+  <tr><th>Preset</th><th>Dùng khi</th></tr>
+  <tr><td>Default</td><td>Điểm bắt đầu an toàn: Radio Ready, Color, Space đều 50%, Push 0 dB.</td></tr>
+  <tr><td>Gentle</td><td>Chỉ cần dính nhẹ, giữ tự nhiên. Hợp ballad, acoustic.</td></tr>
+  <tr><td>Punch</td><td>Trống chắc, có lực, thêm chút trầm.</td></tr>
+  <tr><td>Warm</td><td>Ấm, tròn hơn, dải cao dịu bớt.</td></tr>
+  <tr><td>Bright &amp; Open</td><td>Sáng, thoáng, rộng hơn một chút.</td></tr>
+  <tr><td>Wide</td><td>Rộng hơn, dải cao mở ra.</td></tr>
+  <tr><td>Loud</td><td>Dày và to, cho pop, EDM, rap.</td></tr>
+  <tr><td>Clean Loud</td><td>To mà ít đổi màu tiếng: nén và bão hoà nhẹ, chủ yếu nhờ limiter.</td></tr>
+</table></div>
+<ul>
+  <li><b>Preset không đổi Gain và OUTPUT.</b> Gain đã được AUTO GAIN đặt theo bài của bạn, nên đổi preset không làm hỏng mức vào.</li>
+  <li>Chọn preset sẽ bật lại cả ba khu COLOR, SPACE, LOUDNESS nếu bạn đang BYPASS khu nào đó.</li>
+  <li><b>Lưu preset của bạn:</b> chọn <span class="ui">Save preset...</span>, đặt tên rồi bấm Save. Preset của bạn hiện ở mục "My presets" trong menu.</li>
+  <li><span class="ui">Show preset folder</span> mở thư mục chứa preset, để bạn sao lưu hoặc chép sang máy khác. Trên Mac: <code>~/Library/Audio/Presets/Luan Tran Audio/LTA 2Bus</code>. Trên Windows: <code>Documents\Luan Tran Audio\LTA 2Bus Presets</code>.</li>
+</ul>
+
+<!-- 12 -->
+<h2 id="meter">Đọc các meter</h2>
+<div class="table-wrap"><table>
+  <tr><th>Meter</th><th>Ở đâu</th><th>Cho bạn biết</th></tr>
+  <tr><td>Mức vào</td><td>Khu INPUT</td><td>Độ to tiếng đi vào plugin (sau núm Gain), tính bằng LUFS. Đèn xanh là đúng điểm ngọt −18 LUFS. Xem <a href="#input">INPUT</a>.</td></tr>
+  <tr><td>LOW, MID, HIGH</td><td>Khu RADIO READY</td><td>Mỗi dải đang bị nén bao nhiêu dB (0–3 dB). Vùng viền xanh là mức của một bài cân bằng. Xem <a href="#glue">RADIO READY</a>.</td></tr>
+  <tr><td>Độ rộng</td><td>Khu SPACE</td><td>Bài ở đầu ra rộng cỡ nào. Đỏ là nên nghe thử mono. Xem <a href="#space">SPACE</a>.</td></tr>
+  <tr><td>LIMIT, LAST, MAX</td><td>Khu LOUDNESS</td><td>Limiter đang ép bao nhiêu dB, lần ép gần nhất và mạnh nhất. Xem <a href="#loudness">LOUDNESS</a>.</td></tr>
+  <tr><td>HOT, CLIP</td><td>Khu LOUDNESS</td><td>HOT: tổng mức nén đang nhiều. CLIP: limiter ép từ 3 dB trở lên. Không phải clip thật.</td></tr>
+  <tr><td>LUFS</td><td>Thanh dưới</td><td>Độ to của <b>3 giây vừa qua</b> ở đầu ra (short-term). Dùng để so nhanh với bài tham khảo.</td></tr>
+  <tr><td>PEAK</td><td>Thanh dưới</td><td>Đỉnh cao nhất ở đầu ra, tính bằng dBFS, giữ lại khoảng 1,5 giây để bạn kịp đọc.</td></tr>
+  <tr><td>CPU</td><td>Thanh dưới</td><td>Phần trăm thời gian xử lý plugin đang dùng (trên một nhân CPU).</td></tr>
+</table></div>
+<h3>OUTPUT</h3>
+<p>Số <b>OUTPUT</b> ở góc phải dưới là mức ra cuối cùng (−12 tới +12 dB). Rê chuột lên số rồi <b>kéo lên xuống</b> để chỉnh. OUTPUT nằm <b>sau limiter</b>, nên:</p>
+<ul>
+  <li>Hạ OUTPUT là cách an toàn để cân lại mức với plugin phía sau, hoặc để chừa khoảng trống cho khâu master.</li>
+  <li>Tăng OUTPUT trên 0 dB có thể làm đỉnh vượt 0 dBFS. Muốn bài to hơn, hãy dùng Push.</li>
+</ul>
+<div class="tip"><b>MẸO</b>Plugin này không có meter LUFS tích hợp cả bài hay true peak chi tiết. Muốn đo kỹ độ to cả bài trước khi phát hành, đặt <b>LTA Meter</b> ở cuối mix bus, sau LTA 2Bus.</div>
+
+<!-- 13 -->
+<h2 id="meo">Mẹo dùng</h2>
+<ul>
+  <li><b>Mix xuyên qua plugin.</b> Đặt LTA 2Bus lên mix bus từ đầu, mix các kênh trong lúc nghe qua nó. Bài sẽ được cân theo tiếng cuối cùng, bạn đỡ phải chỉnh lại khi thêm plugin vào lúc gần xong.</li>
+  <li><b>Gain trước, rồi mới tới các núm khác.</b> Đèn Input chưa xanh thì vùng xanh trên ba thanh RADIO READY không còn đúng nghĩa.</li>
+  <li><b>Vặn từng khu một, bypass để nghe.</b> Chỉnh RADIO READY xong rồi mới tới COLOR, SPACE. Bấm BYPASS từng khu để nghe khu đó thêm gì.</li>
+  <li><b>Luôn kiểm tra bằng COMPARE.</b> Bản qua plugin phải hay hơn ở cùng độ to, không chỉ to hơn.</li>
+  <li><b>Một dải đỏ trên RADIO READY là lời gợi ý mix.</b> LOW đỏ thường là kick, bass quá to. MID đỏ thường là guitar, keys, pad quá dày. Sửa ở kênh gốc trước khi sửa bằng EQ trên mix bus.</li>
+  <li><b>Gửi bài đi master?</b> Để Push ở 0 hoặc thấp, hạ OUTPUT 1–3 dB, để kỹ sư master có chỗ làm việc. Nếu bạn tự master, có thể đẩy Push cao hơn, nhưng nhìn đèn CLIP và nghe COMPARE.</li>
+  <li><b>Nghe mono một lần</b> sau khi chỉnh Spread hay Width, nhất là khi meter độ rộng có đèn đỏ.</li>
+  <li><b>Lưu preset theo thể loại hoặc theo khách</b> để lần sau mở là có ngay điểm bắt đầu quen tay.</li>
+</ul>
+
+<!-- 14 -->
+<h2 id="khac">Cỡ giao diện, cập nhật, báo lỗi</h2>
+<ul>
+  <li><b>Cỡ giao diện:</b> bấm ô phần trăm ở góc phải trên, chọn 80%, 100%, 125%, 150% hoặc 200%. Màn hình laptop nhỏ thì dùng 80%, màn hình lớn dùng 125% trở lên.</li>
+  <li><b>Gợi ý trên giao diện:</b> rê chuột lên một núm, nút hay meter để xem giải thích ngắn (bằng tiếng Anh).</li>
+  <li><b>Cập nhật:</b> khi có bản mới, thanh trên hiện nhãn "Update" kèm số phiên bản. Bấm vào để tải về và cài. Bạn cũng có thể cập nhật bằng LTA Hub.</li>
+  <li><b>Báo lỗi:</b> bấm biểu tượng con bọ trên thanh trên (bên trái nút COMPARE), mô tả lỗi bạn gặp rồi bấm gửi.
+    <ul>
+      <li>Plugin tự chụp kèm ảnh cửa sổ. Bạn thêm được tối đa 3 ảnh (bấm nút thêm ảnh hoặc kéo thả vào).</li>
+      <li>Báo cáo tự gửi kèm phiên bản plugin, hệ điều hành, DAW, sample rate và buffer, để Luân Trần Audio tìm ra lỗi nhanh hơn. Bạn không cần tự ghi những thông tin này.</li>
+    </ul>
+  </li>
+</ul>
+
+<!-- 15 -->
+<h2 id="faq">Câu hỏi thường gặp</h2>
+<h3>Bật plugin lên, bài to hơn hẳn. Có phải nó làm bài hay hơn không?</h3>
+<p>Chưa chắc. Bài to hơn luôn nghe "hay hơn" lúc đầu. Hãy bấm <span class="ui">COMPARE</span> để nghe bài gốc ở cùng độ to rồi mới quyết định.</p>
+<h3>Đèn Input mãi không xanh?</h3>
+<p>Kiểm tra nút <span class="ui">AUTO GAIN</span>: nếu ghi OFF, bấm vào để đo lại, hoặc vặn Gain theo lời khuyên TURN UP / TURN DOWN. Nếu bài quá nhỏ hoặc quá to (Gain đã chạm −12 hay +12 dB), hãy chỉnh fader các kênh hoặc fader trước plugin.</p>
+<h3>Thanh HIGH không bao giờ sáng?</h3>
+<p>Bình thường. Dải cao của một bài mix thường gần như không bị nén. Thanh HIGH chỉ chạy khi dải cao đang gắt.</p>
+<h3>Tôi vặn Amount mà không nghe khác mấy?</h3>
+<p>Có thể mức vào đang thấp (đèn Input cam, TURN UP). Đưa Input về SWEET SPOT trước. Ngoài ra RADIO READY được làm để nén mềm, kiểu "dính" chứ không "bóp", nên khác biệt thường nghe rõ nhất ở độ chắc của trống và độ liền của bài, không phải ở độ to.</p>
+<h3>Đèn CLIP sáng, bài có bị vỡ tiếng không?</h3>
+<p>Không. CLIP trong LTA 2Bus nghĩa là limiter đang ép từ 3 dB trở lên; đỉnh ở đầu ra vẫn được giữ dưới 0 dB. Đó là lời nhắc bạn đang ép nhiều, nên nghe lại xem trống còn lực không.</p>
+<h3>Có dùng LTA 2Bus để master được không?</h3>
+<p>LTA 2Bus được thiết kế và cân chỉnh cho mix bus, với bài chưa master. Bạn vẫn có thể đẩy Push để bài to lên, nhưng với bài đã master sẵn (đã to, đã limit), plugin sẽ ép quá nhiều. Đừng đặt nó lên một file đã master.</p>
+<h3>Plugin có làm trễ tiếng không?</h3>
+<p>Có, khoảng 3,8 ms. DAW tự bù độ trễ này nên tiếng vẫn khớp nhịp. Độ trễ này đủ nhỏ để bạn để plugin bật cả lúc đang thu âm.</p>
+<h3>Bấm BYPASS từng khu có làm nhảy tiếng không?</h3>
+<p>Không. Độ trễ của plugin giữ nguyên khi bấm BYPASS COLOR, SPACE hay LOUDNESS, nên bạn bật tắt thoải mái trong lúc phát.</p>
+<h3>Dùng được trên track mono không?</h3>
+<p>Được, plugin chạy cả mono và stereo. Với track mono, SPACE, Width và meter độ rộng không có tác dụng.</p>
+
+<!-- 16 -->
+<h2 id="thong-so">Thông số kỹ thuật</h2>
+<div class="table-wrap"><table>
+  <tr><th>Mục</th><th>Thông số</th></tr>
+  <tr><td>Định dạng</td><td>Mac: VST3, AU (Apple Silicon và Intel). Windows: VST3 (64-bit).</td></tr>
+  <tr><td>Kênh</td><td>Stereo, mono</td></tr>
+  <tr><td>CPU</td><td class="num">dưới 1% một nhân, khoảng 0,7% (48 kHz, buffer 512, Mac chip Apple)</td></tr>
+  <tr><td>Độ trễ</td><td class="num">khoảng 3,8 ms ở 48 kHz (DAW tự bù)</td></tr>
+  <tr><td>Chuỗi xử lý</td><td>Gain → EQ 3 dải → chia 3 dải linear-phase → (bão hoà → nén → bão hoà, đẩy side) từng dải → Push → limiter true-peak → Width → Output</td></tr>
+  <tr><td>Ceiling của limiter</td><td class="num">−0,1 dBFS, cố định</td></tr>
+  <tr><td>Bão hoà</td><td>Oversampling 4 lần, tách riêng từng dải</td></tr>
+  <tr><td>Điểm ngọt mức vào</td><td class="num">−18 LUFS (±3)</td></tr>
+  <tr><td>Khoảng chỉnh</td><td>Gain, Output: ±12 dB · Amount, Drive, Spread: 0–100% · Push: 0 tới +12 dB · Bass, Mid, Treble: ±6 dB · Width: 0–200%</td></tr>
+</table></div>
+<p>Số CPU và độ trễ đo bằng công cụ đo nội bộ của Luân Trần Audio, với tiếng ồn stereo 10 giây, lấy trung vị 7 lần.</p>
+
+<footer>LTA 2Bus · Luân Trần Audio · Hướng dẫn sử dụng bản 1.1.0</footer>
+</div>
+</body>
+</html>

@@ -4,7 +4,6 @@
   "products": [
     {
       "id": "lta2bus",
-      "soon": true,
       "name": "LTA 2Bus",
       "kind": "plugin",
       "icon": "bus",
@@ -14,14 +13,17 @@
         "en": "Mix bus"
       },
       "tagline": {
-        "vi": "",
-        "en": ""
+        "vi": "Cân bằng, làm ấm, làm to mix bus chỉ với vài núm",
+        "en": "Balance, warmth and loudness for your mix bus, in a few knobs"
       },
       "description": {
-        "vi": "Sắp ra mắt.",
-        "en": "Coming soon."
+        "vi": "Plugin mix bus một cửa sổ: Auto Gain đưa mức vào về điểm ngọt, Radio Ready cân lại 3 dải low / mid / high, Color làm ấm, Space mở rộng dải cao, Loudness làm to mà không clip. Có Compare nghe bản gốc cùng độ to, A/B, 8 preset, giao diện English / Tiếng Việt.",
+        "en": "A one-window mix bus plugin: Auto Gain sets the input to the sweet spot, Radio Ready balances the low / mid / high bands, Color adds warmth, Space widens the top end, Loudness makes it louder without clipping. Compare at the same loudness, A/B, 8 presets, English / Tiếng Việt interface."
       },
-      "formats": [],
+      "formats": [
+        "VST3",
+        "AU"
+      ],
       "bundle": "LTA 2Bus",
       "feed": "updates/lta2bus.json",
       "feed_kind": "plugin",
@@ -29,7 +31,11 @@
         "com.luantranaudio.lta2bus.vst3",
         "com.luantranaudio.lta2bus.au",
         "com.luantranaudio.lta2bus.aax"
-      ]
+      ],
+      "manual": {
+        "vi": "https://luantranltstudio-commits.github.io/plugins/manual/lta2bus/",
+        "en": "https://luantranltstudio-commits.github.io/plugins/manual/lta2bus/en.html"
+      }
     },
     {
       "id": "lta-vocal",
