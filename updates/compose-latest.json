@@ -1,19 +1,6 @@
 {
-  "version": "0.1.1",
-  "notes": "Đổi tên thành LTA Compose, icon mới. Bản đầu tiên: sáng tác theo bậc (phím 1–7), chia đoạn và phương án, liên ba, chọn nhiều nốt, tiếng piano thật, kiểm tra dấu thanh lời Việt, xuất MIDI/WAV, đăng nhập tài khoản Luân Trần Audio, lưu bài lên mây",
-  "pub_date": "2026-12-08T07:45:23.894Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm4wNlVBNVkzZzh1UDdneHNxbVpjYjZ6SWR3LzgyTXFqem9TM1JoNmlDdUhTUHh0ZFppaS9pbDhobmxTRTVvWFVidDBvMXoxVWpieVh1VGR6bzZJTWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE1Njk2CWZpbGU6TFRBIENvbXBvc2VfMC4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xCjNlanBtSXBDZFRaYktuUUJwMFkvOU1GMjdFMmpmZzlzSTdTVG9jY1U0OFNPaDB4dStHcTVQZStDUmZFaUJVNjdnVkFBSmtHR0tKSG5XaDJlaFRya0JRPT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTACompose_0.1.1_win_x64-setup.exe"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnVHUHpLZ0tzK1A0bTJtd2VUUXg3bGRLd3BIOG9NOTBVb08yOEhvM3VXd2UrSHkxVDJwMXJHTm1uN1doMDdRdXZDeGl5MDExWk5hN3FYeFFaSXNKOWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE1OTE4CWZpbGU6TFRBIENvbXBvc2UuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xCnlYNDRsVkF6bjR6UVF6Q2tFdkdrQjJpeVVmajVEdW9IVlpHczZpdUdDMUMxakxDNUwxZFZBRkFKNzk1MlBTd3dLMEg2NVBPV0daT1VZMm5TRXhkZ0R3PT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTACompose_0.1.1_mac_universal.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnVHUHpLZ0tzK1A0bTJtd2VUUXg3bGRLd3BIOG9NOTBVb08yOEhvM3VXd2UrSHkxVDJwMXJHTm1uN1doMDdRdXZDeGl5MDExWk5hN3FYeFFaSXNKOWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE1OTE4CWZpbGU6TFRBIENvbXBvc2UuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xCnlYNDRsVkF6bjR6UVF6Q2tFdkdrQjJpeVVmajVEdW9IVlpHczZpdUdDMUMxakxDNUwxZFZBRkFKNzk1MlBTd3dLMEg2NVBPV0daT1VZMm5TRXhkZ0R3PT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTACompose_0.1.1_mac_universal.app.tar.gz"
-    }
-  }
+  "version": "0.0.0",
+  "notes": "",
+  "pub_date": "2026-12-09T00:00:00Z",
+  "platforms": {}
 }

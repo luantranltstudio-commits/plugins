@@ -1,5 +1,6 @@
 {
-  "version": "1.0.0",
-  "notes": "Phiên bản đầu tiên: EQ 24 band (Zero Latency, Natural, Linear Phase) + nút Air 40k",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAEqualizer_mac.pkg?v=1.0.0"
+  "version": "0.0.0",
+  "notes": "",
+  "macos": "",
+  "windows": ""
 }
