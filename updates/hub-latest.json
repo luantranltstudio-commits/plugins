@@ -1,19 +1,19 @@
 {
-  "version": "1.2.7",
-  "notes": "Thanh tải và cài dạng line meter",
-  "pub_date": "2026-12-09T14:29:15.789Z",
+  "version": "1.2.8",
+  "notes": " ",
+  "pub_date": "2026-12-09T17:45:16.009Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmlxRm1vMGFzNlh4MEo2WVJEaHE5VGQyNHJYWm16L1cwY05rSmtqS3I5N0pET2xnVzNpSUpjbHVXekNpbmxacXU2UGo2RmkyREJXblBGbzc1V2JBOGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2NDE5CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjcKYWhvZ0FtcXJjK25FZG1KazJvVm5qTHllb3c0aHNDbjEwa3M0NzUzL2tRSXQ1bFJtMG1qVHVIOG5pM21IR1FrQTRNYkdiSjdpajBYOStpYmQrRWNMQkE9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.7_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnZud1paTFVOZXZwZUp0cEdhUk96QnpVMFo4RHJudC93V2Irb1hIQmVKejFkV1BKQzN5ME43SFZ1Q25rMXcwRUlzUURhUkZsSUpJMlIrajJ5Y1hPNWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM4MTE0CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjgKSE0xbE9GSlVPbERoeWlQTDVGWFlhM21EK3Iwd3h5OHZUVERoa2hsdE5ualROSDljeEVaQUUzUllGSTNIbExXaXZzTEdmbTZwc1lGcEVuYmdRc3FQQWc9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.8_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmlxRm1vMGFzNlh4MEo2WVJEaHE5VGQyNHJYWm16L1cwY05rSmtqS3I5N0pET2xnVzNpSUpjbHVXekNpbmxacXU2UGo2RmkyREJXblBGbzc1V2JBOGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2NDE5CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjcKYWhvZ0FtcXJjK25FZG1KazJvVm5qTHllb3c0aHNDbjEwa3M0NzUzL2tRSXQ1bFJtMG1qVHVIOG5pM21IR1FrQTRNYkdiSjdpajBYOStpYmQrRWNMQkE9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.7_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnZud1paTFVOZXZwZUp0cEdhUk96QnpVMFo4RHJudC93V2Irb1hIQmVKejFkV1BKQzN5ME43SFZ1Q25rMXcwRUlzUURhUkZsSUpJMlIrajJ5Y1hPNWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM4MTE0CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjgKSE0xbE9GSlVPbERoeWlQTDVGWFlhM21EK3Iwd3h5OHZUVERoa2hsdE5ualROSDljeEVaQUUzUllGSTNIbExXaXZzTEdmbTZwc1lGcEVuYmdRc3FQQWc9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.8_mac_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnVpUGFxTE9PSy9nS05kTHNrVWZoYWwrUzlTK3lsbUEzZDNRVUViUDhGbmFRUVhvYUhFWkdGTE5IRXBKUEVIVzNWWkR2YWcxQm5EaG5wckFLOWdkL1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2NTUyCWZpbGU6TFRBSHViXzEuMi43X3dpbl94NjQtc2V0dXAuZXhlCi9mdXJZWkVzRlpqamVrMXZkVXdHYURvcHBTclRpN21xNEswRStBYTBvNFJySkdKNXErR0N1eWxqVk9vTVhSSzZjY3VmMGZGTW1Jem9zTk15STQ3ZkF3PT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.7_win_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhCSWg3Q3AzeUxwcWEzcVV4VnFWemRvYnN6c05Zb0RyTzlGcFRuby9oS1N3K2thWlM5TG1BL2w5WUYrRVVLeGpNRmw0ajNPbXM1cnB6am5WcC9mZndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM4MzEyCWZpbGU6TFRBSHViXzEuMi44X3dpbl94NjQtc2V0dXAuZXhlCnRKblZWN1NrbDhudUt4RlF5MGc2b1dxMjQrTVhOUzQzNllxc0hmUDVkd3Z2V0NhNXJZSm05Q3lXb2Jpd004S2hnOXFYcXpvbVdZSHBFM0QvbkQzZUJ3PT0K",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.8_win_x64-setup.exe"
     }
   }
 }
