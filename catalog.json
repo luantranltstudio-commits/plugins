@@ -106,7 +106,6 @@
     },
     {
       "id": "lta-meter",
-      "soon": true,
       "name": "LTA Meter",
       "kind": "plugin",
       "icon": "meter",
