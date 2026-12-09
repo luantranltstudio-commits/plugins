@@ -51,7 +51,11 @@
         "com.luantranaudio.lta2bus.vst3",
         "com.luantranaudio.lta2bus.au",
         "com.luantranaudio.lta2bus.aax"
-      ]
+      ],
+      "manual": {
+        "vi": "https://luantranltstudio-commits.github.io/plugins/manual/lta-2bus/",
+        "en": "https://luantranltstudio-commits.github.io/plugins/manual/lta-2bus/en.html"
+      }
     },
     {
       "id": "lta-vocal",
