@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "notes": "Auto Gain is now a big button under the input meter: it runs on its own when you open the plugin and shows clearly when it is waiting, measuring or watching. Bypass buttons for Color, Space and Loudness. The limiter shows LAST and MAX (click MAX to reset). Glue is now RADIO READY: turn it until the LOW and MID meters sit in their green boxes. Language option: English or Tiếng Việt. Sign in once in LTA Hub: the plugin shows a cover until you do, and audio keeps playing. Fix: Auto Gain sometimes did not switch to watching after measuring, and closing the window stopped it.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.1.0",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.1.1",
   "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_win_setup.exe?v=1.1.0"
 }
