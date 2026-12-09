@@ -13,12 +13,12 @@
         "en": "Mix bus"
       },
       "tagline": {
-        "vi": "Cân bằng, làm ấm, làm to mix bus chỉ với vài núm",
-        "en": "Balance, warmth and loudness for your mix bus, in a few knobs"
+        "vi": "1 plugin duy nhất cho stereo bus",
+        "en": "One plugin for your stereo bus"
       },
       "description": {
-        "vi": "Plugin mix bus một cửa sổ: Auto Gain đưa mức vào về điểm ngọt, Radio Ready cân lại 3 dải low / mid / high, Color làm ấm, Space mở rộng dải cao, Loudness làm to mà không clip. Có Compare nghe bản gốc cùng độ to, A/B, 8 preset, giao diện English / Tiếng Việt.",
-        "en": "A one-window mix bus plugin: Auto Gain sets the input to the sweet spot, Radio Ready balances the low / mid / high bands, Color adds warmth, Space widens the top end, Loudness makes it louder without clipping. Compare at the same loudness, A/B, 8 presets, English / Tiếng Việt interface."
+        "vi": "Đặt lên stereo bus, set gain và plugin sẽ làm những việc còn lại: Auto Gain đưa mức vào chuẩn, Radio Ready cân lại low / mid / high, Color làm ấm, Space mở rộng, Loudness làm to mà không clip. Muốn tự chỉnh? Tuỳ ý sáng tạo của bạn.",
+        "en": "Put it on your stereo bus, set the gain and the plugin does the rest: Auto Gain sets the input level, Radio Ready balances low / mid / high, Color adds warmth, Space widens, Loudness makes it louder without clipping. Want to tweak? Make it yours."
       },
       "formats": [
         "VST3",
