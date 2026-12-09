@@ -147,7 +147,11 @@
         "com.luantranaudio.lta-meter.vst3",
         "com.luantranaudio.lta-meter.au",
         "com.luantranaudio.lta-meter.aax"
-      ]
+      ],
+      "manual": {
+        "vi": "https://luantranltstudio-commits.github.io/plugins/manual/lta-meter/",
+        "en": "https://luantranltstudio-commits.github.io/plugins/manual/lta-meter/en.html"
+      }
     },
     {
       "id": "mixready",

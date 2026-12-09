@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LTA Meter – User Manual</title>
+<style>
+:root {
+  --bg: #0b0b0b; --panel: #141414; --panel2: #1a1a1a; --line: rgba(255,255,255,.08);
+  --text: #f1ebdd; --mid: #c3bcae; --dim: #8a9099; --accent: #ff5a3c; --accentHi: #ffb09a;
+  --green: #5bd68a; --warn: #ff9a1f; --danger: #ff2b2b; --hot: #ffc247;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 400 16px/1.65 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif; }
+a { color: var(--accentHi); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 80px; }
+header.hero { padding: 56px 0 28px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.eyebrow { font: 800 12px/1 -apple-system, sans-serif; letter-spacing: .3em; color: var(--accent); }
+h1 { font: 900 clamp(40px, 8vw, 64px)/1.02 -apple-system, "Inter", sans-serif; letter-spacing: -.02em; margin: 14px 0 12px; }
+h1 b { color: var(--accent); }
+.lead { color: var(--mid); font-size: 18px; max-width: 640px; margin: 0; }
+.meta { color: var(--dim); font-size: 13px; margin-top: 14px; }
+nav.toc { margin: 28px 0 8px; padding: 18px 20px; background: var(--panel); border-radius: 12px; border: 1px solid var(--line); }
+nav.toc b { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .22em; color: var(--dim); margin-bottom: 12px; }
+nav.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 28px; font-size: 15px; }
+nav.toc li { margin: 3px 0; break-inside: avoid; }
+nav.toc a { color: var(--text); text-decoration: none; }
+nav.toc a:hover { color: var(--accentHi); }
+h2 { font: 800 26px/1.2 -apple-system, "Inter", sans-serif; margin: 56px 0 14px; padding-top: 8px; display: flex; align-items: center; gap: 12px; }
+h2::before { content: ""; width: 4px; height: 22px; border-radius: 2px; background: var(--accent); flex: none; }
+h3 { font: 700 18px/1.3 -apple-system, "Inter", sans-serif; margin: 30px 0 8px; color: var(--text); }
+p, li { color: #e4ddcf; }
+ul, ol { padding-left: 22px; }
+li { margin: 5px 0; }
+.ui { font: 800 .78em/1 -apple-system, sans-serif; letter-spacing: .12em; padding: 3px 7px; border-radius: 5px;
+  background: #222; border: 1px solid rgba(255,255,255,.12); color: var(--text); white-space: nowrap; }
+.c-green { color: var(--green); font-weight: 700; } .c-warn { color: var(--warn); font-weight: 700; }
+.c-red { color: var(--danger); font-weight: 700; } .c-acc { color: var(--accent); font-weight: 700; } .c-hot { color: var(--hot); font-weight: 700; }
+figure { margin: 18px 0 8px; }
+figure img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+figure.phone { max-width: 340px; }
+figure.crop-s { max-width: 560px; }
+figcaption { color: var(--dim); font-size: 13px; margin-top: 8px; }
+.tip, .note { padding: 14px 16px; border-radius: 10px; margin: 16px 0; font-size: 15px; }
+.tip { background: rgba(91,214,138,.07); border: 1px solid rgba(91,214,138,.3); }
+.note { background: rgba(255,154,31,.07); border: 1px solid rgba(255,154,31,.35); }
+.tip > b:first-child, .note > b:first-child { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .2em; margin-bottom: 8px; }
+.tip > b:first-child { color: var(--green); } .note > b:first-child { color: var(--warn); }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 520px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 800 11px/1.2 -apple-system, sans-serif; letter-spacing: .16em; color: var(--dim); text-transform: uppercase; }
+td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 10px 0 10px 48px; border-bottom: 1px solid var(--line); margin: 0; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 10px; width: 30px; height: 30px; border-radius: 50%;
+  border: 1.5px solid var(--accent); color: var(--accent); font: 800 14px/27px -apple-system, sans-serif; text-align: center; }
+.review { margin-top: 64px; padding: 20px 22px; border-radius: 12px; border: 1px dashed rgba(255,90,60,.55); background: rgba(255,90,60,.05); }
+.review h2 { margin-top: 0; font-size: 20px; }
+footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (max-width: 640px) { nav.toc ol { columns: 1; } h2 { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">LUÂN TRẦN AUDIO · USER MANUAL</div>
+  <h1>LTA <b>METER</b></h1>
+  <p class="lead">LTA Meter tells you how loud your track is, whether it will distort, and how it fits where you are releasing it: Spotify, YouTube, Apple Music, TV and more. Put it last on your master, play the song and read the numbers. You can also watch the readings on a phone placed next to your screen.</p>
+  <div class="meta">Version 1.0.2 · Mac (VST3, AU) · Windows (VST3) · <a href="index.html">Tiếng Việt</a></div>
+</header>
+
+<nav class="toc">
+  <b>CONTENTS</b>
+  <ol>
+    <li><a href="#install">Install and sign in</a></li>
+    <li><a href="#quick-start">Get started in one minute</a></li>
+    <li><a href="#units">The units, in plain words</a></li>
+    <li><a href="#interface">What's on the screen</a></li>
+    <li><a href="#target">Choosing a target</a></li>
+    <li><a href="#integrated">INTEGRATED: how loud is the song</a></li>
+    <li><a href="#true-peak">TRUE PEAK: will it distort</a></li>
+    <li><a href="#spectrum">SPECTRUM: lows, mids and highs</a></li>
+    <li><a href="#stereo">STEREO: width and phase</a></li>
+    <li><a href="#history">HISTORY: loudness over time</a></li>
+    <li><a href="#reset">RESET and AUTO RESET</a></li>
+    <li><a href="#file">ANALYZE FILE: measure an audio file</a></li>
+    <li><a href="#wireless">WIRELESS: watch on a phone or iPad</a></li>
+    <li><a href="#rest">Rest reminder</a></li>
+    <li><a href="#more">Size, language, updates, bug reports</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+<h2 id="install">Install and sign in</h2>
+<p>The easiest way is through <b>LTA Hub</b>: open the Hub, find LTA Meter and click Install. When a new version comes out, the Hub lets you know.</p>
+<div class="table-wrap"><table>
+  <tr><th>Computer</th><th>Plugin formats</th><th>Notes</th></tr>
+  <tr><td>Mac (macOS 11 or later)</td><td>VST3, AU</td><td>Runs on Apple silicon (M1, M2…) and Intel</td></tr>
+  <tr><td>Windows 10, 11 (64-bit)</td><td>VST3</td><td></td></tr>
+</table></div>
+<p>A Pro Tools version (AAX) is coming in a later release.</p>
+<p><b>Sign in:</b> the first time you open the plugin, enter your email, then the 6-digit code sent to that address. If you already signed in to LTA Hub or Mix Ready, the plugin won't ask again.</p>
+<div class="note"><b>NOTE</b>Until you sign in, audio passes through normally but the meter does not measure.</div>
+<p>LTA Meter <b>only measures. It never changes your sound</b> and adds no latency, so it is safe anywhere in your chain.</p>
+
+<!-- 2 -->
+<h2 id="quick-start">Get started in one minute</h2>
+<ol class="steps">
+  <li>Insert LTA Meter in the <b>last slot of your master</b>, after the limiter. That way it measures exactly what listeners will hear.</li>
+  <li>Pick where you are releasing in the box at the top right. For Spotify or YouTube, choose <span class="ui">Streaming −14 LUFS</span>.</li>
+  <li>Click <span class="ui">RESET</span>, then play the song <b>from start to finish</b>. The meter only measures while your DAW is playing.</li>
+  <li>When the song ends, look at the big number in <b>INTEGRATED</b>. <span class="c-green">Green</span> means the loudness is on target. <span class="c-red">Red</span> means the song is louder than the platform plays it, so the platform will turn it down. That is not an error; see <a href="#target">Choosing a target</a>.</li>
+  <li>Check <b>TRUE PEAK</b>. It should stay below −1 (for example −1.2 or −2.0). If it turns <span class="c-warn">orange</span> or <span class="c-red">red</span>, lower your limiter's ceiling.</li>
+</ol>
+<div class="tip"><b>TIP</b>Turn on <span class="ui">AUTO RESET</span> and the meter starts over every time you press play, so you never have to remember to reset.</div>
+
+<!-- 3 -->
+<h2 id="units">The units, in plain words</h2>
+<p>You don't need the theory. Just remember these:</p>
+<div class="table-wrap"><table>
+  <tr><th>Unit</th><th>In plain words</th></tr>
+  <tr><td><b>LUFS</b></td><td>Measures <b>loudness the way the ear hears it</b>. Always a negative number. Closer to 0 means louder: −9 LUFS is louder than −14 LUFS.</td></tr>
+  <tr><td><b>LU</b></td><td>Used for <b>differences</b> in loudness. "2 LU above target" means 2 dB louder.</td></tr>
+  <tr><td><b>dBTP</b></td><td>The unit of true peak, the <b>highest point of the signal</b>. 0 dBTP is the limit: go over it and you risk distortion.</td></tr>
+</table></div>
+<p>Why LUFS and not peak? Two songs with the same peak can sound very different in loudness. Spotify, YouTube and Apple Music all use LUFS to bring every song to the same level, so LUFS is the number that decides how your song sounds there.</p>
+
+<!-- 4 -->
+<h2 id="interface">What's on the screen</h2>
+<figure><img src="img/main.jpg" alt="LTA Meter main window"><figcaption>The main window while music is playing.</figcaption></figure>
+<div class="table-wrap"><table>
+  <tr><th>Where</th><th>What</th></tr>
+  <tr><td>Top bar</td><td>The function buttons (see right below).</td></tr>
+  <tr><td>Next to METER</td><td><span class="c-hot">HOT</span> and <span class="c-red">CLIP</span> lamps: the signal peaks are too high.</td></tr>
+  <tr><td>Top row</td><td><b>INTEGRATED</b> (left): the most important numbers. <b>SPECTRUM</b> (right): the frequency balance.</td></tr>
+  <tr><td>Middle row</td><td><b>TRUE PEAK</b> for the left (L) and right (R) channels.</td></tr>
+  <tr><td>Bottom row</td><td><b>STEREO</b> (width, phase) and <b>HISTORY</b> (loudness over time).</td></tr>
+  <tr><td>Bottom bar</td><td>Version, the plugin's CPU use, <span class="ui">AUTO RESET</span>, <span class="ui">RESET</span>. Rest reminders also appear here.</td></tr>
+</table></div>
+<h3>Top bar</h3>
+<figure><img src="img/topbar.jpg" alt="Top bar"><figcaption>The top bar.</figcaption></figure>
+<ul>
+  <li><span class="ui">WIRELESS</span>: watch the readings on a phone or iPad (see <a href="#wireless">WIRELESS</a>).</li>
+  <li><span class="ui">ANALYZE FILE</span>: measure an existing audio file (see <a href="#file">ANALYZE FILE</a>).</li>
+  <li><b>Target box</b>, for example <span class="ui">Streaming −14 LUFS</span> (see <a href="#target">Choosing a target</a>).</li>
+  <li><span class="ui">EN</span> / <span class="ui">VI</span>: switch the interface between English and Vietnamese.</li>
+  <li><span class="ui">S</span> <span class="ui">M</span> <span class="ui">L</span>: small, medium or large window.</li>
+  <li><b>Bug icon</b> (left of WIRELESS): report a problem to Luân Trần Audio.</li>
+  <li><b>Update label</b>: only shows when a new version is available.</li>
+</ul>
+<h3>Bottom bar</h3>
+<figure><img src="img/bottombar.jpg" alt="Bottom bar"><figcaption>The bottom bar.</figcaption></figure>
+<p>On the left: the version number and the plugin's CPU use. On the right: <span class="ui">AUTO RESET</span> and <span class="ui">RESET</span> (see <a href="#reset">RESET and AUTO RESET</a>). Rest reminders also appear in this bar.</p>
+<p>All your settings (target, window size, rest reminder, WIRELESS sharing…) are saved with the project. Reopen the project and everything is as you left it.</p>
+
+<!-- 5 -->
+<h2 id="target">Choosing a target</h2>
+<p><b>The target is the loudness a platform uses when it plays music.</b> Spotify, YouTube, Apple Music and others bring every song to the same level so listeners don't have to keep reaching for the volume. Spotify and YouTube play at about −14 LUFS, Apple Music at about −16 LUFS. Songs louder than that are turned down. Quieter songs depend on the platform: some turn them up, some (like YouTube) leave them as they are.</p>
+<div class="note"><b>−14 LUFS IS THE PLAYBACK LEVEL, NOT A MASTERING RULE</b>Most commercial masters today are much louder than −14. Chart pop, EDM and rap usually sit around <b>−7 to −10 LUFS</b>; the 2026 Spotify top 20 averaged about −8 LUFS. Ballads, acoustic and jazz are usually quieter, around −10 to −14 LUFS. A −8 LUFS master on Spotify is perfectly normal. It simply gets turned down about 6 dB on playback.</div>
+<p>Each target has two numbers: the loudness of the whole song (LUFS) and the highest peak it should reach (ceiling, dBTP). The meter colours its readings against the target you pick.</p>
+<div class="table-wrap"><table>
+  <tr><th>Target</th><th>Loudness</th><th>Ceiling</th><th>Use it when</th></tr>
+  <tr><td>Streaming</td><td class="num">−14 LUFS</td><td class="num">−1 dBTP</td><td>You want to know how much Spotify, YouTube, Tidal or Amazon Music will turn your song down.</td></tr>
+  <tr><td>Apple Music</td><td class="num">−16 LUFS</td><td class="num">−1 dBTP</td><td>The same, for Apple Music.</td></tr>
+  <tr><td>EBU R128</td><td class="num">−23 LUFS</td><td class="num">−1 dBTP</td><td>Audio for European TV and radio. Here you <b>must</b> hit the target.</td></tr>
+  <tr><td>ATSC A/85</td><td class="num">−24 LUFS</td><td class="num">−2 dBTP</td><td>Audio for US TV. Also a hard requirement.</td></tr>
+  <tr><td>Loud master</td><td class="num">−8 LUFS</td><td class="num">−1 dBTP</td><td>A loud, commercial-style master (pop, EDM, rap), close to today's Spotify top-chart average.</td></tr>
+</table></div>
+<figure class="crop-s"><img src="img/integrated-loud.jpg" alt="A −8.8 LUFS master with the Streaming target"><figcaption>A −8.8 LUFS master with the Streaming target: the number turns red, and "+5.2 LU vs target" means Spotify and YouTube will turn it down about 5 dB.</figcaption></figure>
+<h3>Master loud, or master to −14?</h3>
+<p>Both are fine. What matters is that the song sounds good <b>after it has been turned down to the playback level</b>:</p>
+<ul>
+  <li><b>Loud master (−7 to −10 LUFS):</b> matches commercial releases when played outside the platforms (files sent to clients, in the DAW, in a venue). But if you have to compress or limit hard to get there, the song can sound flat and lifeless next to others once it is turned down. Watch PSR and PLR to see whether it is over-compressed.</li>
+  <li><b>Master near −14 LUFS:</b> keeps more punch and breathing room. Outside the platforms, though, it will sound clearly quieter than other songs.</li>
+  <li><b>Quieter than −14 LUFS:</b> YouTube and some other platforms won't turn it up, so it will sound quieter than other songs.</li>
+</ul>
+<div class="tip"><b>TIP</b>A common workflow: pick <span class="ui">Streaming</span> to see how much Spotify and YouTube will turn your song down. For a loud, commercial-style master, pick <span class="ui">Loud master</span>: Integrated turns green when the song is between −9 and −7 LUFS.</div>
+<figure class="crop-s"><img src="img/integrated-loudmaster.jpg" alt="The same −8.8 LUFS song with the Loud master target"><figcaption>The same −8.8 LUFS song with the Loud master target: the number is green, just 0.8 LU under the target.</figcaption></figure>
+
+<!-- 6 -->
+<h2 id="integrated">INTEGRATED: how loud is the song</h2>
+<figure class="crop-s"><img src="img/integrated.jpg" alt="INTEGRATED panel"><figcaption>The INTEGRATED panel.</figcaption></figure>
+<p>This is the most important panel. The big number is the <b>average loudness of everything you have played</b>, measured to the EBU R128 standard, the same way Spotify and YouTube measure your song. Silent parts (the start and end of a song) are ignored automatically, so they don't skew the number.</p>
+<ul>
+  <li><b>Number colour:</b>
+    <ul>
+      <li><span class="c-green">Green</span>: on target, within 1 LU.</li>
+      <li><span class="c-red">Red</span>: more than 1 LU above the target. With the Streaming target, this means the platform will turn the song down. Not an error.</li>
+      <li>Cream: below the target.</li>
+    </ul>
+  </li>
+  <li><b>The line under the number:</b> how far the song is from the target. "−8.5 LU vs target" means 8.5 LU quieter than the target.</li>
+  <li><b>Top right:</b> how long the meter has been measuring. When the DAW stops, it shows <span class="c-acc">PAUSED</span> and the numbers are kept.</li>
+</ul>
+<p>Integrated is only accurate once you have played <b>the whole song</b>. After 20 seconds it only tells you about those 20 seconds.</p>
+
+<h3>The six readings below</h3>
+<div class="table-wrap"><table>
+  <tr><th>Reading</th><th>Tells you</th><th>When to pay attention</th></tr>
+  <tr><td>SHORT-TERM</td><td>Loudness of the <b>last 3 seconds</b>. Shows how loud each section (verse, chorus) is.</td><td>Turns <span class="c-red">red</span> when that section is more than 1 LU above the target.</td></tr>
+  <tr><td>MOMENTARY</td><td>Loudness of the <b>last 0.4 seconds</b>. Moves very fast with the music.</td><td>Mostly to watch; you rarely mix by this number.</td></tr>
+  <tr><td>TRUE PEAK</td><td>The highest peak of both channels since the last reset.</td><td>Turns orange or red like the True peak bars (see the next section).</td></tr>
+  <tr><td>RANGE LRA</td><td><b>The difference between the quiet and loud parts</b> of the song. The bigger it is, the more the song rises and falls.</td><td>Heavily compressed pop and EDM is often 3–6 LU. Ballads and acoustic music are often 8 LU or more. There is no right number, only what suits the genre.</td></tr>
+  <tr><td>PLR</td><td><b>The distance from the peaks to the average loudness</b> of the whole song. The bigger it is, the more punch drums and hits keep.</td><td>Very low values (below about 8 LU) usually mean heavy limiting, which can tire the ear.</td></tr>
+  <tr><td>PSR</td><td>Like PLR, but for the <b>last 3 seconds</b> only. Helps you find the exact section that is over-compressed.</td><td>Turns <span class="c-acc">red-orange</span> below 6 LU: that section is being compressed or limited very hard.</td></tr>
+</table></div>
+
+<!-- 7 -->
+<h2 id="true-peak">TRUE PEAK: will it distort</h2>
+<p><b>True peak is the real highest point of the signal.</b> It is measured more carefully than the usual peak meter in your DAW, catching peaks that fall "between" two samples, which ordinary meters miss. Those peaks are what make audio crackle or distort on phones, Bluetooth speakers, or when Spotify and YouTube encode your file.</p>
+<figure><img src="img/truepeak-hot.jpg" alt="True peak above 0 dBTP"><figcaption>A song with true peak above 0 dBTP: the bars turn orange and the MAX numbers on the right turn red.</figcaption></figure>
+<ul>
+  <li><b>The L and R bars</b> run from −21 to +3 dBTP. The highest segment is held for 2 seconds so you can see it.</li>
+  <li><b>Colours:</b>
+    <ul>
+      <li><span class="c-green">Green</span>: safe.</li>
+      <li><span class="c-warn">Orange</span>: above −3 dBTP, getting close to the limit.</li>
+      <li><span class="c-red">Red</span>: above 0 dBTP, almost certain to distort somewhere.</li>
+    </ul>
+  </li>
+  <li><b>The number next to each bar:</b> the highest peak of that channel since the last reset, coloured the same way.</li>
+</ul>
+<h3>HOT and CLIP lamps</h3>
+<ul>
+  <li><span class="c-hot">HOT</span> lights up when a peak goes above the target's ceiling. With Streaming, for example, it lights above −1 dBTP.</li>
+  <li><span class="c-red">CLIP</span> flashes when a peak reaches or goes above 0 dBTP.</li>
+</ul>
+<div class="tip"><b>TIP</b>If HOT or CLIP lights up, lower the ceiling (output) of your final limiter to around −1 dB, then reset and play again. For streaming, keeping true peak at −1 dBTP or lower is safe. Spotify recommends −2 dBTP or lower for songs louder than −14 LUFS, because loud songs distort more easily when encoded for streaming.</div>
+
+<!-- 8 -->
+<h2 id="spectrum">SPECTRUM: lows, mids and highs</h2>
+<p>The spectrum shows how much energy the song has in each frequency range: <b>lows on the left (bass, kick), mids in the middle (vocals, guitars), highs on the right (hi-hats, brightness)</b>. The graph is scaled the way the ear hears, so a balanced song slopes gently down from left to right. A bump means that range is too strong; a dip means it is lacking.</p>
+<figure><img src="img/spectrum.jpg" alt="SPECTRUM panel"><figcaption>The SPECTRUM panel, with the SLOW, MAX, SONG and HOLD buttons at the top right.</figcaption></figure>
+<ul>
+  <li><b>Red-orange fill:</b> the spectrum of what is playing now.</li>
+  <li><b>Cream line (SONG):</b> the average spectrum of the <b>whole song</b> since the last reset. It doesn't jump with each section, so use it to judge the overall balance.</li>
+  <li><b>Hover over the graph</b> to see the frequency and level at that point.</li>
+</ul>
+<h3>The buttons at the top right</h3>
+<div class="table-wrap"><table>
+  <tr><th>Button</th><th>What it does</th></tr>
+  <tr><td><span class="ui">SLOW</span> / <span class="ui">FAST</span></td><td>How fast the graph moves. SLOW is smooth and easy to read for balance. FAST follows every note.</td></tr>
+  <tr><td><span class="ui">MAX</span></td><td>Shows a line holding the highest level reached at each frequency. Double-click or right-click the button to clear it.</td></tr>
+  <tr><td><span class="ui">SONG</span></td><td>Shows or hides the whole-song average line.</td></tr>
+  <tr><td><span class="ui">HOLD</span></td><td>Freezes the graph so you can look closely. Clicking the graph does the same.</td></tr>
+</table></div>
+
+<!-- 9 -->
+<h2 id="stereo">STEREO: width and phase</h2>
+<p>This panel checks two things: whether the song is a sensible width, and whether anything will disappear on mono speakers (phone speakers, small Bluetooth speakers).</p>
+<figure class="crop-s"><img src="img/stereo.jpg" alt="STEREO panel"><figcaption>The STEREO panel: the circle on the left, CORRELATION and BALANCE on the right.</figcaption></figure>
+<ul>
+  <li><b>The circle:</b> a picture of the stereo sound.
+    <ul>
+      <li>A tall, narrow cloud: the song is close to mono.</li>
+      <li>A cloud spreading out to both sides: the song is wide.</li>
+      <li>A flat, horizontal cloud: the channels are out of phase. Check it right away.</li>
+    </ul>
+  </li>
+  <li><b>CORRELATION</b> (−1 to +1): how well the left and right channels agree.
+    <ul>
+      <li>0.3 to +1 (<span class="c-green">green</span>): fine, nothing is lost in mono.</li>
+      <li>Below 0.3 (<span class="c-acc">red-orange</span>): very wide; worth checking in mono.</li>
+      <li>Below 0 (<span class="c-red">red</span>): in mono, some sounds will vanish or drop sharply.</li>
+    </ul>
+  </li>
+  <li><b>BALANCE:</b> which side is louder, and by how many dB. Past 1.5 dB the bar turns red-orange.</li>
+</ul>
+
+<!-- 10 -->
+<h2 id="history">HISTORY: loudness over time</h2>
+<p>This graph draws the song's loudness over time. You can see at a glance which section jumps up or drops away from the rest.</p>
+<figure><img src="img/history.jpg" alt="HISTORY panel"><figcaption>The HISTORY panel. The time window ("1 min") is shown at the top left.</figcaption></figure>
+<ul>
+  <li>Thick line: Short-term (3-second loudness).</li>
+  <li>Thin line: Momentary (0.4-second loudness).</li>
+  <li>Dashed green line: your target.</li>
+</ul>
+<p><b>Click the graph</b> to change the time window: 30 seconds → 1 minute → 5 minutes → 10 minutes. The current window is shown at the top left.</p>
+
+<!-- 11 -->
+<h2 id="reset">RESET and AUTO RESET</h2>
+<p>The meter <b>follows your DAW's transport</b>. While playing, it measures. When you stop, it pauses (showing PAUSED) and keeps its numbers. Press play again and it carries on.</p>
+<figure><img src="img/bottombar.jpg" alt="AUTO RESET and RESET buttons"><figcaption>AUTO RESET and RESET at the bottom right.</figcaption></figure>
+<ul>
+  <li><span class="ui">RESET</span>: clears everything and starts over: Integrated, LRA, highest true peak, History, and the MAX and SONG lines.</li>
+  <li><span class="ui">AUTO RESET</span>: when its light is on, the meter resets every time you press play. Handy if you always listen from the top after each change.</li>
+</ul>
+<div class="note"><b>NOTE</b>If you jump around playing different sections, Integrated only includes the parts you played. For a whole-song number, play it straight through from start to finish.</div>
+
+<!-- 12 -->
+<h2 id="file">ANALYZE FILE: measure an audio file</h2>
+<p>Want to know how loud a hit song, a master from another studio, or the file you are about to release really is? Click <span class="ui">ANALYZE FILE</span> to pick a file, or drag a file straight onto the plugin window. Results come in a few seconds. You don't have to play anything, and the meter on your master keeps running.</p>
+<p>Supported: WAV, AIFF, FLAC, MP3, OGG. On Mac, also M4A and AAC.</p>
+<figure><img src="img/file.jpg" alt="File analysis results"><figcaption>Results for a WAV file.</figcaption></figure>
+<h3>What you get</h3>
+<ul>
+  <li><b>File info:</b> format, sample rate, bit depth, channels, length.</li>
+  <li><b>Measurements:</b> Integrated, Range LRA, True peak, PLR, Max short (the loudest 3 seconds of the song), average Correlation, and Side/Mid (how many dB quieter the sides are than the center; closer to 0 means wider).</li>
+  <li><b>Average spectrum:</b> the whole song's average spectrum from 25 Hz to 20 kHz.</li>
+</ul>
+<h3>Can you use this file as a reference?</h3>
+<figure><img src="img/file-verdict.jpg" alt="File quality verdict"><figcaption>The file quality verdict.</figcaption></figure>
+<p>The box at the bottom rates the <b>quality of the file</b>, so you know whether to use it as a reference track:</p>
+<ul>
+  <li><span class="c-green">REFERENCE-GRADE</span>: a clean file. Both the loudness and the spectrum can be trusted.</li>
+  <li><span class="c-acc">REFERENCE-GRADE, WITH NOTES</span>: usable, but there are a few things to know (listed right below).</li>
+  <li><span class="c-red">NOT REFERENCE-GRADE</span>: the loudness is still measured correctly, but the spectrum can't be trusted. Don't use it as a reference.</li>
+</ul>
+<p>What the plugin checks for:</p>
+<ul>
+  <li><b>Lossy files</b> (MP3, AAC…): the highs were cut during encoding.</li>
+  <li><b>"Fake" WAV files</b>: the spectrum stops sharply below 19 kHz, a sign the file was once an MP3 or was downloaded from YouTube and converted to WAV.</li>
+  <li><b>Low sample rate</b>, below 44.1 kHz.</li>
+  <li><b>Too short</b>, under 30 seconds: not enough for reliable Integrated and LRA.</li>
+  <li><b>Silent</b> or very quiet files.</li>
+  <li><b>Mono files</b>: both channels are identical.</li>
+  <li><b>Clipping</b>: places where the signal is flattened at 0 dBFS.</li>
+  <li><b>Upsampled</b>: above 48 kHz but with nothing above 21 kHz, meaning it was converted up from 44.1 or 48 kHz.</li>
+  <li><b>Fake 24-bit</b>: labeled 24-bit but the real data is only 16-bit.</li>
+</ul>
+<p>Click <span class="ui">OTHER FILE</span> to measure another file, or <span class="ui">CLOSE</span> to go back to the meter.</p>
+
+<!-- 13 -->
+<h2 id="wireless">WIRELESS: watch on a phone or iPad</h2>
+<p>Stand a phone or iPad next to your mixing screen and the readings are always in view, without the plugin window covering your DAW. <b>Nothing to install</b>: the phone uses its normal browser (Safari, Chrome).</p>
+<figure><img src="img/wl-steps.jpg" alt="WIRELESS panel"><figcaption>The WIRELESS panel: QR code on the left, steps on the right, STOP SHARING and CLOSE at the top right.</figcaption></figure>
+<ol class="steps">
+  <li>Put the phone and the computer on <b>the same Wi-Fi network</b>.</li>
+  <li>In the plugin, click <span class="ui">WIRELESS</span>. A QR code appears.</li>
+  <li>Open the phone's Camera, point it at the QR code and tap the link that appears.</li>
+  <li>Tap <span class="ui">START</span> on the phone. The screen now stays on (and chimes if you turned on the rest reminder).</li>
+</ol>
+<figure class="phone"><img src="img/phone.jpg" alt="The meter on a phone"><figcaption>The meter on a phone.</figcaption></figure>
+<ul>
+  <li><b>The phone shows everything the plugin does:</b> Integrated and the 6 readings, Spectrum, True peak, Stereo, History and the break timer. On an iPad, or with the phone turned sideways, it switches to two columns.</li>
+  <li><b>The label at the top right:</b>
+    <ul>
+      <li><span class="c-green">LIVE</span>: receiving readings from the plugin.</li>
+      <li>PAUSED: the DAW is stopped.</li>
+      <li><span class="c-red">OFFLINE</span>: the connection dropped; the page reconnects by itself.</li>
+    </ul>
+  </li>
+  <li><b>From the phone you can</b> change the History window, set the rest timer and press RESET. RESET needs two taps so you don't hit it by accident.</li>
+  <li><b>Several devices can watch at once.</b> The WIRELESS panel shows how many are connected.</li>
+  <li><b>Private:</b> each project gets its own link that others on the network can't guess. The link stays the same when you reopen the project, so a page saved on your phone keeps working.</li>
+  <li>Click <span class="ui">STOP SHARING</span> to turn sharing off.</li>
+</ul>
+<div class="note"><b>THE FIRST TIME, YOUR COMPUTER MAY ASK FOR PERMISSION</b>
+• <b>Mac:</b> asks whether your DAW may accept incoming connections → choose <b>Allow</b>.<br>
+• <b>Windows:</b> Windows Firewall asks about your DAW → tick <b>Private networks</b> and click <b>Allow access</b>.<br>
+If you clicked Deny by mistake, the phone won't be able to open the page. See the <a href="#faq">FAQ</a> to fix it.</div>
+<div class="tip"><b>TIP</b>On iPhone, tap Share → <b>Add to Home Screen</b>. Opened from the Home Screen, the page runs full screen like an app.</div>
+
+<!-- 14 -->
+<h2 id="rest">Rest reminder</h2>
+<p>After long, unbroken listening your ears tire and you start hearing wrong: the mix seems quiet so you push it louder, it seems dull so you add brightness. LTA Meter can remind you to take a break at the right time. This feature is <b>off by default</b>; turn it on if you want it.</p>
+<figure><img src="img/reminder.jpg" alt="REST REMINDER section"><figcaption>The REST REMINDER section, at the bottom of the WIRELESS panel.</figcaption></figure>
+<ul>
+  <li><b>Turn it on:</b> click <span class="ui">REMINDER OFF</span> in the <span class="ui">WIRELESS</span> panel so it reads <span class="ui">REMINDER ON</span> (on the phone: Settings → Remind me to rest).</li>
+  <li><b>By default you work 30 minutes and rest 5.</b> Change the minutes in the <span class="ui">WIRELESS</span> panel (the Work and Break boxes), or tap Settings on the phone.</li>
+  <li><b>It only counts while audio is playing.</b> When you stop the music to edit, the timer doesn't run.</li>
+  <li><b>5 minutes of silence in a row</b> counts as a break, and the timer starts over.</li>
+  <li><b>When it's time:</b> the plugin's bottom bar shows a reminder with two buttons: <span class="ui">REST 5 MIN</span> to start your break, or <span class="ui">LATER</span> to be reminded again in 5 minutes. The phone chimes, and vibrates if it can.</li>
+  <li><b>During the break:</b> a countdown runs. A chime plays at the end; click <span class="ui">BACK TO WORK</span> to carry on.</li>
+  <li>To turn it off again, click <span class="ui">REMINDER ON</span> so it reads <span class="ui">REMINDER OFF</span>.</li>
+</ul>
+
+<!-- 15 -->
+<h2 id="more">Size, language, updates, bug reports</h2>
+<ul>
+  <li><b>Window size:</b> <span class="ui">S</span> (small, 80%), <span class="ui">M</span> (medium, 100%), <span class="ui">L</span> (large, 125%) at the top right. Use S on a small laptop screen and L on a large display.</li>
+  <li><b>Language:</b> the <span class="ui">EN</span> / <span class="ui">VI</span> button in the top bar switches the interface between English and Vietnamese. The choice is shared by all LTA plugins.</li>
+  <li><b>Updates:</b> when a new version is out, the top bar shows an "Update" label with the version number. Click it to download and install. You can also update through LTA Hub.</li>
+  <li><b>Bug reports:</b> click the bug icon in the top bar (left of WIRELESS), describe the problem and click send.
+    <ul>
+      <li>The plugin attaches a screenshot of its window. You can add up to 3 images (with the add-image button or by dragging them in).</li>
+      <li>The report automatically includes the plugin version, your operating system, DAW, sample rate and buffer size, so Luân Trần Audio can track the problem down faster. You don't need to type these yourself.</li>
+    </ul>
+  </li>
+</ul>
+
+<!-- 16 -->
+<h2 id="faq">FAQ</h2>
+<h3>Integrated isn't moving and the top right says PAUSED?</h3>
+<p>The meter only measures while your DAW is playing, so press play. If it still doesn't move while playing, check that you are signed in.</p>
+<h3>My number is different from what Spotify or YouTube reports?</h3>
+<p>The platforms measure the whole file; the meter only measures what you played. Turn on AUTO RESET and play the song from start to finish before comparing. Faster: export the file and use <span class="ui">ANALYZE FILE</span>.</p>
+<h3>Integrated is green, but my song still sounds quieter than others?</h3>
+<p>Look at PLR and LRA too. Two songs at −14 LUFS can feel different: one with strong peaks and lots of movement sounds "open", a tightly compressed one sounds "dense". That is a difference in mixing and mastering, not a meter error.</p>
+<h3>I scanned the QR code but the phone can't open the page?</h3>
+<ul>
+  <li>Make sure the phone and the computer are on <b>the same Wi-Fi network</b>. Guest networks and 4G/5G won't work.</li>
+  <li>Check that your computer allows your DAW to accept connections. On Mac: System Settings → Network → Firewall → Options, and allow your DAW. On Windows: search for "Allow an app through Windows Firewall" and tick your DAW in the Private column.</li>
+  <li>Some routers, especially café Wi-Fi, block devices on the network from talking to each other. Try a different network.</li>
+</ul>
+<h3>The phone screen still turns off?</h3>
+<p>Remember to tap START after opening the page. If it still turns off, go to Settings → Display &amp; Brightness → Auto-Lock → Never while you work.</p>
+<h3>What if a project has several LTA Meters?</h3>
+<p>Each plugin has its own WIRELESS link, so you can watch each meter on a different device.</p>
+<h3>Does the plugin change my sound?</h3>
+<p>No. LTA Meter only measures. Audio passes through untouched, with no latency.</p>
+
+<footer>LTA Meter · Luân Trần Audio · User manual, version 1.0.2</footer>
+</div>
+</body>
+</html>

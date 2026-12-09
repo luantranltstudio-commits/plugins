@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LTA Meter – Hướng dẫn sử dụng</title>
+<style>
+:root {
+  --bg: #0b0b0b; --panel: #141414; --panel2: #1a1a1a; --line: rgba(255,255,255,.08);
+  --text: #f1ebdd; --mid: #c3bcae; --dim: #8a9099; --accent: #ff5a3c; --accentHi: #ffb09a;
+  --green: #5bd68a; --warn: #ff9a1f; --danger: #ff2b2b; --hot: #ffc247;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 400 16px/1.65 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif; }
+a { color: var(--accentHi); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 80px; }
+header.hero { padding: 56px 0 28px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.eyebrow { font: 800 12px/1 -apple-system, sans-serif; letter-spacing: .3em; color: var(--accent); }
+h1 { font: 900 clamp(40px, 8vw, 64px)/1.02 -apple-system, "Inter", sans-serif; letter-spacing: -.02em; margin: 14px 0 12px; }
+h1 b { color: var(--accent); }
+.lead { color: var(--mid); font-size: 18px; max-width: 640px; margin: 0; }
+.meta { color: var(--dim); font-size: 13px; margin-top: 14px; }
+nav.toc { margin: 28px 0 8px; padding: 18px 20px; background: var(--panel); border-radius: 12px; border: 1px solid var(--line); }
+nav.toc b { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .22em; color: var(--dim); margin-bottom: 12px; }
+nav.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 28px; font-size: 15px; }
+nav.toc li { margin: 3px 0; break-inside: avoid; }
+nav.toc a { color: var(--text); text-decoration: none; }
+nav.toc a:hover { color: var(--accentHi); }
+h2 { font: 800 26px/1.2 -apple-system, "Inter", sans-serif; margin: 56px 0 14px; padding-top: 8px; display: flex; align-items: center; gap: 12px; }
+h2::before { content: ""; width: 4px; height: 22px; border-radius: 2px; background: var(--accent); flex: none; }
+h3 { font: 700 18px/1.3 -apple-system, "Inter", sans-serif; margin: 30px 0 8px; color: var(--text); }
+p, li { color: #e4ddcf; }
+ul, ol { padding-left: 22px; }
+li { margin: 5px 0; }
+.ui { font: 800 .78em/1 -apple-system, sans-serif; letter-spacing: .12em; padding: 3px 7px; border-radius: 5px;
+  background: #222; border: 1px solid rgba(255,255,255,.12); color: var(--text); white-space: nowrap; }
+.c-green { color: var(--green); font-weight: 700; } .c-warn { color: var(--warn); font-weight: 700; }
+.c-red { color: var(--danger); font-weight: 700; } .c-acc { color: var(--accent); font-weight: 700; } .c-hot { color: var(--hot); font-weight: 700; }
+figure { margin: 18px 0 8px; }
+figure img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+figure.phone { max-width: 340px; }
+figure.crop-s { max-width: 560px; }
+figcaption { color: var(--dim); font-size: 13px; margin-top: 8px; }
+.tip, .note { padding: 14px 16px; border-radius: 10px; margin: 16px 0; font-size: 15px; }
+.tip { background: rgba(91,214,138,.07); border: 1px solid rgba(91,214,138,.3); }
+.note { background: rgba(255,154,31,.07); border: 1px solid rgba(255,154,31,.35); }
+.tip > b:first-child, .note > b:first-child { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .2em; margin-bottom: 8px; }
+.tip > b:first-child { color: var(--green); } .note > b:first-child { color: var(--warn); }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 520px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 800 11px/1.2 -apple-system, sans-serif; letter-spacing: .16em; color: var(--dim); text-transform: uppercase; }
+td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 10px 0 10px 48px; border-bottom: 1px solid var(--line); margin: 0; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 10px; width: 30px; height: 30px; border-radius: 50%;
+  border: 1.5px solid var(--accent); color: var(--accent); font: 800 14px/27px -apple-system, sans-serif; text-align: center; }
+.review { margin-top: 64px; padding: 20px 22px; border-radius: 12px; border: 1px dashed rgba(255,90,60,.55); background: rgba(255,90,60,.05); }
+.review h2 { margin-top: 0; font-size: 20px; }
+footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (max-width: 640px) { nav.toc ol { columns: 1; } h2 { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">LUÂN TRẦN AUDIO · HƯỚNG DẪN SỬ DỤNG</div>
+  <h1>LTA <b>METER</b></h1>
+  <p class="lead">LTA Meter cho bạn biết bài nhạc đang to cỡ nào, có bị vỡ tiếng không và có hợp với nơi bạn sắp phát hành (Spotify, YouTube, Apple Music, truyền hình…) không. Đặt plugin ở cuối master, phát bài và đọc số. Bạn cũng có thể xem số đo trên điện thoại đặt cạnh màn hình.</p>
+  <div class="meta">Phiên bản 1.0.2 · Mac (VST3, AU) · Windows (VST3) · <a href="en.html">English</a></div>
+</header>
+
+<nav class="toc">
+  <b>MỤC LỤC</b>
+  <ol>
+    <li><a href="#cai-dat">Cài đặt và đăng nhập</a></li>
+    <li><a href="#bat-dau">Bắt đầu trong 1 phút</a></li>
+    <li><a href="#don-vi">Hiểu nhanh các đơn vị</a></li>
+    <li><a href="#giao-dien">Các phần trên màn hình</a></li>
+    <li><a href="#target">Chọn target</a></li>
+    <li><a href="#integrated">INTEGRATED: bài to cỡ nào</a></li>
+    <li><a href="#true-peak">TRUE PEAK: có bị vỡ tiếng không</a></li>
+    <li><a href="#spectrum">SPECTRUM: cân bằng trầm, trung, cao</a></li>
+    <li><a href="#stereo">STEREO: độ rộng và pha</a></li>
+    <li><a href="#history">HISTORY: độ to theo thời gian</a></li>
+    <li><a href="#reset">RESET và AUTO RESET</a></li>
+    <li><a href="#file">ANALYZE FILE: đo một file nhạc</a></li>
+    <li><a href="#wireless">WIRELESS: xem trên điện thoại, iPad</a></li>
+    <li><a href="#nghi">Nhắc nghỉ ngơi</a></li>
+    <li><a href="#khac">Cỡ giao diện, cập nhật, báo lỗi</a></li>
+    <li><a href="#faq">Câu hỏi thường gặp</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+<h2 id="cai-dat">Cài đặt và đăng nhập</h2>
+<p>Cách dễ nhất là cài qua <b>LTA Hub</b>: mở Hub, tìm LTA Meter, bấm cài. Khi có bản mới, Hub sẽ báo để bạn cập nhật.</p>
+<div class="table-wrap"><table>
+  <tr><th>Máy</th><th>Định dạng plugin</th><th>Ghi chú</th></tr>
+  <tr><td>Mac (macOS 11 trở lên)</td><td>VST3, AU</td><td>Chạy trên cả chip Apple (M1, M2…) và Intel</td></tr>
+  <tr><td>Windows 10, 11 (64-bit)</td><td>VST3</td><td></td></tr>
+</table></div>
+<p>Bản cho Pro Tools (AAX) sẽ có ở bản sau.</p>
+<p><b>Đăng nhập:</b> lần đầu mở plugin, bạn nhập email, rồi nhập mã 6 số được gửi về email đó. Nếu bạn đã đăng nhập ở LTA Hub hoặc Mix Ready thì plugin không hỏi lại.</p>
+<div class="note"><b>LƯU Ý</b>Khi chưa đăng nhập, tiếng vẫn đi qua bình thường nhưng meter sẽ không đo.</div>
+<p>LTA Meter <b>chỉ đo, không làm thay đổi âm thanh</b> và không gây trễ. Bạn để nó ở đâu cũng không ảnh hưởng tới bài.</p>
+
+<!-- 2 -->
+<h2 id="bat-dau">Bắt đầu trong 1 phút</h2>
+<ol class="steps">
+  <li>Chèn LTA Meter vào <b>slot cuối cùng trên master</b>, sau limiter. Như vậy meter đo đúng cái người nghe sẽ nghe.</li>
+  <li>Chọn nơi bạn định phát hành ở ô trên cùng bên phải. Ví dụ đưa nhạc lên Spotify, YouTube thì chọn <span class="ui">Streaming −14 LUFS</span>.</li>
+  <li>Bấm <span class="ui">RESET</span>, rồi phát bài <b>từ đầu tới cuối</b>. Meter chỉ đo khi DAW đang phát.</li>
+  <li>Hết bài, nhìn số to nhất trong ô <b>INTEGRATED</b>. Số màu <span class="c-green">xanh</span> nghĩa là độ to đã đúng mục tiêu. Màu <span class="c-red">đỏ</span> nghĩa là bài to hơn mức nền tảng phát, nền tảng sẽ tự vặn nhỏ bài xuống. Điều này không có nghĩa là sai, xem mục <a href="#target">Chọn target</a>.</li>
+  <li>Nhìn số <b>TRUE PEAK</b>. Số này nên thấp hơn −1 (ví dụ −1.2, −2.0). Nếu nó màu <span class="c-warn">cam</span> hoặc <span class="c-red">đỏ</span> thì nên hạ ceiling của limiter xuống.</li>
+</ol>
+<div class="tip"><b>MẸO</b>Bật <span class="ui">AUTO RESET</span> thì mỗi lần bạn bấm play, meter tự đo lại từ đầu. Bạn không phải nhớ bấm RESET nữa.</div>
+
+<!-- 3 -->
+<h2 id="don-vi">Hiểu nhanh các đơn vị</h2>
+<p>Bạn không cần thuộc lý thuyết. Chỉ cần nhớ mấy điều sau:</p>
+<div class="table-wrap"><table>
+  <tr><th>Đơn vị</th><th>Hiểu đơn giản</th></tr>
+  <tr><td><b>LUFS</b></td><td>Đơn vị đo <b>độ to theo cảm nhận của tai</b>. Luôn là số âm. Càng gần 0 càng to: −9 LUFS to hơn −14 LUFS.</td></tr>
+  <tr><td><b>LU</b></td><td>Dùng để nói <b>chênh lệch</b> độ to. "To hơn target 2 LU" nghĩa là to hơn 2 dB.</td></tr>
+  <tr><td><b>dBTP</b></td><td>Đơn vị của true peak, tức <b>đỉnh cao nhất của tín hiệu</b>. 0 dBTP là giới hạn: vượt qua là có nguy cơ vỡ tiếng.</td></tr>
+</table></div>
+<p>Vì sao đo bằng LUFS mà không nhìn peak? Hai bài có peak bằng nhau vẫn có thể nghe to nhỏ rất khác nhau. Spotify, YouTube, Apple Music đều dùng LUFS để chỉnh mọi bài về cùng một độ to, nên đây mới là con số quyết định bài của bạn nghe ra sao trên đó.</p>
+
+<!-- 4 -->
+<h2 id="giao-dien">Các phần trên màn hình</h2>
+<figure><img src="img/main.jpg" alt="Giao diện chính LTA Meter"><figcaption>Giao diện chính khi đang phát nhạc.</figcaption></figure>
+<div class="table-wrap"><table>
+  <tr><th>Vị trí</th><th>Có gì</th></tr>
+  <tr><td>Thanh trên cùng</td><td>Các nút chức năng (xem ngay bên dưới).</td></tr>
+  <tr><td>Cạnh chữ METER</td><td>Đèn <span class="c-hot">HOT</span> và <span class="c-red">CLIP</span>: báo đỉnh tín hiệu đang quá cao.</td></tr>
+  <tr><td>Hàng trên</td><td><b>INTEGRATED</b> (bên trái): bảng số quan trọng nhất. <b>SPECTRUM</b> (bên phải): dải tần của bài.</td></tr>
+  <tr><td>Hàng giữa</td><td><b>TRUE PEAK</b> của kênh trái (L) và phải (R).</td></tr>
+  <tr><td>Hàng dưới</td><td><b>STEREO</b> (độ rộng, pha) và <b>HISTORY</b> (độ to theo thời gian).</td></tr>
+  <tr><td>Thanh dưới cùng</td><td>Phiên bản, mức CPU plugin đang dùng, <span class="ui">AUTO RESET</span>, <span class="ui">RESET</span>. Khi tới giờ nghỉ, lời nhắc cũng hiện ở đây.</td></tr>
+</table></div>
+<h3>Thanh trên cùng</h3>
+<figure><img src="img/topbar.jpg" alt="Thanh trên cùng."><figcaption>Thanh trên cùng.</figcaption></figure>
+<ul>
+  <li><span class="ui">WIRELESS</span>: xem số đo trên điện thoại, iPad (mục <a href="#wireless">WIRELESS</a>).</li>
+  <li><span class="ui">ANALYZE FILE</span>: đo một file nhạc có sẵn (mục <a href="#file">ANALYZE FILE</a>).</li>
+  <li><b>Ô chọn target</b>, ví dụ <span class="ui">Streaming −14 LUFS</span> (mục <a href="#target">Chọn target</a>).</li>
+  <li><span class="ui">EN</span> / <span class="ui">VI</span>: đổi ngôn ngữ giao diện giữa tiếng Anh và tiếng Việt.</li>
+  <li><span class="ui">S</span> <span class="ui">M</span> <span class="ui">L</span>: cỡ giao diện nhỏ, vừa, lớn.</li>
+  <li><b>Biểu tượng con bọ</b> (bên trái nút WIRELESS): báo lỗi cho Luân Trần Audio.</li>
+  <li><b>Nhãn Update</b>: chỉ hiện khi có bản mới.</li>
+</ul>
+<h3>Thanh dưới cùng</h3>
+<figure><img src="img/bottombar.jpg" alt="Thanh dưới cùng."><figcaption>Thanh dưới cùng.</figcaption></figure>
+<p>Bên trái là số phiên bản và mức CPU plugin đang dùng. Bên phải là <span class="ui">AUTO RESET</span> và <span class="ui">RESET</span> (mục <a href="#reset">RESET và AUTO RESET</a>). Khi tới giờ nghỉ, lời nhắc nghỉ cũng hiện ở thanh này.</p>
+<p>Mọi thiết lập của bạn (target, cỡ giao diện, nhắc nghỉ, chia sẻ WIRELESS…) được lưu cùng project. Mở lại project là mọi thứ như cũ.</p>
+
+<!-- 5 -->
+<h2 id="target">Chọn target</h2>
+<p><b>Target là độ to mà nền tảng dùng khi phát nhạc.</b> Spotify, YouTube, Apple Music… tự chỉnh mọi bài về cùng một độ to để người nghe không phải vặn volume liên tục. Spotify, YouTube phát ở khoảng −14 LUFS, Apple Music ở khoảng −16 LUFS. Bài to hơn mức đó sẽ bị vặn nhỏ xuống. Bài nhỏ hơn thì tuỳ nền tảng: có nơi vặn to lên, có nơi (như YouTube) để nguyên.</p>
+<div class="note"><b>−14 LUFS LÀ MỨC PHÁT, KHÔNG PHẢI MỨC PHẢI MASTER</b>Phần lớn master thương mại hiện nay to hơn −14 nhiều. Các bài pop, EDM, rap trên bảng xếp hạng thường ở khoảng <b>−7 tới −10 LUFS</b>; trung bình top 20 Spotify năm 2026 khoảng −8 LUFS. Ballad, acoustic, jazz thường nhỏ hơn, khoảng −10 tới −14 LUFS. Master −8 LUFS đưa lên Spotify vẫn hoàn toàn bình thường, chỉ là sẽ bị vặn nhỏ khoảng 6 dB khi phát.</div>
+<p>Mỗi target có hai con số: độ to của cả bài (LUFS) và mức đỉnh cao nhất nên có (ceiling, dBTP). Meter tô màu các con số theo target bạn chọn.</p>
+<div class="table-wrap"><table>
+  <tr><th>Target</th><th>Độ to</th><th>Ceiling</th><th>Dùng khi</th></tr>
+  <tr><td>Streaming</td><td class="num">−14 LUFS</td><td class="num">−1 dBTP</td><td>Muốn biết bài sẽ bị Spotify, YouTube, Tidal, Amazon Music vặn nhỏ bao nhiêu khi phát.</td></tr>
+  <tr><td>Apple Music</td><td class="num">−16 LUFS</td><td class="num">−1 dBTP</td><td>Tương tự, cho Apple Music.</td></tr>
+  <tr><td>EBU R128</td><td class="num">−23 LUFS</td><td class="num">−1 dBTP</td><td>Làm tiếng cho truyền hình, radio chuẩn châu Âu. Ở đây <b>bắt buộc</b> phải đúng target.</td></tr>
+  <tr><td>ATSC A/85</td><td class="num">−24 LUFS</td><td class="num">−2 dBTP</td><td>Làm tiếng cho truyền hình chuẩn Mỹ. Cũng bắt buộc đúng target.</td></tr>
+  <tr><td>Loud master</td><td class="num">−8 LUFS</td><td class="num">−1 dBTP</td><td>Master to theo kiểu bài thương mại (pop, EDM, rap), gần mức trung bình của các bài top Spotify hiện nay.</td></tr>
+</table></div>
+<figure class="crop-s"><img src="img/integrated-loud.jpg" alt="Master −8.8 LUFS với target Streaming: số chuyển đỏ, "+5.2 LU vs target" nghĩa là Spotify, YouTube sẽ vặn bài nhỏ đi khoảng 5 dB."><figcaption>Master −8.8 LUFS với target Streaming: số chuyển đỏ, "+5.2 LU vs target" nghĩa là Spotify, YouTube sẽ vặn bài nhỏ đi khoảng 5 dB.</figcaption></figure>
+<h3>Nên master to hay master đúng −14?</h3>
+<p>Cả hai đều được. Điều quan trọng là bài nghe hay <b>sau khi đã bị vặn về mức phát</b>:</p>
+<ul>
+  <li><b>Master to (−7 tới −10 LUFS):</b> ngang các bài thương mại khi nghe ngoài nền tảng (file gửi khách, nghe trong DAW, phát ở quán). Nhưng nếu phải nén, limit quá tay để đạt độ to, khi bị vặn nhỏ bài sẽ nghe dẹt, thiếu lực hơn bài khác. Nhìn ô PSR và PLR để biết bài có bị nén quá không.</li>
+  <li><b>Master gần −14 LUFS:</b> giữ được nhiều lực, nhiều độ "thở". Nhưng khi nghe ngoài nền tảng, bài sẽ nhỏ hơn hẳn các bài khác.</li>
+  <li><b>Nhỏ hơn −14 LUFS:</b> YouTube và một số nền tảng không vặn to lên, nên bài sẽ nghe nhỏ hơn bài khác.</li>
+</ul>
+<div class="tip"><b>MẸO</b>Cách dùng phổ biến: chọn <span class="ui">Streaming</span> để xem bài sẽ bị vặn nhỏ bao nhiêu trên Spotify, YouTube. Muốn master to theo kiểu bài thương mại thì chọn <span class="ui">Loud master</span>: số Integrated xanh khi bài nằm trong khoảng −9 tới −7 LUFS.</div>
+<figure class="crop-s"><img src="img/integrated-loudmaster.jpg" alt="Cùng bài −8.8 LUFS với target Loud master"><figcaption>Cùng bài −8.8 LUFS, chuyển sang target Loud master: số hiện xanh, chỉ thấp hơn target 0.8 LU.</figcaption></figure>
+
+<!-- 6 -->
+<h2 id="integrated">INTEGRATED: bài to cỡ nào</h2>
+<figure class="crop-s"><img src="img/integrated.jpg" alt="Bảng INTEGRATED."><figcaption>Bảng INTEGRATED.</figcaption></figure>
+<p>Đây là bảng quan trọng nhất. Số to ở giữa là <b>độ to trung bình của cả đoạn bạn đã phát</b>, đo theo chuẩn quốc tế EBU R128, giống cách Spotify, YouTube đo bài của bạn. Những đoạn im lặng (đầu bài, cuối bài) được tự bỏ qua nên không làm sai số.</p>
+<ul>
+  <li><b>Màu của số:</b>
+    <ul>
+      <li><span class="c-green">Xanh</span>: đúng target, lệch không quá 1 LU.</li>
+      <li><span class="c-red">Đỏ</span>: to hơn target quá 1 LU. Với target Streaming, nghĩa là nền tảng sẽ vặn bài nhỏ xuống. Không phải lỗi.</li>
+      <li>Màu kem: nhỏ hơn target.</li>
+    </ul>
+  </li>
+  <li><b>Dòng ngay dưới số:</b> bài đang cách target bao nhiêu. Ví dụ "−8.5 LU vs target" nghĩa là bài nhỏ hơn target 8,5 LU.</li>
+  <li><b>Góc phải trên:</b> thời gian đã đo. Khi DAW dừng, chỗ này hiện <span class="c-acc">PAUSED</span> và số được giữ nguyên.</li>
+</ul>
+<p>Số Integrated chỉ chính xác khi bạn đã phát <b>trọn bài</b>. Mới phát 20 giây thì nó chỉ phản ánh 20 giây đó.</p>
+
+<h3>Sáu ô số bên dưới</h3>
+<div class="table-wrap"><table>
+  <tr><th>Ô</th><th>Cho bạn biết</th><th>Khi nào cần để ý</th></tr>
+  <tr><td>SHORT-TERM</td><td>Độ to của <b>3 giây vừa qua</b>. Dùng để xem từng đoạn (verse, điệp khúc) to cỡ nào.</td><td>Chuyển <span class="c-red">đỏ</span> khi đoạn đó to hơn target quá 1 LU.</td></tr>
+  <tr><td>MOMENTARY</td><td>Độ to của <b>0,4 giây vừa qua</b>. Nhảy rất nhanh theo nhạc.</td><td>Chủ yếu để nhìn cho vui mắt, ít khi cần chỉnh theo số này.</td></tr>
+  <tr><td>TRUE PEAK</td><td>Đỉnh cao nhất của cả hai kênh từ lúc reset.</td><td>Đổi màu cam, đỏ như thanh True peak (xem mục sau).</td></tr>
+  <tr><td>RANGE LRA</td><td><b>Độ chênh giữa đoạn nhỏ và đoạn to</b> trong bài. Số càng lớn, bài càng có lên có xuống.</td><td>Pop, EDM nén mạnh thường 3–6 LU. Ballad, nhạc acoustic thường 8 LU trở lên. Không có số đúng hay sai, chỉ cần hợp với thể loại.</td></tr>
+  <tr><td>PLR</td><td><b>Khoảng cách từ đỉnh tới độ to trung bình</b> của cả bài. Số càng lớn, tiếng trống, tiếng đánh càng còn lực.</td><td>Quá thấp (dưới khoảng 8 LU) thường là bài bị limit nhiều, nghe dễ mệt tai.</td></tr>
+  <tr><td>PSR</td><td>Giống PLR nhưng chỉ tính <b>3 giây vừa qua</b>. Giúp tìm đúng đoạn bị nén quá tay.</td><td>Chuyển <span class="c-acc">đỏ cam</span> khi dưới 6 LU: đoạn đó đang bị nén hoặc limit rất mạnh.</td></tr>
+</table></div>
+
+<!-- 7 -->
+<h2 id="true-peak">TRUE PEAK: có bị vỡ tiếng không</h2>
+<p><b>True peak là đỉnh cao nhất thật sự của tín hiệu.</b> Nó được đo kỹ hơn peak thường trong DAW, vì bắt được cả những đỉnh nằm "giữa" hai mẫu số mà meter thường bỏ sót. Những đỉnh này chính là thứ làm tiếng bị rè, vỡ khi phát trên điện thoại, loa bluetooth hoặc khi Spotify, YouTube nén file của bạn.</p>
+<figure><img src="img/truepeak-hot.jpg" alt="Một bài có true peak vượt 0 dBTP: thanh chuyển cam, số MAX bên phải màu đỏ."><figcaption>Một bài có true peak vượt 0 dBTP: thanh chuyển cam, số MAX bên phải màu đỏ.</figcaption></figure>
+<ul>
+  <li><b>Hai thanh L và R</b> chạy từ −21 tới +3 dBTP. Ô cao nhất được giữ lại 2 giây để bạn kịp nhìn.</li>
+  <li><b>Màu:</b>
+    <ul>
+      <li><span class="c-green">Xanh</span>: an toàn.</li>
+      <li><span class="c-warn">Cam</span>: trên −3 dBTP, đang tới gần giới hạn.</li>
+      <li><span class="c-red">Đỏ</span>: vượt 0 dBTP, gần như chắc chắn sẽ vỡ tiếng ở đâu đó.</li>
+    </ul>
+  </li>
+  <li><b>Số bên phải mỗi thanh:</b> đỉnh cao nhất của kênh đó từ lúc reset. Đổi màu theo cùng quy tắc.</li>
+</ul>
+<h3>Đèn HOT và CLIP</h3>
+<ul>
+  <li><span class="c-hot">HOT</span> sáng khi đỉnh vượt ceiling của target. Ví dụ với Streaming, đèn sáng khi đỉnh lên trên −1 dBTP.</li>
+  <li><span class="c-red">CLIP</span> nháy khi đỉnh chạm hoặc vượt 0 dBTP.</li>
+</ul>
+<div class="tip"><b>MẸO</b>Đèn HOT hay CLIP sáng thì hạ ceiling (output) của limiter cuối xuống khoảng −1 dB, rồi RESET và phát lại. Với nhạc lên streaming, giữ true peak từ −1 dBTP trở xuống là an toàn. Spotify khuyên bài to hơn −14 LUFS nên giữ từ −2 dBTP trở xuống, vì bài to dễ bị vỡ hơn khi bị nén sang định dạng nghe online.</div>
+
+<!-- 8 -->
+<h2 id="spectrum">SPECTRUM: cân bằng trầm, trung, cao</h2>
+<p>Spectrum cho bạn thấy năng lượng của bài ở từng dải tần: <b>bên trái là tiếng trầm (bass, kick), giữa là tiếng trung (vocal, guitar), bên phải là tiếng cao (hi-hat, độ sáng)</b>. Đồ thị được chia theo cách tai người nghe, nên một bài cân bằng sẽ có dáng thoai thoải đi xuống từ trái sang phải. Chỗ nào nhô lên hẳn là dải đó đang dư, chỗ nào lõm xuống là đang thiếu.</p>
+<figure><img src="img/spectrum.jpg" alt="Bảng SPECTRUM, các nút SLOW, MAX, SONG, HOLD ở góc phải trên."><figcaption>Bảng SPECTRUM, các nút SLOW, MAX, SONG, HOLD ở góc phải trên.</figcaption></figure>
+<ul>
+  <li><b>Vùng tô đỏ cam:</b> phổ của đoạn đang phát.</li>
+  <li><b>Đường màu kem (SONG):</b> phổ trung bình của <b>cả bài</b> từ lúc reset. Đường này không nhảy theo từng đoạn, nên dùng để đánh giá cân bằng tổng thể.</li>
+  <li><b>Rê chuột lên đồ thị:</b> hiện tần số và mức tại điểm đó.</li>
+</ul>
+<h3>Các nút góc phải</h3>
+<div class="table-wrap"><table>
+  <tr><th>Nút</th><th>Tác dụng</th></tr>
+  <tr><td><span class="ui">SLOW</span> / <span class="ui">FAST</span></td><td>Tốc độ chạy của đồ thị. SLOW mượt, dễ đọc cân bằng. FAST nhanh, bắt kịp từng nốt.</td></tr>
+  <tr><td><span class="ui">MAX</span></td><td>Hiện đường giữ mức cao nhất từng đạt ở mỗi tần số. Nhấp đúp hoặc chuột phải vào nút để xoá đường này.</td></tr>
+  <tr><td><span class="ui">SONG</span></td><td>Hiện hoặc ẩn đường trung bình cả bài.</td></tr>
+  <tr><td><span class="ui">HOLD</span></td><td>Dừng hình để xem kỹ. Bấm thẳng vào đồ thị cũng được.</td></tr>
+</table></div>
+
+<!-- 9 -->
+<h2 id="stereo">STEREO: độ rộng và pha</h2>
+<p>Phần này giúp bạn kiểm tra hai điều: bài có rộng vừa phải không, và có bị mất tiếng khi nghe trên loa mono (loa điện thoại, loa bluetooth nhỏ) không.</p>
+<figure class="crop-s"><img src="img/stereo.jpg" alt="Bảng STEREO: ô tròn bên trái, CORRELATION và BALANCE bên phải."><figcaption>Bảng STEREO: ô tròn bên trái, CORRELATION và BALANCE bên phải.</figcaption></figure>
+<ul>
+  <li><b>Ô tròn:</b> hình ảnh của âm thanh stereo.
+    <ul>
+      <li>Đám chấm dựng đứng, hẹp: bài gần như mono.</li>
+      <li>Đám chấm loe rộng sang hai bên: bài rộng.</li>
+      <li>Đám chấm nằm ngang: hai kênh đang ngược pha, cần kiểm tra ngay.</li>
+    </ul>
+  </li>
+  <li><b>CORRELATION</b> (từ −1 tới +1): hai kênh trái, phải "hợp nhau" tới đâu.
+    <ul>
+      <li>Từ 0,3 tới +1 (<span class="c-green">xanh</span>): ổn, nghe mono không mất gì.</li>
+      <li>Dưới 0,3 (<span class="c-acc">đỏ cam</span>): bài rất rộng, nên thử nghe mono.</li>
+      <li>Dưới 0 (<span class="c-red">đỏ</span>): khi nghe mono, một số tiếng sẽ bị mất hoặc nhỏ hẳn đi.</li>
+    </ul>
+  </li>
+  <li><b>BALANCE:</b> bên trái hay bên phải đang to hơn, to hơn bao nhiêu dB. Lệch quá 1,5 dB thì thanh chuyển đỏ cam.</li>
+</ul>
+
+<!-- 10 -->
+<h2 id="history">HISTORY: độ to theo thời gian</h2>
+<p>Đồ thị vẽ độ to của bài theo thời gian. Nhìn vào là thấy ngay đoạn nào to vọt lên hay tụt hẳn xuống so với phần còn lại.</p>
+<figure><img src="img/history.jpg" alt="Bảng HISTORY. Khung thời gian ("1 min") ở góc trên bên trái."><figcaption>Bảng HISTORY. Khung thời gian ("1 min") ở góc trên bên trái.</figcaption></figure>
+<ul>
+  <li>Đường đậm: Short-term (độ to 3 giây).</li>
+  <li>Đường mảnh: Momentary (độ to 0,4 giây).</li>
+  <li>Đường nét đứt màu xanh: target bạn đã chọn.</li>
+</ul>
+<p><b>Bấm vào đồ thị</b> để đổi khung thời gian: 30 giây → 1 phút → 5 phút → 10 phút. Khung đang dùng ghi ở góc trên bên trái.</p>
+
+<!-- 11 -->
+<h2 id="reset">RESET và AUTO RESET</h2>
+<p>Meter <b>chạy theo nút play của DAW</b>. Đang phát thì đo. Dừng thì tạm ngưng (hiện PAUSED) và giữ nguyên số. Phát tiếp thì đo nối vào.</p>
+<figure><img src="img/bottombar.jpg" alt="Nút AUTO RESET và RESET ở góc phải dưới."><figcaption>Nút AUTO RESET và RESET ở góc phải dưới.</figcaption></figure>
+<ul>
+  <li><span class="ui">RESET</span>: xoá hết để đo lại từ đầu, gồm Integrated, LRA, true peak cao nhất, History, đường MAX và SONG.</li>
+  <li><span class="ui">AUTO RESET</span>: khi đèn bật, mỗi lần bạn bấm play, meter tự reset. Hợp với thói quen nghe lại bài từ đầu sau mỗi lần chỉnh.</li>
+</ul>
+<div class="note"><b>LƯU Ý</b>Nếu bạn nhảy qua lại nghe từng đoạn, Integrated chỉ tính những đoạn đã phát. Muốn có số của cả bài thì phát liền một mạch từ đầu tới cuối.</div>
+
+<!-- 12 -->
+<h2 id="file">ANALYZE FILE: đo một file nhạc</h2>
+<p>Bạn muốn biết một bài hit, một bản master nhận từ studio khác, hay file sắp gửi đi phát hành đang to cỡ nào? Bấm <span class="ui">ANALYZE FILE</span> để chọn file, hoặc kéo thả file thẳng vào cửa sổ plugin. Chỉ vài giây là có kết quả. Không cần phát bài, meter trên master vẫn chạy bình thường.</p>
+<p>Đọc được: WAV, AIFF, FLAC, MP3, OGG. Trên Mac đọc thêm M4A, AAC.</p>
+<figure><img src="img/file.jpg" alt="Kết quả đo file"><figcaption>Kết quả đo một file WAV.</figcaption></figure>
+<h3>Kết quả gồm</h3>
+<ul>
+  <li><b>Thông tin file:</b> định dạng, sample rate, bit depth, số kênh, độ dài.</li>
+  <li><b>Các số đo:</b> Integrated, Range LRA, True peak, PLR, Max short (đoạn 3 giây to nhất bài), Correlation trung bình, Side/Mid (phần hai bên nhỏ hơn phần giữa bao nhiêu dB; số càng gần 0, bài càng rộng).</li>
+  <li><b>Average spectrum:</b> phổ trung bình cả bài, từ 25 Hz tới 20 kHz.</li>
+</ul>
+<h3>File này có dùng làm chuẩn so sánh được không?</h3>
+<figure><img src="img/file-verdict.jpg" alt="Khung đánh giá chất lượng file."><figcaption>Khung đánh giá chất lượng file.</figcaption></figure>
+<p>Khung dưới cùng chấm điểm <b>chất lượng file</b>, để bạn biết có nên dùng nó làm bài tham khảo (reference) hay không:</p>
+<ul>
+  <li><span class="c-green">REFERENCE-GRADE</span>: file sạch. Số đo độ to và phổ đều đáng tin.</li>
+  <li><span class="c-acc">REFERENCE-GRADE, WITH NOTES</span>: dùng được, nhưng có vài điểm bạn nên biết (ghi ngay bên dưới).</li>
+  <li><span class="c-red">NOT REFERENCE-GRADE</span>: độ to vẫn đo đúng, nhưng phổ không đáng tin, không nên lấy làm chuẩn.</li>
+</ul>
+<p>Những lỗi plugin tự kiểm tra:</p>
+<ul>
+  <li><b>File nén</b> (MP3, AAC…): dải cao đã bị cắt bớt khi nén.</li>
+  <li><b>File WAV "giả"</b>: phổ bị cắt gọn dưới 19 kHz, dấu hiệu file từng là MP3 hoặc tải từ YouTube rồi đổi sang WAV.</li>
+  <li><b>Sample rate thấp</b>, dưới 44,1 kHz.</li>
+  <li><b>File quá ngắn</b>, dưới 30 giây: chưa đủ để đo Integrated và LRA cho chuẩn.</li>
+  <li><b>File im lặng</b> hoặc quá nhỏ.</li>
+  <li><b>File mono</b>: hai kênh giống hệt nhau.</li>
+  <li><b>Bị clip</b>: có những chỗ tín hiệu bị cắt phẳng ở 0 dBFS.</li>
+  <li><b>Upsample</b>: file trên 48 kHz nhưng không có gì phía trên 21 kHz, tức là được đổi lên từ file 44,1 hoặc 48 kHz.</li>
+  <li><b>24-bit giả</b>: file ghi 24-bit nhưng dữ liệu thật chỉ có 16-bit.</li>
+</ul>
+<p>Bấm <span class="ui">OTHER FILE</span> để đo file khác, hoặc <span class="ui">CLOSE</span> để quay về meter.</p>
+
+<!-- 13 -->
+<h2 id="wireless">WIRELESS: xem trên điện thoại, iPad</h2>
+<p>Dựng điện thoại hoặc iPad cạnh màn hình mix, bạn luôn thấy số đo mà không cần mở cửa sổ plugin che mất DAW. <b>Không cần cài app</b>, điện thoại mở bằng trình duyệt sẵn có (Safari, Chrome).</p>
+<figure><img src="img/wl-steps.jpg" alt="Bảng WIRELESS"><figcaption>Bảng WIRELESS: mã QR bên trái, các bước bên phải, nút STOP SHARING và CLOSE ở góc phải trên.</figcaption></figure>
+<ol class="steps">
+  <li>Cho điện thoại và máy tính vào <b>cùng một mạng Wi-Fi</b>.</li>
+  <li>Trong plugin, bấm <span class="ui">WIRELESS</span>. Plugin hiện một mã QR.</li>
+  <li>Mở Camera trên điện thoại, đưa vào mã QR, rồi bấm vào đường link hiện ra.</li>
+  <li>Bấm <span class="ui">START</span> trên điện thoại. Từ giờ màn hình điện thoại luôn sáng (và có chuông nếu bạn bật nhắc nghỉ).</li>
+</ol>
+<figure class="phone"><img src="img/phone.jpg" alt="Giao diện trên điện thoại"><figcaption>Giao diện trên điện thoại.</figcaption></figure>
+<ul>
+  <li><b>Trên điện thoại có đủ các phần như trong plugin:</b> Integrated và 6 ô số, Spectrum, True peak, Stereo, History, đồng hồ nghỉ. Trên iPad hoặc khi xoay ngang, các phần chia thành hai cột cho dễ nhìn.</li>
+  <li><b>Chữ ở góc phải trên:</b>
+    <ul>
+      <li><span class="c-green">LIVE</span>: đang nhận số từ plugin.</li>
+      <li>PAUSED: DAW đang dừng.</li>
+      <li><span class="c-red">OFFLINE</span>: mất kết nối, trang sẽ tự kết nối lại.</li>
+    </ul>
+  </li>
+  <li><b>Bạn có thể làm ngay trên điện thoại:</b> đổi khung History, chỉnh giờ nghỉ, bấm RESET. Nút RESET phải bấm hai lần để tránh chạm nhầm.</li>
+  <li><b>Xem trên nhiều máy cùng lúc</b> được. Bảng WIRELESS cho biết đang có mấy máy xem.</li>
+  <li><b>An toàn:</b> mỗi project có một đường link riêng, người khác trong mạng không đoán ra được. Mở lại project, link vẫn giữ nguyên, nên trang đã lưu trên điện thoại vẫn dùng tiếp được.</li>
+  <li>Bấm <span class="ui">STOP SHARING</span> khi muốn tắt chia sẻ.</li>
+</ul>
+<div class="note"><b>LẦN ĐẦU BẬT, MÁY TÍNH CÓ THỂ HỎI QUYỀN</b>
+• <b>Mac:</b> hỏi có cho DAW nhận kết nối không → chọn <b>Allow</b> (Cho phép).<br>
+• <b>Windows:</b> Windows Firewall hỏi về DAW → tick <b>Private networks</b> rồi bấm <b>Allow access</b>.<br>
+Nếu lỡ chọn từ chối, điện thoại sẽ không mở được trang. Xem cách xử lý ở mục <a href="#faq">Câu hỏi thường gặp</a>.</div>
+<div class="tip"><b>MẸO</b>Trên iPhone, bấm nút Chia sẻ → <b>Thêm vào MH chính</b>. Lần sau mở từ màn hình chính, trang chạy toàn màn hình như một app.</div>
+
+<!-- 14 -->
+<h2 id="nghi">Nhắc nghỉ ngơi</h2>
+<p>Nghe lâu liên tục, tai sẽ mỏi và bạn bắt đầu nghe sai: thấy bài nhỏ nên đẩy to, thấy tối nên đẩy sáng. LTA Meter có thể nhắc bạn nghỉ đúng lúc. Tính năng này <b>mặc định tắt</b>, ai cần thì bật.</p>
+<figure><img src="img/reminder.jpg" alt="Phần REST REMINDER, nằm dưới cùng bảng WIRELESS."><figcaption>Phần REST REMINDER, nằm dưới cùng bảng WIRELESS.</figcaption></figure>
+<ul>
+  <li><b>Bật:</b> bấm <span class="ui">REMINDER OFF</span> trong bảng <span class="ui">WIRELESS</span> để chuyển thành <span class="ui">REMINDER ON</span> (trên điện thoại: Settings → Remind me to rest).</li>
+  <li><b>Mặc định làm 30 phút, nghỉ 5 phút.</b> Đổi số phút trong bảng <span class="ui">WIRELESS</span> (ô Work và Break), hoặc trên điện thoại bấm Settings.</li>
+  <li><b>Chỉ tính giờ khi đang có nhạc.</b> Lúc bạn dừng nhạc để chỉnh sửa, đồng hồ không chạy.</li>
+  <li><b>Im lặng 5 phút liền</b> được tính là bạn đã nghỉ, đồng hồ tự đếm lại từ đầu.</li>
+  <li><b>Tới giờ nghỉ:</b> thanh dưới plugin hiện lời nhắc với hai nút: <span class="ui">REST 5 MIN</span> để bắt đầu nghỉ, <span class="ui">LATER</span> để nhắc lại sau 5 phút. Trên điện thoại sẽ có chuông, và rung nếu máy hỗ trợ.</li>
+  <li><b>Đang nghỉ:</b> có đồng hồ đếm ngược. Hết giờ có chuông báo, bấm <span class="ui">BACK TO WORK</span> để làm tiếp.</li>
+  <li>Muốn tắt lại: bấm <span class="ui">REMINDER ON</span> để về <span class="ui">REMINDER OFF</span>.</li>
+</ul>
+
+<!-- 15 -->
+<h2 id="khac">Cỡ giao diện, cập nhật, báo lỗi</h2>
+<ul>
+  <li><b>Cỡ giao diện:</b> <span class="ui">S</span> (nhỏ, 80%), <span class="ui">M</span> (vừa, 100%), <span class="ui">L</span> (lớn, 125%) ở góc phải trên. Màn hình laptop nhỏ thì dùng S, màn hình lớn dùng L.</li>
+  <li><b>Ngôn ngữ:</b> nút <span class="ui">EN</span> / <span class="ui">VI</span> ở thanh trên đổi giao diện giữa tiếng Anh và tiếng Việt. Lựa chọn này dùng chung cho các plugin LTA. Manual này ghi tên nút bằng tiếng Anh.</li>
+  <li><b>Cập nhật:</b> khi có bản mới, thanh trên hiện nhãn "Update" kèm số phiên bản. Bấm vào để tải về và cài. Bạn cũng có thể cập nhật bằng LTA Hub.</li>
+  <li><b>Báo lỗi:</b> bấm biểu tượng con bọ trên thanh trên (bên trái nút WIRELESS), mô tả lỗi bạn gặp rồi bấm gửi.
+    <ul>
+      <li>Plugin tự chụp kèm ảnh cửa sổ. Bạn thêm được tối đa 3 ảnh (bấm nút thêm ảnh hoặc kéo thả vào).</li>
+      <li>Báo cáo tự gửi kèm phiên bản plugin, hệ điều hành, DAW, sample rate và buffer, để Luân Trần Audio tìm ra lỗi nhanh hơn. Bạn không cần tự ghi những thông tin này.</li>
+    </ul>
+  </li>
+</ul>
+
+<!-- 16 -->
+<h2 id="faq">Câu hỏi thường gặp</h2>
+<h3>Số Integrated không chạy, góc phải ghi PAUSED?</h3>
+<p>Meter chỉ đo khi DAW đang phát, hãy bấm play. Nếu đang phát mà vẫn không chạy, kiểm tra xem bạn đã đăng nhập tài khoản chưa.</p>
+<h3>Số của tôi khác số Spotify, YouTube báo?</h3>
+<p>Nền tảng đo cả file, còn meter chỉ đo đoạn bạn đã phát. Bật AUTO RESET, phát bài từ đầu tới hết rồi mới so. Cách nhanh hơn: xuất file rồi dùng <span class="ui">ANALYZE FILE</span>.</p>
+<h3>Integrated đã xanh nhưng bài vẫn nghe nhỏ hơn bài khác?</h3>
+<p>Nhìn thêm PLR và LRA. Hai bài cùng −14 LUFS nhưng bài có đỉnh lớn, nhiều lên xuống sẽ nghe "thoáng" hơn, còn bài nén chặt nghe "đặc" hơn. Đó là khác biệt về cách mix, master, không phải meter sai.</p>
+<h3>Quét mã QR rồi nhưng điện thoại không mở được trang?</h3>
+<ul>
+  <li>Kiểm tra điện thoại và máy tính có đang ở <b>cùng một mạng Wi-Fi</b> không. Mạng khách (Guest) hay 4G/5G đều không dùng được.</li>
+  <li>Kiểm tra máy tính đã cho phép DAW nhận kết nối chưa. Trên Mac: Cài đặt hệ thống → Mạng → Tường lửa → Tuỳ chọn, cho phép DAW. Trên Windows: tìm "Allow an app through Windows Firewall", tick DAW ở cột Private.</li>
+  <li>Một số router, nhất là Wi-Fi quán cà phê, chặn các máy trong mạng kết nối với nhau. Khi đó hãy thử mạng khác.</li>
+</ul>
+<h3>Màn hình điện thoại vẫn tự tắt?</h3>
+<p>Nhớ bấm START sau khi mở trang. Nếu vẫn tắt, vào Cài đặt → Màn hình &amp; Độ sáng → Tự động khoá → chọn Không bao giờ trong lúc làm việc.</p>
+<h3>Một project có nhiều LTA Meter thì sao?</h3>
+<p>Mỗi plugin có link WIRELESS riêng. Bạn có thể mở từng meter trên một máy khác nhau.</p>
+<h3>Plugin có làm thay đổi âm thanh không?</h3>
+<p>Không. LTA Meter chỉ đo. Âm thanh đi qua nguyên vẹn và không bị trễ.</p>
+
+
+<footer>LTA Meter · Luân Trần Audio · Hướng dẫn sử dụng bản 1.0.2</footer>
+</div>
+</body>
+</html>
