@@ -1,7 +1,7 @@
 {
   "version": "2.2.3",
   "notes": "- Lúc quét project có hoạt cảnh tối thiểu 5 giây\n- Bảng tạo project: nhân vật ôm file đứng chờ háo hức\n- Tạo xong nhân vật tung hoa ăn mừng",
-  "pub_date": "2026-12-09T17:46:51.939Z",
+  "pub_date": "2026-12-09T17:51:59.021Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnZGcC9VUldQYWZjL2srbDlGYzJYQmhtUkF4UHNBekhVNFJKM2pPbWh0dXNBZGJ1eGx4K2x0ZThLZTcvK05ZVm1KZTMva0JMMmdXVHhGdHdVOHcyeEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM4NDA4CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMwo4TFd2VG1IQ0pscUN5OEtTSHJVR0U4aHFUSXF1K1B4bmdMc1cvMFc3aWhMbTM4UGIzTDE3T0Fjdkx4UVI1bkFHbVJjNlFUb2R0b2h1am4yRG1zT2NEdz09Cg==",
@@ -10,6 +10,10 @@
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnZGcC9VUldQYWZjL2srbDlGYzJYQmhtUkF4UHNBekhVNFJKM2pPbWh0dXNBZGJ1eGx4K2x0ZThLZTcvK05ZVm1KZTMva0JMMmdXVHhGdHdVOHcyeEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM4NDA4CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMwo4TFd2VG1IQ0pscUN5OEtTSHJVR0U4aHFUSXF1K1B4bmdMc1cvMFc3aWhMbTM4UGIzTDE3T0Fjdkx4UVI1bkFHbVJjNlFUb2R0b2h1am4yRG1zT2NEdz09Cg==",
       "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.3_mac_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnIzVCtDYjRscGtOOUNrUyswRVRncndHZEhUN05WTVRxSlptTHYwRUo3VjJkMUlnclJ5YlA1QWNkZ3A4SkQ3MW5UbjdwYUd3UGljdWgxaENtbWVEOGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM4NzE4CWZpbGU6TWl4IFJlYWR5XzIuMi4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjIuMwp1QmI5c3JTbGMrSEo5SWl3SG1PQzlockRDaVg4U2MyazdQRFdwaGd1d3JUZ0dldGNpLzlLdzUvTElCZVowZG5EWHR0b2dwNWdPSUpUTUtmd0RjMjVCUT09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.3_win_x64-setup.exe"
     }
   }
 }
