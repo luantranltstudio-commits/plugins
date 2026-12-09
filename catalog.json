@@ -137,8 +137,7 @@
       },
       "formats": [
         "VST3",
-        "AU",
-        "AAX"
+        "AU"
       ],
       "bundle": "LTA Meter",
       "feed": "updates/lta-meter.json",
