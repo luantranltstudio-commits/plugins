@@ -1,19 +1,15 @@
 {
-  "version": "2.2.1",
-  "notes": "Bấm Tạo Project giờ mở bảng chọn thư mục lưu và tên project, tạo không còn đơ, xem được hoạt cảnh 8-bit và tự mở DAW khi xong.",
-  "pub_date": "2026-12-09T14:12:00.489Z",
+  "version": "2.2.2",
+  "notes": "Màn hình chờ có nhân vật 8-bit nằm ngủ, rê chuột vào nút chọn thư mục là tỉnh dậy.",
+  "pub_date": "2026-12-09T14:16:25.668Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm5tR3dsSm9wQkpsTVlPOHZtR3kvK3VBWDFpQUoyb1FEWW9Rd1FRZllaNThCQWZnbjBJNy9GR21RdkVyaDVlRlZ4bWs4QkxESlY0eVoyLzA5Ri9pNndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1MTU4CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMQp5c2xvNnN1OXliaVNTdGRKNHV3RWMvR2tNWUxFS0xtZHptWG5aQldiS1U2QThKNzBYazA0TUEvVytSRUZqTFFTZW5VSmFVUElEWlM4bHVvbWVuNlBEZz09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.1_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnIyVEw5YVlxMFZ4bjkxZUR5cjZ5NDdOZUt4dmVEM0tmdlB6OWlra2c1WmxWdU82QmVsc04rV2JBS3RSUzM1Vy9HOTR1emJXRFJQTVJCeTRVMkVFYVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1NzgyCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMgpXU1lkaUkrb1lTV2xnTWFzUW1jeDFJdW1OUHVIN3VHelBsaEFmSm5KVXZSMnFJR0lpbDRKUUVGQVZ4cWNUckJoeGVMVWUvYW1uUVVMWlRMY1ZlV1lDdz09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.2_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm5tR3dsSm9wQkpsTVlPOHZtR3kvK3VBWDFpQUoyb1FEWW9Rd1FRZllaNThCQWZnbjBJNy9GR21RdkVyaDVlRlZ4bWs4QkxESlY0eVoyLzA5Ri9pNndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1MTU4CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMQp5c2xvNnN1OXliaVNTdGRKNHV3RWMvR2tNWUxFS0xtZHptWG5aQldiS1U2QThKNzBYazA0TUEvVytSRUZqTFFTZW5VSmFVUElEWlM4bHVvbWVuNlBEZz09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.1_mac_universal.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnJjaHZzUnQ3cm5HY0xZUU1LQlBDYXdlZ042OEI5UnVPeEljaFJ6eVJqZVdSYXZ4Y1R2ZmN0NzJVcGlodFU1RW1nTm9aaXBEYjVoTlFPWmQyM0lpSlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1NTE5CWZpbGU6TWl4IFJlYWR5XzIuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjIuMQp1MGI2ZnVkWUxPQlgwV05PZXZNbHRJR3V6NWhVK0pyWldacHR2UmROSERqSWFOQkVHK0pVTFFTZ2F3RGZ5QWpxUW9YenRTTnF5S1FDME9KZzFZSStDZz09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.1_win_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnIyVEw5YVlxMFZ4bjkxZUR5cjZ5NDdOZUt4dmVEM0tmdlB6OWlra2c1WmxWdU82QmVsc04rV2JBS3RSUzM1Vy9HOTR1emJXRFJQTVJCeTRVMkVFYVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1NzgyCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMgpXU1lkaUkrb1lTV2xnTWFzUW1jeDFJdW1OUHVIN3VHelBsaEFmSm5KVXZSMnFJR0lpbDRKUUVGQVZ4cWNUckJoeGVMVWUvYW1uUVVMWlRMY1ZlV1lDdz09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.2_mac_universal.app.tar.gz"
     }
   }
 }
