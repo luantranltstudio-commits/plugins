@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "notes": "Language option: English or Tiếng Việt (EN/VI button in the top bar). Report a bug from inside the plugin (bug icon). The rest reminder is now off by default: turn it on in WIRELESS if you want it. Loud master target is now −8 LUFS / −1 dBTP. The file report colors true peak green, orange or red.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.4",
+  "version": "1.0.5",
+  "notes": "Sign in once in LTA Hub: the plugin no longer has its own sign-in form, and it unlocks by itself as soon as you sign in to the Hub. Audio and metering keep running while signed out.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.5",
   "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_win_setup.exe?v=1.0.4"
 }
