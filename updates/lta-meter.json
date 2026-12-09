@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "notes": "New layout: Integrated is the main panel with the spectrum beside it, then true peak (green, orange near 0 dBTP, red over), stereo and history. PHONE is now WIRELESS, with the same layout on phone and tablet. First Windows version.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.1",
+  "version": "1.0.2",
+  "notes": "Language option: English or Tiếng Việt (EN/VI button in the top bar). Report a bug from inside the plugin (bug icon). The rest reminder is now off by default: turn it on in WIRELESS if you want it. Loud master target is now −8 LUFS / −1 dBTP. The file report colors true peak green, orange or red.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.2",
   "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_win_setup.exe?v=1.0.1"
 }
