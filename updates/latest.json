@@ -1,7 +1,7 @@
 {
   "version": "2.2.0",
   "notes": "- Giao diện mới gọn hơn: các tính năng nổi bật hiện thành thẻ có công tắc\n- Tempo & Key: app tự đo từ track của bạn, kèm độ tự tin, cảnh báo bài có tempo không ổn định (thu live)\n- Tự khớp transient với metronome để metronome gõ đúng nhịp bài\n- Thanh tiến trình và hoạt cảnh 8-bit khi quét multitrack và khi tạo project\n- Xong project hiện bảng tóm tắt, bấm để mở trong DAW\n- Bảng cập nhật có thêm Để sau / Bỏ qua bản này",
-  "pub_date": "2026-12-09T07:56:43.464Z",
+  "pub_date": "2026-12-09T08:01:41.486Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhBQzhoVWdqVzIwUitzcysxRmZxMHNRczVpS1kvMlJxUGo2clZOdTBMU1A3Y09QclQyRnBocVdqdko2Z3I1UnhYWWJpRUhBcjZwVU8xTmdsR29QblFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzMDAwCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMApwOERrU3dHUDI3VVpyN2FrWDVIeHNWWWRic2pYMnhZeUxOWkFqYVVjS2dBVXFrMlFpOVYyeElHYzFsZUN2TUN0R05NdlQrdXgyM3V6ZkNYL2tTZzNBZz09Cg==",
@@ -10,6 +10,10 @@
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhBQzhoVWdqVzIwUitzcysxRmZxMHNRczVpS1kvMlJxUGo2clZOdTBMU1A3Y09QclQyRnBocVdqdko2Z3I1UnhYWWJpRUhBcjZwVU8xTmdsR29QblFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzMDAwCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMApwOERrU3dHUDI3VVpyN2FrWDVIeHNWWWRic2pYMnhZeUxOWkFqYVVjS2dBVXFrMlFpOVYyeElHYzFsZUN2TUN0R05NdlQrdXgyM3V6ZkNYL2tTZzNBZz09Cg==",
       "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.0_mac_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm9Ma0FibitHZVRER0R0cXVySThJSkc5ZmRWbmJZRXBKSm54TThyRmY2UmFrYkIzN3NBS3UvKzBVVDJmV1hOWXFTQjgxNXBIN2NJZjFRNDJxcEVmR2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzMjk5CWZpbGU6TWl4IFJlYWR5XzIuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjIuMApTNzU2SCtYRHpzUnl0UVd2UjBtdUQ3OEpJMHAxSFZBbG0xZG5pNDVQTGhUM1VqU29JWmdlVnR5SXhhc3pXMWJQdnNxR3I4MTZXMVBGenN6TkZ6LzJCUT09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.0_win_x64-setup.exe"
     }
   }
 }
