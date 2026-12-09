@@ -1,19 +1,19 @@
 {
-  "version": "1.2.6",
-  "notes": "Báo lỗi ngay trong Hub (kèm ảnh). Bản Windows đầu tiên. Sửa: Hub không còn báo cập nhật mãi khi có bản AAX thử; kéo thả ảnh vào hộp báo lỗi.",
-  "pub_date": "2026-12-09T12:18:37.341Z",
+  "version": "1.2.7",
+  "notes": "Thanh tải và cài dạng line meter",
+  "pub_date": "2026-12-09T14:29:15.789Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmcweTAxNkpPOFRCWk93bVFJUU5xYTlxY1NBZWI5b0krV05ubHVDM0xIRm9VZkQ2WWNVdmh5SjhLUEd6UWpZdTR4UXM4ZDNzVmxTR1EvcTJESXJiNkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE4NzAyCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjYKNzVKSDdCRFA5WUFmbXJDMnlqWnZ4NnBlQ3ErdVRDVVlmV0Y1UzBOTTRTdUhPcCswZlJpWndtdmhNVW43Y25WSkhxUlFncmRvclpFcmxYaUUxZnRjRGc9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.6_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmlxRm1vMGFzNlh4MEo2WVJEaHE5VGQyNHJYWm16L1cwY05rSmtqS3I5N0pET2xnVzNpSUpjbHVXekNpbmxacXU2UGo2RmkyREJXblBGbzc1V2JBOGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2NDE5CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjcKYWhvZ0FtcXJjK25FZG1KazJvVm5qTHllb3c0aHNDbjEwa3M0NzUzL2tRSXQ1bFJtMG1qVHVIOG5pM21IR1FrQTRNYkdiSjdpajBYOStpYmQrRWNMQkE9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.7_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmcweTAxNkpPOFRCWk93bVFJUU5xYTlxY1NBZWI5b0krV05ubHVDM0xIRm9VZkQ2WWNVdmh5SjhLUEd6UWpZdTR4UXM4ZDNzVmxTR1EvcTJESXJiNkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE4NzAyCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjYKNzVKSDdCRFA5WUFmbXJDMnlqWnZ4NnBlQ3ErdVRDVVlmV0Y1UzBOTTRTdUhPcCswZlJpWndtdmhNVW43Y25WSkhxUlFncmRvclpFcmxYaUUxZnRjRGc9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.6_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmlxRm1vMGFzNlh4MEo2WVJEaHE5VGQyNHJYWm16L1cwY05rSmtqS3I5N0pET2xnVzNpSUpjbHVXekNpbmxacXU2UGo2RmkyREJXblBGbzc1V2JBOGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2NDE5CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjcKYWhvZ0FtcXJjK25FZG1KazJvVm5qTHllb3c0aHNDbjEwa3M0NzUzL2tRSXQ1bFJtMG1qVHVIOG5pM21IR1FrQTRNYkdiSjdpajBYOStpYmQrRWNMQkE9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.7_mac_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnJ4N1RodDA1RGpZZnpUR1BGY0NvUEpGVVBGanQrVWNvd1dBT0djdVFlSWdOaDhySmxDTlhwREVMVlBPL1FhZXBNYnE4N3U2eE1xZHE4YTBzcWN6MHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE4NzE0CWZpbGU6TFRBSHViXzEuMi42X3dpbl94NjQtc2V0dXAuZXhlCmNiYUZNK2xZTkhUZU02VlFuVlhWeXJ5UUhmZkVNTk9CSUd4ays3VUlTdkc2eXh1cmNtV0FGcUFOVFZLNWI3Q2h2MEFVNm95RHMyQzZvYXRUL3NuM0JRPT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.6_win_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnVpUGFxTE9PSy9nS05kTHNrVWZoYWwrUzlTK3lsbUEzZDNRVUViUDhGbmFRUVhvYUhFWkdGTE5IRXBKUEVIVzNWWkR2YWcxQm5EaG5wckFLOWdkL1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2NTUyCWZpbGU6TFRBSHViXzEuMi43X3dpbl94NjQtc2V0dXAuZXhlCi9mdXJZWkVzRlpqamVrMXZkVXdHYURvcHBTclRpN21xNEswRStBYTBvNFJySkdKNXErR0N1eWxqVk9vTVhSSzZjY3VmMGZGTW1Jem9zTk15STQ3ZkF3PT0K",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.7_win_x64-setup.exe"
     }
   }
 }
