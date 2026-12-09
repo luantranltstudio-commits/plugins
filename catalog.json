@@ -21,6 +21,22 @@
         "vi": "Đặt lên bus tổng, vặn Amount là bài nhạc chặt, sáng và to hơn. Có Auto Input, A/B và Compare cùng độ to.",
         "en": "Put it on your mix bus and turn Amount: tighter, brighter and louder. Auto Input, A/B and level-matched Compare."
       },
+      "features": {
+        "vi": [
+          "Một núm Amount: nén, tone và loudness cho bus tổng cùng lúc",
+          "Auto Input tự đặt mức vào chuẩn, không phải canh gain",
+          "3 khu Glue · Color · Space, có meter độ rộng stereo",
+          "Limiter true-peak, hiện mức ép gần nhất và lớn nhất",
+          "A/B, Compare cùng độ to, 8 preset có sẵn"
+        ],
+        "en": [
+          "One Amount knob: glue, tone and loudness for your mix bus",
+          "Auto Input sets the right input level for you",
+          "Glue · Color · Space sections with a stereo width meter",
+          "True-peak limiter with last and max reduction readouts",
+          "A/B, loudness-matched Compare, 8 factory presets"
+        ]
+      },
       "formats": [
         "VST3",
         "AU",
@@ -54,6 +70,22 @@
         "vi": "EQ dành riêng cho vocal: 24 band có dynamic, núm Air làm giọng sáng và thoáng, nút Shimmer thêm chất băng từ.",
         "en": "An EQ made for vocals: 24 dynamic bands, an Air knob for open, airy highs and a Shimmer switch for tape character."
       },
+      "features": {
+        "vi": [
+          "24 band EQ, band nào cũng bật dynamic được",
+          "Núm Air làm giọng sáng và thoáng",
+          "Nút Shimmer thêm chất băng từ",
+          "Khu Smooth: bớt chói, bớt đục, bớt giọng mũi",
+          "Zero Latency, Natural Phase, Linear Phase"
+        ],
+        "en": [
+          "24 EQ bands, any band can go dynamic",
+          "Air knob for a bright, open vocal",
+          "Shimmer button adds tape sheen",
+          "Smooth section: tame harshness, mud and nasal tone",
+          "Zero Latency, Natural Phase and Linear Phase modes"
+        ]
+      },
       "formats": [
         "VST3",
         "AU",
@@ -86,6 +118,22 @@
       "description": {
         "vi": "Meter loudness chuẩn EBU R128 cho bus tổng: LUFS, true peak, LRA, lịch sử, phổ. Quét QR để xem trên điện thoại hoặc iPad, có nhắc nghỉ tai. Đo được cả file nhạc và kiểm tra file có bị nén không.",
         "en": "EBU R128 loudness meter for your mix bus: LUFS, true peak, LRA, history and spectrum. Scan a QR code to watch it on a phone or iPad, with a rest reminder. Also measures music files and spots lossy sources."
+      },
+      "features": {
+        "vi": [
+          "LUFS (momentary, short-term, integrated), LRA, true peak chuẩn EBU R128",
+          "Phổ tần, goniometer, correlation, balance",
+          "Quét QR để xem realtime trên điện thoại hoặc iPad",
+          "Phân tích file nhạc, phát hiện file bị nén đổi đuôi",
+          "Nhắc nghỉ tai khi mix lâu"
+        ],
+        "en": [
+          "LUFS (momentary, short-term, integrated), LRA, true peak to EBU R128",
+          "Spectrum, goniometer, correlation and balance",
+          "Scan a QR code to watch it live on your phone or iPad",
+          "Analyze audio files and catch lossy files in disguise",
+          "Ear-break reminders during long sessions"
+        ]
       },
       "formats": [
         "VST3",
@@ -150,6 +198,22 @@
       "description": {
         "vi": "Viết hợp âm và giai điệu bằng phím 1–7, nghe ngay, chia đoạn và phương án, kiểm tra dấu thanh lời Việt, xuất MIDI/WAV. Lưu bài lên mây bằng tài khoản Luân Trần Audio.",
         "en": "Write chords and melodies with keys 1–7, hear them instantly, arrange sections and variants, check Vietnamese lyric tones, export MIDI/WAV. Cloud save with your Luân Trần Audio account."
+      },
+      "features": {
+        "vi": [
+          "Viết hợp âm và giai điệu theo bậc bằng phím 1–7, nghe ngay",
+          "Chia đoạn, thử nhiều phương án cho mỗi đoạn",
+          "Kiểm tra dấu thanh lời Việt hợp với giai điệu",
+          "Xuất MIDI và WAV",
+          "Lưu bài lên mây bằng tài khoản Luân Trần Audio"
+        ],
+        "en": [
+          "Write chords and melodies by scale degree with keys 1–7, hear them instantly",
+          "Split songs into sections and try alternatives for each",
+          "Check Vietnamese lyric tones against the melody",
+          "Export MIDI and WAV",
+          "Save songs to the cloud with your Luân Trần Audio account"
+        ]
       },
       "formats": [],
       "app_name": "LTA Compose",

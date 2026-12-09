@@ -1,15 +1,15 @@
 {
-  "version": "1.2.4",
-  "notes": "- Hub mở cửa: Mix Ready cài được ngay, các plugin và app khác nằm ở mục Sắp ra mắt\n- Tab mới: Tất cả, Plugin, App, Sắp ra mắt; Rack của tôi đứng riêng bên phải\n- Nút đổi Tiếng Việt / English ngay trên thanh trên cùng\n- Bảng chào lần đầu: chọn ngôn ngữ, đăng nhập và làm quen trên một màn hình",
-  "pub_date": "2026-12-09T05:40:18.088Z",
+  "version": "1.2.5",
+  "notes": "Bảng chào đổi Việt/Anh không còn nhảy kích thước. Thanh trên không bị cắt chữ hay tràn khi có bản mới. Sản phẩm mới hiện Tính năng nổi bật.",
+  "pub_date": "2026-12-09T05:53:10.954Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmwxWTVOZnNUQSs3YnNiK25LWkRsMzZnakxDL1hMTE41dVJ3Rk5YQm5yN054RnBjQ3ZLVGNHQll4eGt1Nit4UERJdDhuVnlIbVdqMlhCTzdOaG9XYXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk0ODE0CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjQKb3U5L3hTZ3pIZFZGWDdqcUJicFJlODVYOC82VkJTQnJvOHlZeFBwT1JaeHp6c1hlQ0FzVDJnR2ZVUHg2MDMvSlJWaUcrODNVVVlMRzhVL0Z3M29oQ0E9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.4_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmtsZTVhQXVab0x3aVVnaURTMUcxRWZSejBjMjE5R0UrYnJocWdwenBhVGl0anhFenlVV2ovdGVFSDlVM0N4VDljUkdNK0lhZkRvQUR1Z1dqcXpRc1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk1NTg3CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjUKUE1xY0ZKYjRXdzFUa0drVEJYL0dGZy9mOXo2WEtVam9mRG9YcURaKzh0TDFLTjB6TTkzN0NEQWxsK3J2eHB2c2NjYyt2K25PK0VkblphaUdYamJ3Qmc9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.5_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmwxWTVOZnNUQSs3YnNiK25LWkRsMzZnakxDL1hMTE41dVJ3Rk5YQm5yN054RnBjQ3ZLVGNHQll4eGt1Nit4UERJdDhuVnlIbVdqMlhCTzdOaG9XYXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk0ODE0CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjQKb3U5L3hTZ3pIZFZGWDdqcUJicFJlODVYOC82VkJTQnJvOHlZeFBwT1JaeHp6c1hlQ0FzVDJnR2ZVUHg2MDMvSlJWaUcrODNVVVlMRzhVL0Z3M29oQ0E9PQo=",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.4_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmtsZTVhQXVab0x3aVVnaURTMUcxRWZSejBjMjE5R0UrYnJocWdwenBhVGl0anhFenlVV2ovdGVFSDlVM0N4VDljUkdNK0lhZkRvQUR1Z1dqcXpRc1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk1NTg3CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjUKUE1xY0ZKYjRXdzFUa0drVEJYL0dGZy9mOXo2WEtVam9mRG9YcURaKzh0TDFLTjB6TTkzN0NEQWxsK3J2eHB2c2NjYyt2K25PK0VkblphaUdYamJ3Qmc9PQo=",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.5_mac_universal.app.tar.gz"
     }
   }
 }
