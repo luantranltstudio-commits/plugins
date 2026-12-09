@@ -27,14 +27,16 @@
           "Auto Input tự đặt mức vào chuẩn, không phải canh gain",
           "3 khu Glue · Color · Space, có meter độ rộng stereo",
           "Limiter true-peak, hiện mức ép gần nhất và lớn nhất",
-          "A/B, Compare cùng độ to, 8 preset có sẵn"
+          "A/B, Compare cùng độ to, 8 preset có sẵn",
+          "Tối ưu CPU và độ trễ: khoảng 3% CPU, trễ chỉ 3,8 ms, bật cả lúc đang thu"
         ],
         "en": [
           "One Amount knob: glue, tone and loudness for your mix bus",
           "Auto Input sets the right input level for you",
           "Glue · Color · Space sections with a stereo width meter",
           "True-peak limiter with last and max reduction readouts",
-          "A/B, loudness-matched Compare, 8 factory presets"
+          "A/B, loudness-matched Compare, 8 factory presets",
+          "Optimized for CPU and latency: about 3% CPU and just 3.8 ms delay, fine to track through"
         ]
       },
       "formats": [
@@ -76,14 +78,16 @@
           "Núm Air làm giọng sáng và thoáng",
           "Nút Shimmer thêm chất băng từ",
           "Khu Smooth: bớt chói, bớt đục, bớt giọng mũi",
-          "Zero Latency, Natural Phase, Linear Phase"
+          "Zero Latency, Natural Phase, Linear Phase",
+          "Tối ưu CPU và độ trễ: chế độ Zero Latency trễ 0 ms, EQ + Air + Shimmer chưa tới 1% CPU"
         ],
         "en": [
           "24 EQ bands, any band can go dynamic",
           "Air knob for a bright, open vocal",
           "Shimmer button adds tape sheen",
           "Smooth section: tame harshness, mud and nasal tone",
-          "Zero Latency, Natural Phase and Linear Phase modes"
+          "Zero Latency, Natural Phase and Linear Phase modes",
+          "Optimized for CPU and latency: 0 ms in Zero Latency mode, EQ + Air + Shimmer under 1% CPU"
         ]
       },
       "formats": [
@@ -125,14 +129,16 @@
           "Phổ tần, goniometer, correlation, balance",
           "Quét QR để xem realtime trên điện thoại hoặc iPad",
           "Phân tích file nhạc, phát hiện file bị nén đổi đuôi",
-          "Nhắc nghỉ tai khi mix lâu"
+          "Nhắc nghỉ tai khi mix lâu",
+          "Tối ưu CPU và độ trễ: khoảng 0,5% CPU, không thêm độ trễ, để trên master cả buổi"
         ],
         "en": [
           "LUFS (momentary, short-term, integrated), LRA, true peak to EBU R128",
           "Spectrum, goniometer, correlation and balance",
           "Scan a QR code to watch it live on your phone or iPad",
           "Analyze audio files and catch lossy files in disguise",
-          "Ear-break reminders during long sessions"
+          "Ear-break reminders during long sessions",
+          "Optimized for CPU and latency: about 0.5% CPU and zero added latency, leave it on your master all session"
         ]
       },
       "formats": [
