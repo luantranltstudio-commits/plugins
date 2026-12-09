@@ -4,6 +4,7 @@
   "products": [
     {
       "id": "lta2bus",
+      "soon": true,
       "name": "LTA 2Bus",
       "kind": "plugin",
       "icon": "bus",
@@ -36,6 +37,7 @@
     },
     {
       "id": "lta-vocal",
+      "soon": true,
       "name": "LTA Vocal",
       "kind": "plugin",
       "icon": "vocal",
@@ -68,6 +70,7 @@
     },
     {
       "id": "lta-meter",
+      "soon": true,
       "name": "LTA Meter",
       "kind": "plugin",
       "icon": "meter",
@@ -131,6 +134,7 @@
     },
     {
       "id": "nhap",
+      "soon": true,
       "name": "LTA Compose",
       "kind": "app",
       "icon": "app",
