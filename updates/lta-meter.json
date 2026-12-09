@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "notes": "New icon for the phone and tablet view (add WIRELESS to your home screen to see it).",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.3",
+  "version": "1.0.4",
+  "notes": "WIRELESS is now marked Beta: free during the testing period, and it will become part of LTA Pro later.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.4",
   "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_win_setup.exe?v=1.0.3"
 }
