@@ -234,8 +234,8 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h3>Three compression modes</h3>
 <div class="table-wrap"><table>
   <tr><th>Mode</th><th>How it compresses</th><th>Good for</th></tr>
-  <tr><td><span class="ui">PUNCH</span></td><td>A fast, aggressive VCA style: 30 ms attack lets the front of each drum hit through, and a fast 0.1 s release makes the mix bounce with the groove. The detector pays less attention to the low end, so kick and 808 do not pump the whole mix. Left and right are only partly linked (50% link), so a loud instrument on one side does not pull the other side down: the mix keeps its width.</td><td>Music that needs punch: EDM, R&amp;B, hip-hop, rap.</td></tr>
-  <tr><td><span class="ui">DENSE</span></td><td>The classic console bus style: 30 ms attack, 4:1 ratio, and a release that adapts to the music (fast on drum hits, slow when the whole mix is loud). Clean, full and safe. This is the default.</td><td>Pop, pop rock, and most songs when you are not sure which mode to pick.</td></tr>
+  <tr><td><span class="ui">PUNCH</span></td><td>A fast, aggressive VCA style with transformer colour: a thicker, firmer low end from a little odd-harmonic distortion on the bass, while the mids and highs stay clean. 30 ms attack lets the front of each drum hit through, and a fast 0.1 s release makes the mix bounce with the groove. The detector pays less attention to the low end, so kick and 808 do not pump the whole mix. Left and right are only partly linked (50% link), so a loud instrument on one side does not pull the other side down: the mix keeps its width.</td><td>Music that needs punch: EDM, R&amp;B, hip-hop, rap.</td></tr>
+  <tr><td><span class="ui">DENSE</span></td><td>The classic console bus style: 30 ms attack, 4:1 ratio, and a release that adapts to the music (fast on drum hits, slow when the whole mix is loud). Clean, full and safe; it adds almost no colour, just a touch of low-end distortion when compressing hard. This is the default.</td><td>Pop, pop rock, and most songs when you are not sure which mode to pick.</td></tr>
   <tr><td><span class="ui">WARM</span></td><td>A tube compressor style: soft compression with a very slow, smooth automatic release (fast after a short hit, several seconds when a whole section is loud), so you never hear it pump. Adds a little second-harmonic colour when compressing hard, a little warm distortion in the low end, and a gentle cut below about 25 Hz.</td><td>Ballads, pop ballads, slow and acoustic songs that need to sound round and smooth.</td></tr>
 </table></div>
 <h3>Fine-tuning: Attack, Release, Ratio</h3>
@@ -268,7 +268,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <figure class="half"><img src="img/color.jpg" alt="The COLOR section"><figcaption>The COLOR section: Drive knob and BYPASS button.</figcaption></figure>
 <p>COLOR is saturation: a very gentle distortion, like audio passing through analog gear. The result is a warmer, thicker mix that "sits forward", with quiet details lifted a little.</p>
 <ul>
-  <li><b>Drive knob</b> (0–100): turn it up for more warmth and weight. The default is 0 (nothing added); turn it up until it feels right.</li>
+  <li><b>Drive knob</b> (0–100): turn it up for more warmth and weight. The default is 0 (nothing added). Up to 50% the colour is subtle and hard to hear at normal volume; from 50% to 100% it gets clearly stronger, with the mid and high bands driven harder than the low band so vocals and lead instruments come forward. Turn it up until it feels right and check with COMPARE.</li>
   <li>The saturation works <b>on each band separately</b> (low, mid, high), both <b>before and after</b> the compressor. Because the bands are split, a loud bass does not smear distortion into the vocal or the top end, so the sound stays clean even with Drive turned up.</li>
   <li><span class="ui">BYPASS</span> button: switches off just the COLOR section so you can hear the difference. A lit button means COLOR is off, and the Drive knob dims. The plugin's latency does not change when you press it, so you can toggle it freely during playback.</li>
 </ul>
@@ -462,7 +462,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 </table></div>
 <p>CPU and latency figures were measured with Luân Trần Audio's internal benchmark tool, using 10 seconds of stereo noise, median of 7 runs.</p>
 
-<footer>LTA 2Bus · Luân Trần Audio · User manual, version 1.2.2</footer>
+<footer>LTA 2Bus · Luân Trần Audio · User manual, version 1.2.3</footer>
 </div>
 </body>
 </html>

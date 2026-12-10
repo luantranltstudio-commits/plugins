@@ -234,8 +234,8 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h3>Ba kiểu nén</h3>
 <div class="table-wrap"><table>
   <tr><th>Kiểu</th><th>Cách nén</th><th>Hợp với</th></tr>
-  <tr><td><span class="ui">PUNCH</span></td><td>Kiểu VCA nhanh, gắt: attack 30 ms để đầu tiếng trống đi qua, nhả nhanh 0,1 s nên bài "nảy" theo nhịp. Bộ dò ít nghe dải trầm, nên kick và 808 không làm cả bài bị bóp. Hai kênh trái, phải chỉ liên kết một phần (link 50%), nên nhạc cụ to ở một bên không kéo bên kia xuống: bài giữ được độ rộng.</td><td>Nhạc cần lực: điện tử (EDM), R&amp;B, hip-hop, rap.</td></tr>
-  <tr><td><span class="ui">DENSE</span></td><td>Kiểu console bus kinh điển: attack 30 ms, ratio 4:1, nhả tự động theo nhạc (nhả nhanh ở cú trống, nhả chậm khi cả bài to). Tiếng sạch, đầy đặn, an toàn. Là mặc định.</td><td>Pop, pop rock, và phần lớn bài khi bạn chưa biết chọn kiểu nào.</td></tr>
+  <tr><td><span class="ui">PUNCH</span></td><td>Kiểu VCA nhanh, gắt, có màu biến áp: dải trầm dày và chắc hơn nhờ chút méo lẻ ở bass, dải mid/high vẫn sạch. attack 30 ms để đầu tiếng trống đi qua, nhả nhanh 0,1 s nên bài "nảy" theo nhịp. Bộ dò ít nghe dải trầm, nên kick và 808 không làm cả bài bị bóp. Hai kênh trái, phải chỉ liên kết một phần (link 50%), nên nhạc cụ to ở một bên không kéo bên kia xuống: bài giữ được độ rộng.</td><td>Nhạc cần lực: điện tử (EDM), R&amp;B, hip-hop, rap.</td></tr>
+  <tr><td><span class="ui">DENSE</span></td><td>Kiểu console bus kinh điển: attack 30 ms, ratio 4:1, nhả tự động theo nhạc (nhả nhanh ở cú trống, nhả chậm khi cả bài to). Tiếng sạch, đầy đặn, an toàn; gần như không thêm màu, chỉ có chút méo nhẹ ở dải trầm khi nén sâu. Là mặc định.</td><td>Pop, pop rock, và phần lớn bài khi bạn chưa biết chọn kiểu nào.</td></tr>
   <tr><td><span class="ui">WARM</span></td><td>Kiểu máy nén đèn: nén mềm, nhả tự động rất chậm và mượt (nhả nhanh sau cú nhấn ngắn, chậm vài giây khi cả đoạn to), không nghe thấy bơm. Thêm chút hài bậc 2 khi nén sâu, chút méo ấm ở dải trầm, cắt nhẹ dải siêu trầm dưới khoảng 25 Hz.</td><td>Ballad, pop ballad, nhạc trữ tình, acoustic: bài cần tròn, mượt.</td></tr>
 </table></div>
 <h3>Chỉnh sâu: Attack, Release, Ratio</h3>
@@ -268,7 +268,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <figure class="half"><img src="img/color.jpg" alt="Khu COLOR"><figcaption>Khu COLOR: núm Drive và nút BYPASS.</figcaption></figure>
 <p>COLOR là bão hoà (saturation): làm méo rất nhẹ, giống tiếng đi qua máy analog. Kết quả là bài ấm, dày và "nổi" hơn, các tiếng nhỏ được kéo lên một chút.</p>
 <ul>
-  <li><b>Núm Drive</b> (0–100): vặn lên thì ấm, dày hơn. Mặc định 0 (chưa thêm gì), vặn lên tới khi thấy vừa.</li>
+  <li><b>Núm Drive</b> (0–100): vặn lên thì ấm, dày hơn. Mặc định 0 (chưa thêm gì). Tới 50% là màu nhẹ, khó nhận ra ở âm lượng thường; từ 50% tới 100% đậm dần và nghe rõ, dải mid và high được đẩy mạnh hơn dải low để vocal, nhạc cụ chính nổi và "sáng" hơn. Vặn lên tới khi thấy vừa, dùng COMPARE để kiểm tra.</li>
   <li>Bão hoà được làm <b>riêng từng dải</b> (trầm, trung, cao), cả <b>trước và sau</b> compressor. Nhờ tách dải, tiếng bass to không làm méo lây sang vocal hay dải cao, nên tiếng vẫn sạch dù Drive cao.</li>
   <li>Nút <span class="ui">BYPASS</span>: tắt riêng khu COLOR để nghe khác biệt. Nút sáng nghĩa là COLOR đang tắt, núm Drive mờ đi. Độ trễ của plugin không đổi khi bấm, nên bạn bật tắt thoải mái giữa lúc phát.</li>
 </ul>
@@ -462,7 +462,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 </table></div>
 <p>Số CPU và độ trễ đo bằng công cụ đo nội bộ của Luân Trần Audio, với tiếng ồn stereo 10 giây, lấy trung vị 7 lần.</p>
 
-<footer>LTA 2Bus · Luân Trần Audio · Hướng dẫn sử dụng bản 1.2.2</footer>
+<footer>LTA 2Bus · Luân Trần Audio · Hướng dẫn sử dụng bản 1.2.3</footer>
 </div>
 </body>
 </html>
