@@ -1,18 +1,17 @@
 {
   "items": [
     {
-      "id": "lta2bus",
-      "version": "1.2.0",
-      "notes": "COMP nén cả bài (Punch/Dense/Warm, chỉnh Attack/Release/Ratio ở DETAILS), TONE Bass/Presence/Air, Depth trong SPACE, Radio Ready không tự đẩy to. Thử ổn thì bấm Báo lỗi, gõ OK.",
-      "macos": "beta/files/lta2bus_1.2.0_mac.pkg",
-      "windows": "beta/files/lta2bus_1.2.0_win.exe"
-    },
-    {
       "id": "lta-truelisten",
       "version": "1.0.0",
       "notes": "Hiệu chỉnh tai nghe cho đường nghe kiểm: chọn tai nghe (kèm sẵn 254 mẫu), bật Correction, giữ Safe Headroom ON để không clip. Nhớ tắt trước khi xuất bài. Thử ổn thì bấm Báo lỗi, gõ OK.",
       "macos": "beta/files/lta-truelisten_1.0.0_mac.pkg",
       "windows": "beta/files/lta-truelisten_1.0.0_win.exe"
+    },
+    {
+      "id": "lta2bus",
+      "version": "1.2.1",
+      "notes": "COMP mới: núm Threshold + số GR; PUNCH cho EDM/R&B/hip-hop, DENSE cho pop, WARM cho ballad. Nút GAIN MATCH so A/B cùng độ to. Radio Ready đổi tên Multiband Balance. Thử ổn thì bấm Báo lỗi, gõ OK.",
+      "macos": "beta/files/lta2bus_1.2.1_mac.pkg"
     }
   ]
 }
