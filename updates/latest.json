@@ -1,6 +1,6 @@
 {
   "version": "2.2.3",
-  "notes": "- Lúc quét project có hoạt cảnh tối thiểu 5 giây\n- Bảng tạo project: nhân vật ôm file đứng chờ háo hức\n- Tạo xong nhân vật tung hoa ăn mừng",
+  "notes": "",
   "pub_date": "2026-12-09T17:51:59.021Z",
   "platforms": {
     "darwin-aarch64": {
