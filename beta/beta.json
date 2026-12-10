@@ -11,7 +11,8 @@
       "id": "lta2bus",
       "version": "1.2.1",
       "notes": "COMP mới: núm Threshold + số GR; PUNCH cho EDM/R&B/hip-hop, DENSE cho pop, WARM cho ballad. Nút GAIN MATCH so A/B cùng độ to. Radio Ready đổi tên Multiband Balance. Thử ổn thì bấm Báo lỗi, gõ OK.",
-      "macos": "beta/files/lta2bus_1.2.1_mac.pkg"
+      "macos": "beta/files/lta2bus_1.2.1_mac.pkg",
+      "windows": "beta/files/lta2bus_1.2.1_win.exe"
     }
   ]
 }
