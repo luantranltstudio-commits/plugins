@@ -4,7 +4,8 @@
       "id": "lta2bus",
       "version": "1.2.0",
       "notes": "COMP nén cả bài (Punch/Dense/Warm, chỉnh Attack/Release/Ratio ở DETAILS), TONE Bass/Presence/Air, Depth trong SPACE, Radio Ready không tự đẩy to. Thử ổn thì bấm Báo lỗi, gõ OK.",
-      "macos": "beta/files/lta2bus_1.2.0_mac.pkg"
+      "macos": "beta/files/lta2bus_1.2.0_mac.pkg",
+      "windows": "beta/files/lta2bus_1.2.0_win.exe"
     }
   ]
 }
