@@ -8,18 +8,18 @@
       "windows": "beta/files/lta-truelisten_1.0.0_win.exe"
     },
     {
-      "id": "lta2bus",
-      "version": "1.2.1",
-      "notes": "COMP mới: núm Threshold + số GR; PUNCH cho EDM/R&B/hip-hop, DENSE cho pop, WARM cho ballad. Nút GAIN MATCH so A/B cùng độ to. Radio Ready đổi tên Multiband Balance. Thử ổn thì bấm Báo lỗi, gõ OK.",
-      "macos": "beta/files/lta2bus_1.2.1_mac.pkg",
-      "windows": "beta/files/lta2bus_1.2.1_win.exe"
-    },
-    {
       "id": "nhap",
       "version": "0.2.0",
       "notes": "Bảng hợp âm mới: chọn tông ngay cạnh hợp âm; kéo thả hợp âm xuống khuông; nhấp một hợp âm trên khuông để đổi hợp âm, loại, thế đảo và xem gợi ý đi tiếp. Thêm hợp âm ly điệu, chuỗi 2-5-1 và vòng hòa âm phổ biến theo tông (bấm là chèn). Nút phát + Metronome nổi ở đáy màn hình. Thử ổn thì bấm Báo lỗi, gõ OK.",
       "macos": "beta/files/nhap_0.2.0_mac.dmg",
       "windows": "beta/files/nhap_0.2.0_win.exe"
+    },
+    {
+      "id": "lta2bus",
+      "version": "1.2.2",
+      "notes": "Nút ADVANCED trong khu COMP mở Attack / Release / Ratio. Thanh chọn PUNCH / DENSE / WARM mới. Bỏ GAIN MATCH (dùng COMPARE để so cùng độ to). COLOR mặc định 0. Có giao diện tiếng Việt (chọn VI). Thử ổn thì bấm Báo lỗi, gõ OK.",
+      "macos": "beta/files/lta2bus_1.2.2_mac.pkg",
+      "windows": "beta/files/lta2bus_1.2.2_win.exe"
     }
   ]
 }
