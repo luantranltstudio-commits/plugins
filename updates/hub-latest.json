@@ -1,19 +1,19 @@
 {
-  "version": "1.2.10",
-  "notes": "Fix: the status next to the Update button was cut off.",
-  "pub_date": "2026-12-10T08:53:46.640Z",
+  "version": "1.2.11",
+  "notes": "Fix: the \"app is open\" message during install/update was easy to miss; it now shows as a large dialog.",
+  "pub_date": "2026-12-10T12:18:15.984Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnJTQll4WHBnWUVoWDQ3TU84cGpTWFpMZEl0RStXaTl4algyQjEveDVzcUY3Vyt1NmhNb044WWpMR1BXYVNGRVZoZ0dCRjlPNGZWek9zZncrVStLZ3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyNjk2CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEwCkpQU0MzNzVsOTRIMVpOVW1BQ05ackNnMmhwQTltZXNnVUdwb0NLWUs2Z0xvMk5wRkhZT3lwM0RyOEVSTFU5RWwxb2pyZHpDRVBPeFlsMzFGOW00cUFBPT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.10_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhZWGxqdjNhaWJpdXJCZG1yWXpNNUtUTVd6TmxIWFhjMnVNbGRrUGszTVBEckI5MWdWa0g0YVZJWm9YVEpvd0ZCU3l6SW1pU0M3bzZaNENFcmxkdlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA0OTAwCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjExCk92VmMvU0hJdjVmcTFHb081UHJubHVYTFRseE5oLzZvaFlycDNrZXZwalhhdlAyeEQyOEVSNitHK1NmR1NXSEJKSWV6V0w3bDk0a0JhcEZXaWtyaUR3PT0K",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.11_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnJTQll4WHBnWUVoWDQ3TU84cGpTWFpMZEl0RStXaTl4algyQjEveDVzcUY3Vyt1NmhNb044WWpMR1BXYVNGRVZoZ0dCRjlPNGZWek9zZncrVStLZ3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyNjk2CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEwCkpQU0MzNzVsOTRIMVpOVW1BQ05ackNnMmhwQTltZXNnVUdwb0NLWUs2Z0xvMk5wRkhZT3lwM0RyOEVSTFU5RWwxb2pyZHpDRVBPeFlsMzFGOW00cUFBPT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.10_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmhZWGxqdjNhaWJpdXJCZG1yWXpNNUtUTVd6TmxIWFhjMnVNbGRrUGszTVBEckI5MWdWa0g0YVZJWm9YVEpvd0ZCU3l6SW1pU0M3bzZaNENFcmxkdlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA0OTAwCWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjExCk92VmMvU0hJdjVmcTFHb081UHJubHVYTFRseE5oLzZvaFlycDNrZXZwalhhdlAyeEQyOEVSNitHK1NmR1NXSEJKSWV6V0w3bDk0a0JhcEZXaWtyaUR3PT0K",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.11_mac_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnRWSDF6UzltUmNLbGQ3cUNHMUVOeUIwcTZ3d2tCeHNMR3FqUU5KVDR4dyt2dmNKVHFQNUtMV2lzZ3ZrcWE3TjJoV0RpU1pPWS9ZcEw5QVRlV293WVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyODIyCWZpbGU6TFRBSHViXzEuMi4xMF93aW5feDY0LXNldHVwLmV4ZQp3NEVFUGt5dUdDUFN4dGttNEtQL0wzeUY0WUpLdFBBTWQzaUVpT0RYanZGcnZvVWNyM0pjdkpuakxvQmhmTHoyaVkwZDRMeGdVSWFvYTFvdXhLbjhBQT09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.10_win_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmp0QlUzS0tEZ05pYUlXcGllRVNDSXR4bkxrelV0VnRMQVhxc0htZXVuVXh3cCs5dnFqQlA2S2xINFlrUmwvelIxTHRJcFpPQTdtRG9WaHU1RHF3RWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA1MDkxCWZpbGU6TFRBSHViXzEuMi4xMV93aW5feDY0LXNldHVwLmV4ZQpBVEVWZmRzT0F3ZEVCdVQwK1VQRXRrZHl2eDZ4b3pxRVFCczA0UDgvM3FVRFZtQmMza05MdEZjTGxDKy9HUWVRa25EL3h3SmRSbEQ1OE5yQWNQOWFBdz09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.11_win_x64-setup.exe"
     }
   }
 }
