@@ -87,11 +87,13 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
     <li><a href="#start">Get started in 1 minute</a></li>
     <li><a href="#layout">What is on the screen</a></li>
     <li><a href="#input">INPUT and AUTO GAIN</a></li>
+    <li><a href="#tone">TONE: shaping the tone</a></li>
+    <li><a href="#comp">COMP: glue for the whole mix</a></li>
     <li><a href="#glue">RADIO READY: balancing the three bands</a></li>
     <li><a href="#color">COLOR: warmth and weight</a></li>
-    <li><a href="#space">SPACE: wider highs</a></li>
+    <li><a href="#space">SPACE: width and depth</a></li>
     <li><a href="#loudness">LOUDNESS: making it louder</a></li>
-    <li><a href="#details">DETAILS: Bass, Mid, Treble, Width</a></li>
+    <li><a href="#details">DETAILS: COMP fine-tuning</a></li>
     <li><a href="#compare">A/B, COMPARE and presets</a></li>
     <li><a href="#meters">Reading the meters</a></li>
     <li><a href="#tips">Tips</a></li>
@@ -117,15 +119,17 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h2 id="what">What the plugin does</h2>
 <p>Once the individual tracks are mixed, a song often still feels "loose": the drums sit in one place, the vocal in another, the top end is a little dull and the whole thing is quieter than your reference. Mix engineers usually fix this with a chain of plugins on the mix bus: a compressor for glue, saturation for warmth, EQ, stereo widening and a limiter for loudness. LTA 2Bus puts that whole chain in one plugin, already tuned so every stage works with the others.</p>
 <p>Audio flows through the plugin from left to right, exactly like the sections on the faceplate:</p>
-<div class="flow"><span>INPUT</span><i>→</i><span>RADIO READY</span><i>→</i><span>COLOR</span><i>→</i><span>SPACE</span><i>→</i><span>LOUDNESS</span><i>→</i><span>OUTPUT</span></div>
+<div class="flow"><span>INPUT</span><i>→</i><span>TONE</span><i>→</i><span>COMP</span><i>→</i><span>RADIO READY</span><i>→</i><span>COLOR</span><i>→</i><span>SPACE</span><i>→</i><span>LOUDNESS</span><i>→</i><span>OUTPUT</span></div>
 <div class="table-wrap"><table>
   <tr><th>Section</th><th>What it does</th><th>What you hear</th></tr>
   <tr><td><b>INPUT</b></td><td>Sets the level going into the plugin to its "sweet spot".</td><td>No change in tone; it just lets the later sections work as intended.</td></tr>
-  <tr><td><b>RADIO READY</b></td><td>Compresses the low, mid and high bands separately to even out the mix.</td><td>The mix sounds balanced, holds together and feels tighter, finished like a record on the radio.</td></tr>
+  <tr><td><b>TONE</b></td><td>A 3-knob tone EQ: Bass, Presence, Air.</td><td>Fuller low end, a more forward vocal, a more open mix.</td></tr>
+  <tr><td><b>COMP</b></td><td>Compresses the whole mix at once, with 3 modes: PUNCH, DENSE, WARM.</td><td>The mix glues together and everything "breathes" as one.</td></tr>
+  <tr><td><b>RADIO READY</b></td><td>Compresses the low, mid and high bands separately to even out the mix.</td><td>The mix sounds balanced and feels tighter, finished like a record on the radio.</td></tr>
   <tr><td><b>COLOR</b></td><td>Gentle saturation in each band.</td><td>Warmer, thicker, more body.</td></tr>
-  <tr><td><b>SPACE</b></td><td>Lifts the sides of the mid and high bands.</td><td>An open, wider top end, while the centre (vocal, kick, bass) stays solid.</td></tr>
+  <tr><td><b>SPACE</b></td><td>Lifts the sides of the mid and high bands (Spread) and of the low-mid band (Depth).</td><td>An open, wider top end and a deeper mix, while the centre (vocal, kick, bass) stays solid.</td></tr>
   <tr><td><b>LOUDNESS</b></td><td>Pushes the signal into a limiter.</td><td>A louder song whose peaks never go over 0 dB.</td></tr>
-  <tr><td><b>DETAILS</b></td><td>3-band EQ and overall stereo width.</td><td>More or less low end, mids, highs; a narrower or wider mix.</td></tr>
+  <tr><td><b>DETAILS</b></td><td>COMP Attack, Release and Ratio.</td><td>Fine control when you want it.</td></tr>
 </table></div>
 <p>LTA 2Bus is made for the <b>mix bus</b>: a song that is being mixed, not yet mastered. You can mix "into" it from the start (put the plugin on the mix bus first, then mix the tracks), or insert it near the end.</p>
 
@@ -134,8 +138,9 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <ol class="steps">
   <li>Insert LTA 2Bus on your <b>mix bus</b> (called Master, Stereo Out or 2-Bus depending on your DAW). If there is already a limiter or a meter on the mix bus, put LTA 2Bus <b>before</b> them.</li>
   <li>Play the fullest part of the song (the chorus, for example). The plugin listens for about 10 seconds and sets <b>Gain</b> for you. The <span class="ui">AUTO GAIN</span> button turns green, and the lamp under the Gain knob turns green and reads <span class="c-green">SWEET SPOT</span>.</li>
-  <li>Turn <b>Amount</b> (the big knob in the middle) to hear the mix come together. The default is 50%, pointer straight up. Watch the LOW, MID and HIGH bars: a bar that stops inside its green box is about right.</li>
-  <li>Turn up <b>Drive</b> if you want the mix warmer and thicker. Turn up <b>Spread</b> if you want the top end wider and more open.</li>
+  <li>Pick a compression mode in the <b>COMP</b> section (<span class="ui">PUNCH</span>, <span class="ui">DENSE</span> or <span class="ui">WARM</span>) and turn up COMP's Amount if you want more glue. The default is DENSE at 40%.</li>
+  <li>Turn the RADIO READY <b>Amount</b> (the big knob in the middle) to hear the mix come together. The default is 50%, pointer straight up. Watch the LOW, MID and HIGH bars: a bar that stops inside its green box is about right.</li>
+  <li>Turn up <b>Drive</b> if you want the mix warmer and thicker. Turn up <b>Spread</b> if you want the top end wider and more open, and <b>Depth</b> if you want more depth. To add or cut low end, vocal presence or brightness, use the three <b>TONE</b> knobs.</li>
   <li>Turn up <b>Push</b> to make the song louder. The default is 0, where the limiter only catches peaks. The <span class="c-hot">HOT</span> lamp getting brighter means you are squeezing a lot; <span class="c-red">CLIP</span> lighting up means you have gone too far.</li>
   <li>Press <span class="ui">COMPARE</span> to hear the original <b>at the same loudness</b>. If the processed version really sounds better (not just louder), your settings are right.</li>
 </ol>
@@ -148,8 +153,9 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><th>Where</th><th>What</th></tr>
   <tr><td>Top bar</td><td>Presets, A/B, language button, bug report button, <span class="ui">COMPARE</span>, <span class="ui">DETAILS</span>, window size.</td></tr>
   <tr><td>INPUT section (left)</td><td>The <b>Gain</b> knob, the input meter and the <span class="ui">AUTO GAIN</span> button.</td></tr>
+  <tr><td>TONE and COMP sections</td><td>The <b>Bass</b>, <b>Presence</b> and <b>Air</b> knobs. COMP's <b>Amount</b> knob, the three mode buttons, a <span class="ui">BYPASS</span> button and the gain reduction LED column.</td></tr>
   <tr><td>RADIO READY section (centre)</td><td>The big <b>Amount</b> knob and the LOW, MID, HIGH compression bars.</td></tr>
-  <tr><td>COLOR and SPACE sections</td><td>The <b>Drive</b> and <b>Spread</b> knobs, each section with its own <span class="ui">BYPASS</span> button. Under Spread is the stereo width meter.</td></tr>
+  <tr><td>COLOR and SPACE sections</td><td>The <b>Drive</b> knob and the <b>Spread</b> and <b>Depth</b> knobs, each section with its own <span class="ui">BYPASS</span> button. Under Spread and Depth is the stereo width meter.</td></tr>
   <tr><td>LOUDNESS section (right)</td><td>The <b>Push</b> knob, a <span class="ui">BYPASS</span> button, the LIMIT column, the LAST and MAX readouts, and the HOT and CLIP lamps.</td></tr>
   <tr><td>Bottom bar</td><td>Version, CPU load, <b>LUFS</b>, <b>PEAK</b> and <b>OUTPUT</b>.</td></tr>
 </table></div>
@@ -161,7 +167,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li><span class="ui">EN</span> / <span class="ui">VI</span>: choose the language (English or Tiếng Việt) for messages, tooltips and menus. The choice is shared by every LTA plugin and LTA Hub. Section and knob names stay in English, like real hardware.</li>
   <li><b>Bug icon</b>: report a bug to Luân Trần Audio.</li>
   <li><span class="ui">COMPARE</span>: hear the original at the same loudness.</li>
-  <li><span class="ui">DETAILS</span>: opens an extra row with the Bass, Mid, Treble and Width knobs.</li>
+  <li><span class="ui">DETAILS</span>: opens an extra row with COMP's Attack, Release and Ratio knobs.</li>
   <li><b>Percentage box</b> (100%): window size.</li>
 </ul>
 <h3>Bottom bar</h3>
@@ -203,12 +209,45 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 </ul>
 <div class="tip"><b>TIP</b>For Auto to hear the song correctly, play the part with <b>the most instruments</b>. If Auto happened to measure a quiet intro, click the button twice (off, then on) while the chorus is playing to measure again.</div>
 
+<!-- 5b -->
+<h2 id="tone">TONE: shaping the tone</h2>
+<figure class="half"><img src="img/tone.jpg" alt="The TONE section"><figcaption>The TONE section: the Bass, Presence and Air knobs.</figcaption></figure>
+<p>TONE is a simple EQ for shaping the tone of the whole mix. All three knobs run from −6 to +6 dB, with a default of 0 (no change).</p>
+<div class="table-wrap"><table>
+  <tr><th>Knob</th><th>What it does</th><th>What you hear</th></tr>
+  <tr><td><b>Bass</b></td><td>Low shelf, around 90 Hz and below.</td><td>Fuller, heavier kick and bass (or a tighter low end when you cut).</td></tr>
+  <tr><td><b>Presence</b></td><td>Wide bell around 3.2 kHz.</td><td>Vocals, snare and guitars come forward; lyrics are clearer.</td></tr>
+  <tr><td><b>Air</b></td><td>High shelf, around 12 kHz and above.</td><td>A more open, brighter, airier mix.</td></tr>
+</table></div>
+<p><b>TONE comes before COMP and RADIO READY.</b> Turn up Bass and more low end goes into the compressors, so they compress the low end more too. That is how mix bus EQ works on analog consoles: the EQ "drives" the compressor, so whatever you boost stays tight instead of bloating.</p>
+
+<!-- 5c -->
+<h2 id="comp">COMP: glue for the whole mix</h2>
+<figure class="half"><img src="img/comp.jpg" alt="The COMP section"><figcaption>The COMP section: Amount knob, BYPASS button, the three mode buttons and the gain reduction LED column on the right.</figcaption></figure>
+<p>COMP is a bus compressor: it compresses <b>the whole mix at once</b>, like the compressor mix engineers often put first on the mix bus. Everything in the song "breathes" together and the mix glues into one piece. RADIO READY, which comes after it, is different: it compresses each band on its own to balance the mix.</p>
+<ul>
+  <li><b>Amount knob</b> (0–100%): turn it up for more compression. The default is 40%, about 2 dB of gain reduction on a typical mix. 100% is about 5–7 dB.</li>
+  <li><b>The plugin makes up the level automatically</b>, based on perceived loudness: turn Amount up and the mix gets tighter without getting louder, so you hear what the compression is really doing.</li>
+  <li><b>The LED column on the right</b>: how many dB COMP is reducing, 0.5 dB per LED, up to 6 dB.</li>
+  <li><span class="ui">BYPASS</span> button: switches off just the COMP section. The latency does not change.</li>
+</ul>
+<h3>Three compression modes</h3>
+<div class="table-wrap"><table>
+  <tr><th>Mode</th><th>How it compresses</th><th>Good for</th></tr>
+  <tr><td><span class="ui">PUNCH</span></td><td>Slow attack that lets the front of each drum hit through before compressing, fast release. The detector pays less attention to the low end, so kick and bass do not pump the whole mix.</td><td>Punchy, bouncy drums. Pop, rock, rap.</td></tr>
+  <tr><td><span class="ui">DENSE</span></td><td>The classic bus setting: 30 ms attack so the front of the drums comes through, 4:1 ratio, and a release that adapts to the music (fast on drum hits, slow when the whole mix is loud). A clean sound.</td><td>A tight, glued, solid mix. Suits most genres; this is the default.</td></tr>
+  <tr><td><span class="ui">WARM</span></td><td>Soft compression and slow release, in the style of a tube compressor. Adds a little second-harmonic colour when compressing hard, a little warm distortion in the low end, and a gentle cut below about 25 Hz.</td><td>Ballads, acoustic, jazz, songs that need to sound round and smooth.</td></tr>
+</table></div>
+<h3>Fine-tuning: Attack, Release, Ratio</h3>
+<p>Each mode comes with its best setting, so most of the time you only pick a mode and turn Amount. If you want to set it yourself, press <span class="ui">DETAILS</span>: the lower row has three stepped COMP knobs (see <a href="#details">DETAILS</a>). <b>Clicking PUNCH, DENSE or WARM loads that mode's best setting</b> into these three knobs; from there, change them as you like.</p>
+<div class="tip"><b>TIP</b>For most songs an Amount of 20–40% is enough: the LED column moves about 1–3 dB. Press COMP's BYPASS to listen: the mix should feel more glued and solid, and the drums should not lose punch. If the drums go flat, try PUNCH or lower Amount.</div>
+
 <!-- 6 -->
 <h2 id="glue">RADIO READY: balancing the three bands</h2>
 <figure class="tall"><img src="img/glue.jpg" alt="The RADIO READY section"><figcaption>The RADIO READY section: the Amount knob and the LOW, MID, HIGH compression bars. All three bands are inside their green zones.</figcaption></figure>
 <p>RADIO READY brings the mix to a <b>balanced</b>, ready-to-release state. Inside it is a <b>3-band</b> compressor: low (LOW), mid (MID) and high (HIGH). Each band is compressed on its own, so a strong kick or bass does not pull the vocal and hi-hats down with it the way a single full-range compressor would. The band split is linear-phase: when the three bands are added back together, nothing gets out of phase.</p>
 <ul>
-  <li><b>Amount knob</b> (0–100%): turn it up for more compression, a tighter, more balanced mix. The plugin makes up the level lost to compression automatically.</li>
+  <li><b>Amount knob</b> (0–100%): turn it up for more compression, a tighter, more balanced mix. The plugin makes up <b>exactly</b> the level each band loses, and no more: whether Amount is high or low, the loudness and the low, mid and high tone of the mix stay the same; only the balance changes. To change the tone, use TONE.</li>
   <li><b>The red marks from about 75% upward</b> are the dense zone. It works for music that should feel thick and pushed (EDM, heavy rock), but it can easily take the punch out of a mix.</li>
   <li><b>The default, 50%</b> (pointer straight up), is a safe setting for most songs.</li>
 </ul>
@@ -221,7 +260,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li>The bar runs <b>past the green box</b> into the <span class="c-red">red</span>: that band is compressed more than usual. Often that band is too strong in the mix (bass too loud, mids too thick).</li>
 </ul>
 <div class="note"><b>A STILL HIGH BAR IS NORMAL</b>On a typical mix the high band is barely compressed at all. The HIGH bar only moves when the top end is harsh (hi-hats, strong "s" sounds). Then RADIO READY tames that harshness for you.</div>
-<p>These three bars help you check the <b>low, mid and high balance</b> of your mix. One band in the red while the other two are green is a sign to turn that band down on the source tracks (or with Bass, Mid, Treble under DETAILS).</p>
+<p>These three bars help you check the <b>low, mid and high balance</b> of your mix. One band in the red while the other two are green is a sign to turn that band down on the source tracks (or with Bass, Presence, Air in TONE).</p>
 
 <!-- 7 -->
 <h2 id="color">COLOR: warmth and weight</h2>
@@ -235,15 +274,16 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <figure class="crop-s"><img src="img/bypass.jpg" alt="COLOR and LOUDNESS bypassed"><figcaption>COLOR and LOUDNESS bypassed: their BYPASS buttons light up red-orange and that section's knobs and meters dim. SPACE is still running.</figcaption></figure>
 
 <!-- 8 -->
-<h2 id="space">SPACE: wider highs</h2>
-<figure class="half"><img src="img/space.jpg" alt="The SPACE section"><figcaption>The SPACE section: Spread knob, BYPASS button and stereo width meter.</figcaption></figure>
-<p>SPACE lifts the <b>sides</b> of the mid and high bands. The top end opens up and gets wider, while the centre (vocal, kick, bass, snare) stays where it is. The low band is left alone, so the bass stays solid and nothing drops out in mono.</p>
+<h2 id="space">SPACE: width and depth</h2>
+<figure class="half"><img src="img/space.jpg" alt="The SPACE section"><figcaption>The SPACE section: Spread knob, Depth knob, BYPASS button and stereo width meter.</figcaption></figure>
+<p>SPACE only touches the <b>sides</b> of the mix. The centre (vocal, kick, bass, snare) stays where it is, so the mix sounds the same in mono.</p>
 <ul>
-  <li><b>Spread knob</b> (0–100): turn it up for a wider sound. The default is 50.</li>
-  <li><span class="ui">BYPASS</span> button: switches off just the SPACE section, like the COLOR bypass.</li>
+  <li><b>Spread knob</b> (0–100): lifts the sides of the mid and high bands. The top end opens up and gets wider. The default is 50.</li>
+  <li><b>Depth knob</b> (0–100): lifts the sides of the <b>low-mid</b> band (centred around 300 Hz, from about 130 Hz to 700 Hz), by up to +6 dB. This is the "stereo shuffling" technique used by classic recording engineers: the body of the instruments spreads out to the sides, giving the mix depth and a sense of room instead of width only in the top end. The default is 0.</li>
+  <li><span class="ui">BYPASS</span> button: switches off both Spread and Depth, like the COLOR bypass.</li>
 </ul>
 <h3>Width meter</h3>
-<p>The row of LEDs under the Spread knob shows <b>how wide the output is</b>. A mono signal lights only the centre LED; the wider the mix, the further the LEDs spread to both sides.</p>
+<p>The row of LEDs under the two knobs shows <b>how wide the output is</b>. A mono signal lights only the centre LED; the wider the mix, the further the LEDs spread to both sides.</p>
 <ul>
   <li><span class="c-green">Green</span>: normal width. A typical mix lights about 4 green LEDs on each side.</li>
   <li><span class="c-acc">Orange</span>: quite wide.</li>
@@ -267,27 +307,33 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 </ul>
 <h3>The HOT and CLIP lamps</h3>
 <ul>
-  <li><span class="c-hot">HOT</span> starts to glow when the combined gain reduction of RADIO READY and the limiter goes past about 1.5 dB, and is fully lit at about 4.5 dB. It tells you the mix is being squeezed hard.</li>
+  <li><span class="c-hot">HOT</span> starts to glow when the combined gain reduction of COMP, RADIO READY and the limiter goes past about 3 dB, and is fully lit at about 6 dB. It tells you the mix is being squeezed hard.</li>
   <li><span class="c-red">CLIP</span> lights when the limiter alone reduces 3 dB or more. This is <b>not real clipping</b> (the limiter still holds the peaks below 0 dB); it is a reminder that pushing further easily brings audible distortion and loses drum punch.</li>
 </ul>
 <div class="tip"><b>TIP</b>CLIP flashing now and then on the biggest drum hits is fine. If it stays lit, lower Push by 1–2 dB. On a mix bus, 1–3 dB of limiting is enough for a loud, tidy mix; save the real loudness for mastering.</div>
 
 <!-- 10 -->
-<h2 id="details">DETAILS: Bass, Mid, Treble, Width</h2>
-<figure><img src="img/details.jpg" alt="The window with DETAILS open"><figcaption>Press DETAILS to open an extra row with the Bass, Mid, Treble and Width knobs.</figcaption></figure>
+<h2 id="details">DETAILS: COMP fine-tuning</h2>
+<figure><img src="img/details.jpg" alt="The window with DETAILS open"><figcaption>Press DETAILS to open the lower row: COMP Attack, Release and Ratio.</figcaption></figure>
 <p>Press <span class="ui">DETAILS</span> in the top bar to open an extra row of knobs. Press it again to close it. The knobs keep working while the row is closed.</p>
 <div class="table-wrap"><table>
-  <tr><th>Knob</th><th>What it does</th><th>Range</th></tr>
-  <tr><td><b>Bass</b></td><td>Adds or removes low end (shelf, around 180 Hz and below).</td><td class="num">−6 to +6 dB</td></tr>
-  <tr><td><b>Mid</b></td><td>Adds or removes midrange (wide bell, around 640 Hz).</td><td class="num">−6 to +6 dB</td></tr>
-  <tr><td><b>Treble</b></td><td>Adds or removes top end (shelf, around 10 kHz and above).</td><td class="num">−6 to +6 dB</td></tr>
-  <tr><td><b>Width</b></td><td>Stereo width of the whole mix. 100% leaves it unchanged, 0% is mono, 200% is twice as wide.</td><td class="num">0 to 200%</td></tr>
+  <tr><th>Knob</th><th>What it does</th><th>Steps</th></tr>
+  <tr><td><b>Attack</b></td><td>How long COMP waits before it clamps down. Slow (10–30 ms) keeps the punch of the drum hits; fast makes the mix tighter and softens the front of each hit.</td><td class="num">0.1 · 0.3 · 1 · 3 · 10 · 30 ms</td></tr>
+  <tr><td><b>Release</b></td><td>How fast COMP lets go. <b>Auto</b> follows the music: fast on drum hits, slow on long loud parts.</td><td class="num">0.1 · 0.2 · 0.3 · 0.6 · 1.2 s · Auto</td></tr>
+  <tr><td><b>Ratio</b></td><td>How hard it presses once the sound goes over the threshold. 2:1 is gentle, 4:1 is the classic bus setting, 10:1 is close to limiting.</td><td class="num">1.5 · 2 · 3 · 4 · 6 · 10 :1</td></tr>
 </table></div>
+<p>The best setting of each mode, loaded when you pick the mode:</p>
+<div class="table-wrap"><table>
+  <tr><th>Mode</th><th>Attack</th><th>Release</th><th>Ratio</th></tr>
+  <tr><td><span class="ui">PUNCH</span></td><td class="num">30 ms</td><td class="num">0.2 s</td><td class="num">4:1</td></tr>
+  <tr><td><span class="ui">DENSE</span></td><td class="num">30 ms</td><td class="num">Auto</td><td class="num">4:1</td></tr>
+  <tr><td><span class="ui">WARM</span></td><td class="num">0.1 ms</td><td class="num">0.3 s</td><td class="num">4:1</td></tr>
+</table></div>
+<p>Amount still decides how many dB of compression you get, and the plugin still makes up the loudness for whatever these three knobs are set to.</p>
 <ul>
-  <li><b>Bass, Mid and Treble come before RADIO READY.</b> Turn up Bass and more low end goes into the compressor, so the LOW bar compresses more too. That is how mix bus EQ works on analog consoles: the EQ "drives" the compressor.</li>
-  <li><b>Width comes after LOUDNESS</b>, just before OUTPUT. Unlike Spread (which only widens the mids and highs), Width widens or narrows <b>the whole mix</b>, bass included.</li>
+  <li>The Width knob (width of the whole mix) from earlier versions is gone: for a wider mix use Spread and Depth in SPACE, which leave the low end alone. Older projects that changed Width still sound exactly the same; picking any preset sets it back to 100%.</li>
+  <li>The Bass, Mid and Treble knobs that used to be in DETAILS are now the Bass, Presence and Air knobs in <a href="#tone">TONE</a>, with new frequencies. Older projects open with the same dB settings; if you had made big moves, listen again.</li>
 </ul>
-<div class="note"><b>NOTE</b>Width above 120% can easily make the mix thin in mono. If you want a wider mix, try Spread first, since Spread leaves the low end alone.</div>
 
 <!-- 11 -->
 <h2 id="compare">A/B, COMPARE and presets</h2>
@@ -313,18 +359,18 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <p>Click the preset name to open the menu, or click ◀ ▶ to step through presets quickly.</p>
 <div class="table-wrap"><table>
   <tr><th>Preset</th><th>Use it when</th></tr>
-  <tr><td>Default</td><td>A safe starting point: Radio Ready, Color and Space at 50%, Push at 0 dB.</td></tr>
-  <tr><td>Gentle</td><td>Light compression and a natural sound. Good for ballads and acoustic music.</td></tr>
-  <tr><td>Punch</td><td>Tight, punchy drums with a little extra low end.</td></tr>
-  <tr><td>Warm</td><td>Warmer, rounder, a softer top end.</td></tr>
-  <tr><td>Bright &amp; Open</td><td>Brighter, airier and a little wider.</td></tr>
-  <tr><td>Wide</td><td>Wider, with an open top end.</td></tr>
-  <tr><td>Loud</td><td>Dense and loud, for pop, EDM, rap.</td></tr>
-  <tr><td>Clean Loud</td><td>Loud with little change in tone: light compression and saturation, mostly the limiter.</td></tr>
+  <tr><td>Default</td><td>A safe starting point: COMP DENSE at 40%, Radio Ready, Color and Space at 50%, Push at 0 dB.</td></tr>
+  <tr><td>Gentle</td><td>Light compression and a natural sound (COMP WARM at 20%). Good for ballads and acoustic music.</td></tr>
+  <tr><td>Punch</td><td>Tight, punchy drums with a little extra low end (COMP PUNCH at 50%).</td></tr>
+  <tr><td>Warm</td><td>Warmer, rounder, a softer top end, with some depth (COMP WARM at 45%, Depth at 20%).</td></tr>
+  <tr><td>Bright &amp; Open</td><td>Brighter, airier, a little wider and deeper.</td></tr>
+  <tr><td>Wide</td><td>Wider and deeper: Spread 75%, Depth 55%.</td></tr>
+  <tr><td>Loud</td><td>Dense and loud, for pop, EDM, rap (COMP DENSE at 50%).</td></tr>
+  <tr><td>Clean Loud</td><td>Loud with little change in tone: COMP off, light compression and saturation, mostly the limiter.</td></tr>
 </table></div>
 <ul>
   <li><b>Presets do not change Gain or OUTPUT.</b> Gain has already been set to your song by AUTO GAIN, so changing presets does not mess up the input level.</li>
-  <li>Choosing a preset switches COLOR, SPACE and LOUDNESS back on if you had bypassed any of them.</li>
+  <li>Choosing a preset switches COMP, COLOR, SPACE and LOUDNESS back on if you had bypassed any of them.</li>
   <li><b>Saving your own preset:</b> choose <span class="ui">Save preset...</span>, type a name and click Save. Your presets appear under "My presets" in the menu.</li>
   <li><span class="ui">Show preset folder</span> opens the folder that holds your presets, so you can back them up or copy them to another computer. On Mac: <code>~/Library/Audio/Presets/Luan Tran Audio/LTA 2Bus</code>. On Windows: <code>Documents\Luan Tran Audio\LTA 2Bus Presets</code>.</li>
 </ul>
@@ -334,10 +380,11 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <div class="table-wrap"><table>
   <tr><th>Meter</th><th>Where</th><th>Tells you</th></tr>
   <tr><td>Input level</td><td>INPUT section</td><td>How loud the signal entering the plugin is (after the Gain knob), in LUFS. A green lamp means you are at the −18 LUFS sweet spot. See <a href="#input">INPUT</a>.</td></tr>
+  <tr><td>COMP LED column</td><td>COMP section</td><td>How many dB COMP is compressing the whole mix (0–6 dB). See <a href="#comp">COMP</a>.</td></tr>
   <tr><td>LOW, MID, HIGH</td><td>RADIO READY section</td><td>How many dB each band is being compressed (0–3 dB). The green box is where a balanced mix sits. See <a href="#glue">RADIO READY</a>.</td></tr>
   <tr><td>Width</td><td>SPACE section</td><td>How wide the output is. Red means check in mono. See <a href="#space">SPACE</a>.</td></tr>
   <tr><td>LIMIT, LAST, MAX</td><td>LOUDNESS section</td><td>How many dB the limiter is reducing, plus the latest and the heaviest limiting. See <a href="#loudness">LOUDNESS</a>.</td></tr>
-  <tr><td>HOT, CLIP</td><td>LOUDNESS section</td><td>HOT: lots of total gain reduction. CLIP: the limiter is reducing 3 dB or more. Not real clipping.</td></tr>
+  <tr><td>HOT, CLIP</td><td>LOUDNESS section</td><td>HOT: lots of total gain reduction (COMP, RADIO READY, limiter). CLIP: the limiter is reducing 3 dB or more. Not real clipping.</td></tr>
   <tr><td>LUFS</td><td>Bottom bar</td><td>Loudness of <b>the last 3 seconds</b> at the output (short-term). Handy for a quick comparison with a reference track.</td></tr>
   <tr><td>PEAK</td><td>Bottom bar</td><td>The highest peak at the output, in dBFS, held for about 1.5 seconds so you can read it.</td></tr>
   <tr><td>CPU</td><td>Bottom bar</td><td>The share of processing time the plugin is using (on one CPU core).</td></tr>
@@ -355,11 +402,11 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <ul>
   <li><b>Mix into the plugin.</b> Put LTA 2Bus on the mix bus from the start and mix the tracks while listening through it. The balance is then set against the final sound, and you will not have to rebalance when you add the plugin near the end.</li>
   <li><b>Gain first, then the other knobs.</b> Until the input lamp is green, the green zones on the three RADIO READY bars do not mean what they should.</li>
-  <li><b>Adjust one section at a time, and use bypass to listen.</b> Set RADIO READY first, then COLOR and SPACE. Bypass each section to hear what it adds.</li>
+  <li><b>Adjust one section at a time, and use bypass to listen.</b> Set COMP and RADIO READY first, then COLOR and SPACE. Bypass each section to hear what it adds.</li>
   <li><b>Always check with COMPARE.</b> The processed version should sound better at the same loudness, not just louder.</li>
   <li><b>A red band on RADIO READY is a mix hint.</b> Red on LOW is usually kick or bass too loud. Red on MID is usually guitars, keys or pads too thick. Fix it on the source tracks before reaching for EQ on the mix bus.</li>
   <li><b>Sending the mix to mastering?</b> Keep Push at 0 or low and lower OUTPUT by 1–3 dB, so the mastering engineer has room to work. If you master it yourself you can push harder, but watch the CLIP lamp and listen with COMPARE.</li>
-  <li><b>Listen in mono once</b> after adjusting Spread or Width, especially if the width meter shows red.</li>
+  <li><b>Listen in mono once</b> after adjusting Spread or Depth, especially if the width meter shows red.</li>
   <li><b>Save presets per genre or per client</b> so next time you open the plugin you have a familiar starting point.</li>
 </ul>
 
@@ -394,9 +441,9 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h3>Does the plugin add latency?</h3>
 <p>Yes, about 3.8 ms. Your DAW compensates for it automatically, so everything stays in time. The latency is low enough to leave the plugin on while recording.</p>
 <h3>Does pressing a section's BYPASS cause a jump in the audio?</h3>
-<p>No. The plugin's latency stays the same when you bypass COLOR, SPACE or LOUDNESS, so you can toggle them freely during playback.</p>
+<p>No. The plugin's latency stays the same when you bypass COMP, COLOR, SPACE or LOUDNESS, so you can toggle them freely during playback.</p>
 <h3>Does it work on mono tracks?</h3>
-<p>Yes, the plugin runs in both mono and stereo. On a mono track, SPACE, Width and the width meter have no effect.</p>
+<p>Yes, the plugin runs in both mono and stereo. On a mono track, SPACE (Spread, Depth) and the width meter have no effect.</p>
 
 <!-- 16 -->
 <h2 id="specs">Specifications</h2>
@@ -404,17 +451,17 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><th>Item</th><th>Specification</th></tr>
   <tr><td>Formats</td><td>Mac: VST3, AU (Apple Silicon and Intel). Windows: VST3 (64-bit).</td></tr>
   <tr><td>Channels</td><td>Stereo, mono</td></tr>
-  <tr><td>CPU</td><td class="num">under 1% of one core, about 0.7% (48 kHz, 512 buffer, Apple-chip Mac)</td></tr>
+  <tr><td>CPU</td><td class="num">about 1.2% of one core at default settings (48 kHz, 512 buffer, Apple-chip Mac)</td></tr>
   <tr><td>Latency</td><td class="num">about 3.8 ms at 48 kHz (compensated by the DAW)</td></tr>
-  <tr><td>Signal chain</td><td>Gain → 3-band EQ → linear-phase 3-band split → per band (saturation → compression → saturation, side lift) → Push → true-peak limiter → Width → Output</td></tr>
+  <tr><td>Signal chain</td><td>Gain → TONE → COMP (whole mix) → linear-phase 3-band split → per band (saturation → compression → saturation, side lift) → Depth → Push → true-peak limiter → Output</td></tr>
   <tr><td>Limiter ceiling</td><td class="num">−0.1 dBFS, fixed</td></tr>
   <tr><td>Saturation</td><td>4× oversampling, separate per band</td></tr>
   <tr><td>Input sweet spot</td><td class="num">−18 LUFS (±3)</td></tr>
-  <tr><td>Ranges</td><td>Gain, Output: ±12 dB · Amount, Drive, Spread: 0–100% · Push: 0 to +12 dB · Bass, Mid, Treble: ±6 dB · Width: 0–200%</td></tr>
+  <tr><td>Ranges</td><td>Gain, Output: ±12 dB · COMP Amount, Radio Ready Amount, Drive, Spread, Depth: 0–100% · Push: 0 to +12 dB · Bass, Presence, Air: ±6 dB · COMP Attack 0.1–30 ms, Release 0.1–1.2 s or Auto, Ratio 1.5–10:1</td></tr>
 </table></div>
 <p>CPU and latency figures were measured with Luân Trần Audio's internal benchmark tool, using 10 seconds of stereo noise, median of 7 runs.</p>
 
-<footer>LTA 2Bus · Luân Trần Audio · User manual, version 1.1.2</footer>
+<footer>LTA 2Bus · Luân Trần Audio · User manual, version 1.2.0</footer>
 </div>
 </body>
 </html>
