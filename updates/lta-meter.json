@@ -2,5 +2,5 @@
   "version": "1.0.7",
   "notes": "Fixed: the Update label no longer covers the plugin name in the top bar (it now sits next to the version number at the bottom).",
   "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.7",
-  "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_win_setup.exe?v=1.0.6"
+  "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_win_setup.exe?v=1.0.7"
 }
