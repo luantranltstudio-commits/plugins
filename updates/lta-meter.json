@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "notes": "Sign in once in LTA Hub: the plugin no longer has its own sign-in form, and it unlocks by itself as soon as you sign in to the Hub. Audio and metering keep running while signed out.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.6",
+  "version": "1.0.7",
+  "notes": "Fixed: the Update label no longer covers the plugin name in the top bar (it now sits next to the version number at the bottom).",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.0.7",
   "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_win_setup.exe?v=1.0.6"
 }
