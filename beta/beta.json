@@ -18,6 +18,7 @@
       "id": "nhap",
       "version": "0.2.0",
       "notes": "Bảng hợp âm mới: chọn tông ngay cạnh hợp âm; kéo thả hợp âm xuống khuông; nhấp một hợp âm trên khuông để đổi hợp âm, loại, thế đảo và xem gợi ý đi tiếp. Thêm hợp âm ly điệu, chuỗi 2-5-1 và vòng hòa âm phổ biến theo tông (bấm là chèn). Nút phát + Metronome nổi ở đáy màn hình. Thử ổn thì bấm Báo lỗi, gõ OK.",
+      "macos": "beta/files/nhap_0.2.0_mac.dmg",
       "windows": "beta/files/nhap_0.2.0_win.exe"
     }
   ]
