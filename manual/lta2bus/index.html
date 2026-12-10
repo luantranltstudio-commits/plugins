@@ -88,13 +88,13 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
     <li><a href="#giao-dien">Các phần trên màn hình</a></li>
     <li><a href="#input">INPUT và AUTO GAIN</a></li>
     <li><a href="#tone">TONE: màu tiếng</a></li>
-    <li><a href="#comp">COMP: nén cả bài cho dính</a></li>
-    <li><a href="#glue">RADIO READY: cân bằng ba dải</a></li>
+    <li><a href="#comp">COMP (GLUE): nén cả bài cho dính</a></li>
+    <li><a href="#balance">MULTIBAND BALANCE: cân bằng ba dải</a></li>
     <li><a href="#color">COLOR: độ ấm, độ dày</a></li>
     <li><a href="#space">SPACE: độ rộng và chiều sâu</a></li>
     <li><a href="#loudness">LOUDNESS: làm to bài</a></li>
     <li><a href="#details">DETAILS: chỉnh sâu COMP</a></li>
-    <li><a href="#so-sanh">A/B, COMPARE và preset</a></li>
+    <li><a href="#so-sanh">A/B, COMPARE, GAIN MATCH và preset</a></li>
     <li><a href="#meter">Đọc các meter</a></li>
     <li><a href="#meo">Mẹo dùng</a></li>
     <li><a href="#khac">Cỡ giao diện, cập nhật, báo lỗi</a></li>
@@ -119,13 +119,13 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h2 id="de-lam-gi">Plugin dùng để làm gì</h2>
 <p>Khi mix xong từng kênh, bài thường vẫn còn "rời rạc": trống một nơi, vocal một nẻo, dải cao hơi tối, cả bài nghe nhỏ hơn bài tham khảo. Kỹ sư mix thường xử lý chuyện này bằng một chuỗi plugin trên mix bus: compressor để dính, saturation để ấm, EQ, mở rộng stereo và limiter để to. LTA 2Bus gom cả chuỗi đó vào một plugin, đã cân chỉnh sẵn để các khâu hợp nhau.</p>
 <p>Tiếng đi qua plugin theo thứ tự từ trái sang phải, đúng như các khu trên mặt máy:</p>
-<div class="flow"><span>INPUT</span><i>→</i><span>TONE</span><i>→</i><span>COMP</span><i>→</i><span>RADIO READY</span><i>→</i><span>COLOR</span><i>→</i><span>SPACE</span><i>→</i><span>LOUDNESS</span><i>→</i><span>OUTPUT</span></div>
+<div class="flow"><span>INPUT</span><i>→</i><span>TONE</span><i>→</i><span>COMP</span><i>→</i><span>MULTIBAND BALANCE</span><i>→</i><span>COLOR</span><i>→</i><span>SPACE</span><i>→</i><span>LOUDNESS</span><i>→</i><span>OUTPUT</span></div>
 <div class="table-wrap"><table>
   <tr><th>Khu</th><th>Làm gì</th><th>Bạn nghe thấy</th></tr>
   <tr><td><b>INPUT</b></td><td>Chỉnh mức tiếng vào plugin cho đúng "điểm ngọt".</td><td>Không đổi màu tiếng, chỉ để các khu sau làm việc đúng.</td></tr>
   <tr><td><b>TONE</b></td><td>EQ màu tiếng 3 núm: Bass, Presence, Air.</td><td>Dày bass hơn, giọng ra trước hơn, bài thoáng hơn.</td></tr>
   <tr><td><b>COMP</b></td><td>Nén cả bài một lần, 3 chế độ PUNCH, DENSE, WARM.</td><td>Bài dính lại, các tiếng "thở" cùng nhau.</td></tr>
-  <tr><td><b>RADIO READY</b></td><td>Nén riêng 3 dải trầm, trung, cao để cân lại bài.</td><td>Bài cân bằng, chắc hơn, nghe hoàn chỉnh như bản phát trên radio.</td></tr>
+  <tr><td><b>MULTIBAND BALANCE</b></td><td>Nén riêng 3 dải trầm, trung, cao để cân lại bài.</td><td>Bài cân bằng, chắc hơn, nghe hoàn chỉnh như bản phát trên radio.</td></tr>
   <tr><td><b>COLOR</b></td><td>Bão hoà (saturation) nhẹ ở từng dải.</td><td>Ấm hơn, dày hơn, có "da thịt" hơn.</td></tr>
   <tr><td><b>SPACE</b></td><td>Đẩy phần hai bên (side) của dải trung và cao (Spread), và của dải low-mid (Depth).</td><td>Dải cao thoáng, rộng ra; bài có chiều sâu. Phần giữa (vocal, kick, bass) vẫn giữ chắc.</td></tr>
   <tr><td><b>LOUDNESS</b></td><td>Đẩy tiếng vào limiter.</td><td>Bài to hơn mà đỉnh không vượt 0 dB.</td></tr>
@@ -138,8 +138,8 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <ol class="steps">
   <li>Chèn LTA 2Bus vào <b>mix bus</b> (kênh Master, Stereo Out hay 2-Bus tuỳ DAW). Nếu trên mix bus đã có limiter hay meter, đặt LTA 2Bus <b>trước</b> chúng.</li>
   <li>Phát đoạn nhạc đầy đủ nhất của bài (điệp khúc chẳng hạn). Plugin tự nghe khoảng 10 giây rồi đặt mức <b>Gain</b> cho bạn. Nút <span class="ui">AUTO GAIN</span> chuyển xanh, đèn dưới núm Gain chuyển xanh và ghi <span class="c-green">SWEET SPOT</span>.</li>
-  <li>Chọn kiểu nén ở khu <b>COMP</b> (<span class="ui">PUNCH</span>, <span class="ui">DENSE</span> hay <span class="ui">WARM</span>) và vặn Amount của COMP nếu muốn bài dính hơn. Mặc định là DENSE 40%.</li>
-  <li>Vặn <b>Amount</b> của RADIO READY (núm to ở giữa) để nghe bài cân lại. Mặc định là 50%, kim chỉ thẳng lên trên. Nhìn ba thanh LOW, MID, HIGH: thanh dừng trong ô viền xanh là vừa.</li>
+  <li>Chọn kiểu nén ở khu <b>COMP</b> (<span class="ui">PUNCH</span>, <span class="ui">DENSE</span> hay <span class="ui">WARM</span>) và vặn Threshold của COMP nếu muốn bài dính hơn. Mặc định là DENSE 40%.</li>
+  <li>Vặn <b>Amount</b> của MULTIBAND BALANCE (núm to ở giữa) để nghe bài cân lại. Mặc định là 50%, kim chỉ thẳng lên trên. Nhìn ba thanh LOW, MID, HIGH: thanh dừng trong ô viền xanh là vừa.</li>
   <li>Vặn <b>Drive</b> nếu muốn bài ấm, dày hơn. Vặn <b>Spread</b> nếu muốn dải cao rộng, thoáng hơn, <b>Depth</b> nếu muốn bài sâu hơn. Cần thêm bớt trầm, giọng, độ sáng thì dùng ba núm của <b>TONE</b>.</li>
   <li>Vặn <b>Push</b> để làm bài to lên. Mặc định là 0, limiter chỉ bắt đỉnh. Đèn <span class="c-hot">HOT</span> sáng dần nghĩa là đang ép nhiều; <span class="c-red">CLIP</span> sáng là đã quá tay.</li>
   <li>Bấm <span class="ui">COMPARE</span> để nghe lại bài gốc <b>ở cùng độ to</b>. Nếu bài qua plugin hay hơn thật (chứ không chỉ to hơn), bạn đã chỉnh đúng.</li>
@@ -153,8 +153,8 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><th>Vị trí</th><th>Có gì</th></tr>
   <tr><td>Thanh trên cùng</td><td>Preset, A/B, nút ngôn ngữ, nút báo lỗi, <span class="ui">COMPARE</span>, <span class="ui">DETAILS</span>, cỡ giao diện.</td></tr>
   <tr><td>Khu INPUT (trái)</td><td>Núm <b>Gain</b>, meter mức vào, nút <span class="ui">AUTO GAIN</span>.</td></tr>
-  <tr><td>Khu TONE và COMP</td><td>Ba núm <b>Bass</b>, <b>Presence</b>, <b>Air</b>. Núm <b>Amount</b> của COMP, ba nút chọn kiểu nén, nút <span class="ui">BYPASS</span> và cột đèn mức nén.</td></tr>
-  <tr><td>Khu RADIO READY (giữa)</td><td>Núm to <b>Amount</b> và ba thanh nén LOW, MID, HIGH.</td></tr>
+  <tr><td>Khu TONE và COMP</td><td>Ba núm <b>Bass</b>, <b>Presence</b>, <b>Air</b>. Núm <b>Threshold</b> của COMP, số GR, ba nút chọn kiểu nén, nút <span class="ui">BYPASS</span> và cột đèn mức nén.</td></tr>
+  <tr><td>Khu MULTIBAND BALANCE (giữa)</td><td>Núm to <b>Amount</b> và ba thanh nén LOW, MID, HIGH.</td></tr>
   <tr><td>Khu COLOR và SPACE</td><td>Núm <b>Drive</b>, núm <b>Spread</b> và <b>Depth</b>, mỗi khu có nút <span class="ui">BYPASS</span>. Dưới Spread và Depth là meter độ rộng stereo.</td></tr>
   <tr><td>Khu LOUDNESS (phải)</td><td>Núm <b>Push</b>, nút <span class="ui">BYPASS</span>, cột LIMIT, số LAST và MAX, đèn HOT và CLIP.</td></tr>
   <tr><td>Thanh dưới cùng</td><td>Phiên bản, mức CPU, <b>LUFS</b>, <b>PEAK</b> và <b>OUTPUT</b>.</td></tr>
@@ -162,10 +162,11 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h3>Thanh trên cùng</h3>
 <figure><img src="img/topbar.jpg" alt="Thanh trên cùng."><figcaption>Thanh trên cùng.</figcaption></figure>
 <ul>
-  <li><b>Tên preset</b> và hai mũi tên ◀ ▶: chọn preset (mục <a href="#so-sanh">A/B, COMPARE và preset</a>).</li>
+  <li><b>Tên preset</b> và hai mũi tên ◀ ▶: chọn preset (mục <a href="#so-sanh">A/B, COMPARE, GAIN MATCH và preset</a>).</li>
   <li><span class="ui">A</span> <span class="ui">B</span>: hai bộ thiết lập để so sánh.</li>
   <li><span class="ui">EN</span> / <span class="ui">VI</span>: chọn ngôn ngữ (English hoặc Tiếng Việt) cho thông báo, chú thích khi rê chuột và menu. Lựa chọn dùng chung cho mọi plugin LTA và LTA Hub. Tên các khu và các núm giữ tiếng Anh như máy thật. Ở tiếng Việt, SWEET SPOT hiện là <span class="c-green">VỪA ĐẸP</span>, TURN UP / TURN DOWN là TĂNG / GIẢM.</li>
   <li><b>Biểu tượng con bọ</b>: báo lỗi cho Luân Trần Audio.</li>
+  <li><span class="ui">GAIN MATCH</span>: đưa đầu ra về đúng độ to của bài gốc (xem <a href="#so-sanh">A/B, COMPARE, GAIN MATCH và preset</a>).</li>
   <li><span class="ui">COMPARE</span>: nghe bài gốc ở cùng độ to.</li>
   <li><span class="ui">DETAILS</span>: mở thêm hàng núm Attack, Release, Ratio của COMP.</li>
   <li><b>Ô phần trăm</b> (100%): cỡ giao diện.</li>
@@ -219,33 +220,35 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td><b>Presence</b></td><td>Chuông rộng quanh 3,2 kHz.</td><td>Vocal, snare, guitar ra phía trước, rõ chữ hơn.</td></tr>
   <tr><td><b>Air</b></td><td>Shelf dải cao, quanh 12 kHz trở lên.</td><td>Bài thoáng, sáng, có "không khí" hơn.</td></tr>
 </table></div>
-<p><b>TONE nằm trước COMP và RADIO READY.</b> Tăng Bass thì dải trầm vào compressor to hơn, nên compressor cũng nén dải trầm nhiều hơn. Đây là cách EQ trên mix bus của các máy analog: EQ "đẩy" vào compressor, nên tiếng tăng lên vẫn gọn, không bị phình.</p>
+<p><b>TONE nằm trước COMP và MULTIBAND BALANCE.</b> Tăng Bass thì dải trầm vào compressor to hơn, nên compressor cũng nén dải trầm nhiều hơn. Đây là cách EQ trên mix bus của các máy analog: EQ "đẩy" vào compressor, nên tiếng tăng lên vẫn gọn, không bị phình.</p>
 
 <!-- 5c -->
-<h2 id="comp">COMP: nén cả bài cho dính</h2>
-<figure class="half"><img src="img/comp.jpg" alt="Khu COMP"><figcaption>Khu COMP: núm Amount, nút BYPASS, ba nút chọn kiểu nén và cột đèn mức nén bên phải.</figcaption></figure>
-<p>COMP là bus compressor: nén <b>cả bài một lần</b>, như compressor kỹ sư mix hay đặt đầu tiên trên mix bus. Các tiếng trong bài "thở" cùng nhau, bài dính lại thành một khối. RADIO READY phía sau thì khác: nó nén riêng từng dải để cân bằng.</p>
+<h2 id="comp">COMP (GLUE): nén cả bài cho dính</h2>
+<figure class="half"><img src="img/comp.jpg" alt="Khu COMP"><figcaption>Khu COMP: núm Threshold, nút BYPASS, ba nút chọn kiểu nén, và bên phải là số GR với cột đèn mức nén.</figcaption></figure>
+<p>Trên plugin, khu này ghi <span class="ui">COMP</span> với chữ nhỏ <span class="ui">GLUE</span> bên phải. COMP là bus compressor: nén <b>cả bài một lần</b>, như compressor kỹ sư mix hay đặt đầu tiên trên mix bus. Các tiếng trong bài "thở" cùng nhau, bài dính lại thành một khối. MULTIBAND BALANCE phía sau thì khác: nó nén riêng từng dải để cân bằng.</p>
 <ul>
-  <li><b>Núm Amount</b> (0–100%): vặn lên thì nén nhiều hơn. Mặc định 40%, khoảng 2 dB nén trên một bài mix thường. 100% là khoảng 5–7 dB.</li>
-  <li><b>Plugin tự bù độ to</b> theo độ to tai nghe: vặn Amount lên, bài dính hơn mà không to lên, để bạn nghe đúng tác dụng của nén.</li>
-  <li><b>Cột đèn bên phải</b>: COMP đang nén bao nhiêu dB, mỗi đèn 0,5 dB, tối đa 6 dB.</li>
+  <li><b>Núm Threshold</b> (0 tới −30 dB): ngưỡng bắt đầu nén. Vặn sang phải, ngưỡng hạ xuống, nén nhiều hơn. Mặc định −18 dB: với bài đã về SWEET SPOT, COMP nén khoảng 2 dB. Ba kiểu nén được canh để cùng một Threshold cho mức nén gần nhau, nên đổi kiểu không làm mức nén nhảy.</li>
+  <li><b>Số GR</b> bên phải: COMP đang nén bao nhiêu dB ngay lúc này. Phần lớn bài nên để GR nhảy quanh 1–3 dB.</li>
+  <li><b>Cột đèn</b> dưới số GR: cùng thông tin đó, mỗi đèn 0,75 dB, tối đa 6 dB.</li>
+  <li><b>Plugin tự bù độ to</b> theo độ to tai nghe: hạ Threshold, bài dính hơn mà không to lên, để bạn nghe đúng tác dụng của nén.</li>
   <li>Nút <span class="ui">BYPASS</span>: tắt riêng khu COMP. Độ trễ không đổi.</li>
 </ul>
 <h3>Ba kiểu nén</h3>
 <div class="table-wrap"><table>
   <tr><th>Kiểu</th><th>Cách nén</th><th>Hợp với</th></tr>
-  <tr><td><span class="ui">PUNCH</span></td><td>Nén chậm, để đầu tiếng trống đi qua rồi mới nén, nhả nhanh. Bộ dò ít nghe dải trầm, nên kick và bass không làm cả bài bị bóp.</td><td>Trống có lực, nảy. Pop, rock, rap.</td></tr>
-  <tr><td><span class="ui">DENSE</span></td><td>Setting bus kinh điển: attack 30 ms để đầu tiếng trống đi qua, ratio 4:1, nhả tự động theo nhạc (nhả nhanh ở cú trống, nhả chậm khi cả bài to). Tiếng sạch.</td><td>Bài chặt, dính, liền một khối. Hợp hầu hết thể loại, là mặc định.</td></tr>
-  <tr><td><span class="ui">WARM</span></td><td>Nén mềm, nhả chậm, kiểu máy nén đèn. Thêm chút hài bậc 2 khi nén sâu, chút méo ấm ở dải trầm, và cắt nhẹ dải siêu trầm dưới khoảng 25 Hz.</td><td>Ballad, acoustic, jazz, bài cần tròn, mượt.</td></tr>
+  <tr><td><span class="ui">PUNCH</span></td><td>Kiểu VCA nhanh, gắt: attack 30 ms để đầu tiếng trống đi qua, nhả nhanh 0,1 s nên bài "nảy" theo nhịp. Bộ dò ít nghe dải trầm, nên kick và 808 không làm cả bài bị bóp. Hai kênh trái, phải chỉ liên kết một phần (link 50%), nên nhạc cụ to ở một bên không kéo bên kia xuống: bài giữ được độ rộng.</td><td>Nhạc cần lực: điện tử (EDM), R&amp;B, hip-hop, rap.</td></tr>
+  <tr><td><span class="ui">DENSE</span></td><td>Kiểu console bus kinh điển: attack 30 ms, ratio 4:1, nhả tự động theo nhạc (nhả nhanh ở cú trống, nhả chậm khi cả bài to). Tiếng sạch, đầy đặn, an toàn. Là mặc định.</td><td>Pop, pop rock, và phần lớn bài khi bạn chưa biết chọn kiểu nào.</td></tr>
+  <tr><td><span class="ui">WARM</span></td><td>Kiểu máy nén đèn: nén mềm, nhả tự động rất chậm và mượt (nhả nhanh sau cú nhấn ngắn, chậm vài giây khi cả đoạn to), không nghe thấy bơm. Thêm chút hài bậc 2 khi nén sâu, chút méo ấm ở dải trầm, cắt nhẹ dải siêu trầm dưới khoảng 25 Hz.</td><td>Ballad, pop ballad, nhạc trữ tình, acoustic: bài cần tròn, mượt.</td></tr>
 </table></div>
 <h3>Chỉnh sâu: Attack, Release, Ratio</h3>
-<p>Mỗi kiểu nén đã có sẵn setting tốt nhất, nên phần lớn thời gian bạn chỉ cần chọn kiểu và vặn Amount. Nếu muốn tự tay chỉnh, bấm <span class="ui">DETAILS</span>: hàng dưới có ba núm nấc của COMP (xem <a href="#details">DETAILS</a>). <b>Bấm chọn PUNCH, DENSE hay WARM sẽ nạp lại setting tốt nhất của kiểu đó</b> vào ba núm này; sau đó bạn chỉnh tiếp tuỳ ý.</p>
-<div class="tip"><b>MẸO</b>Với phần lớn bài, Amount 20–40% là đủ: cột đèn nhảy khoảng 1–3 dB. Bấm BYPASS của COMP để nghe: bài phải dính và chắc hơn, trống không bị mất lực. Nếu trống bẹp đi, thử PUNCH hoặc giảm Amount.</div>
+<p>Mỗi kiểu nén đã có sẵn setting tốt nhất, nên phần lớn thời gian bạn chỉ cần chọn kiểu theo thể loại bài và vặn Threshold. Nếu muốn tự tay chỉnh, bấm <span class="ui">DETAILS</span>: hàng dưới có ba núm nấc của COMP (xem <a href="#details">DETAILS</a>). <b>Bấm chọn PUNCH, DENSE hay WARM sẽ nạp lại setting tốt nhất của kiểu đó</b> vào ba núm này; sau đó bạn chỉnh tiếp tuỳ ý.</p>
+<div class="tip"><b>MẸO</b>Hạ Threshold tới khi số GR nhảy khoảng 1–3 dB là đủ cho phần lớn bài. Bấm BYPASS của COMP để nghe: bài phải dính và chắc hơn, trống không bị mất lực. Nếu trống bẹp đi, thử PUNCH hoặc nâng Threshold lên.</div>
 
 <!-- 6 -->
-<h2 id="glue">RADIO READY: cân bằng ba dải</h2>
-<figure class="tall"><img src="img/glue.jpg" alt="Khu RADIO READY"><figcaption>Khu RADIO READY: núm Amount và ba thanh nén LOW, MID, HIGH. Cả ba dải đang nằm trong vùng xanh.</figcaption></figure>
-<p>RADIO READY đưa bài về trạng thái <b>cân bằng</b>, sẵn sàng phát. Bên trong là một compressor chia <b>3 dải</b>: trầm (LOW), trung (MID), cao (HIGH). Mỗi dải được nén riêng, nên tiếng kick, bass mạnh không kéo cả vocal và hi-hat nhỏ xuống theo như khi nén cả bài một lần. Bộ chia dải là loại linear-phase: khi cộng ba dải lại, tiếng không bị lệch pha.</p>
+<h2 id="balance">MULTIBAND BALANCE: cân bằng ba dải</h2>
+<figure class="tall"><img src="img/balance.jpg" alt="Khu MULTIBAND BALANCE"><figcaption>Khu MULTIBAND BALANCE: núm Amount và ba thanh nén LOW, MID, HIGH. Cả ba dải đang nằm trong vùng xanh.</figcaption></figure>
+<p><i>Tên cũ ở bản 1.1.x: RADIO READY. Chỉ đổi tên, project cũ mở lên giữ nguyên Amount.</i></p>
+<p>MULTIBAND BALANCE đưa bài về trạng thái <b>cân bằng</b>, sẵn sàng phát. Bên trong là một compressor chia <b>3 dải</b>: trầm (LOW), trung (MID), cao (HIGH). Mỗi dải được nén riêng, nên tiếng kick, bass mạnh không kéo cả vocal và hi-hat nhỏ xuống theo như khi nén cả bài một lần. Bộ chia dải là loại linear-phase: khi cộng ba dải lại, tiếng không bị lệch pha.</p>
 <ul>
   <li><b>Núm Amount</b> (0–100%): vặn lên thì nén nhiều hơn, bài cân và chắc hơn. Plugin bù lại <b>đúng phần</b> độ to bị mất ở từng dải, không đẩy thêm: Amount cao hay thấp, độ to và màu tiếng trầm, trung, cao của bài vẫn giữ như cũ, chỉ có độ cân bằng thay đổi. Muốn đổi màu tiếng thì dùng TONE.</li>
   <li><b>Vạch đỏ từ khoảng 75% trở lên</b> là vùng nén dày. Dùng được cho nhạc cần đặc, cần "đè" (EDM, rock nặng), nhưng dễ làm bài mất lực.</li>
@@ -259,7 +262,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li>Thanh dừng <b>trước ô xanh</b>, chỉ có đèn <span class="c-acc">cam</span>: dải đó bị nén ít hơn bình thường. Thường là dải đó trong mix đang hơi mỏng.</li>
   <li>Thanh chạy <b>qua ô xanh</b> tới đèn <span class="c-red">đỏ</span>: dải đó bị nén nhiều hơn bình thường. Thường là dải đó trong mix đang dư (bass quá to, tiếng trung quá dày).</li>
 </ul>
-<div class="note"><b>THANH HIGH ĐỨNG YÊN LÀ BÌNH THƯỜNG</b>Trên một bài mix thường, dải cao gần như không bị nén. Thanh HIGH chỉ chạy khi dải cao đang gắt, chói (hi-hat, tiếng "s" quá mạnh). Lúc đó RADIO READY nén bớt chỗ gắt đó cho bạn.</div>
+<div class="note"><b>THANH HIGH ĐỨNG YÊN LÀ BÌNH THƯỜNG</b>Trên một bài mix thường, dải cao gần như không bị nén. Thanh HIGH chỉ chạy khi dải cao đang gắt, chói (hi-hat, tiếng "s" quá mạnh). Lúc đó MULTIBAND BALANCE nén bớt chỗ gắt đó cho bạn.</div>
 <p>Ba thanh này giúp bạn kiểm tra <b>cân bằng trầm, trung, cao</b> của bản mix. Một dải đỏ trong khi hai dải kia xanh là dấu hiệu nên giảm dải đó ở kênh gốc (hoặc dùng Bass, Presence, Air ở TONE).</p>
 
 <!-- 7 -->
@@ -278,7 +281,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <figure class="half"><img src="img/space.jpg" alt="Khu SPACE"><figcaption>Khu SPACE: núm Spread, núm Depth, nút BYPASS và meter độ rộng stereo.</figcaption></figure>
 <p>SPACE chỉ đụng tới phần <b>hai bên</b> (side) của bài. Phần giữa (vocal, kick, bass, snare) giữ nguyên chỗ, nên nghe mono bài không đổi.</p>
 <ul>
-  <li><b>Núm Spread</b> (0–100): đẩy side của dải trung và dải cao. Dải cao thoáng và rộng ra. Mặc định 50.</li>
+  <li><b>Núm Spread</b> (0–100): đẩy side của dải trung và dải cao. Dải cao thoáng và rộng ra. Mặc định 0: SPACE không đổi gì tới khi bạn vặn lên.</li>
   <li><b>Núm Depth</b> (0–100): đẩy side của dải <b>low-mid</b> (quanh 300 Hz, từ khoảng 130 Hz tới 700 Hz), tối đa +6 dB. Đây là kỹ thuật "stereo shuffling" của các kỹ sư thu âm kinh điển: phần thân của nhạc cụ lan ra hai bên, bài có chiều sâu và cảm giác phòng thay vì chỉ rộng ở dải cao. Mặc định 0.</li>
   <li>Nút <span class="ui">BYPASS</span>: tắt cả Spread lẫn Depth, giống nút BYPASS của COLOR.</li>
 </ul>
@@ -307,7 +310,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 </ul>
 <h3>Đèn HOT và CLIP</h3>
 <ul>
-  <li><span class="c-hot">HOT</span> sáng dần khi tổng mức nén của COMP, RADIO READY và limiter cộng lại vượt khoảng 3 dB, và sáng hẳn khi tới khoảng 6 dB. Nó báo bài đang bị ép nhiều.</li>
+  <li><span class="c-hot">HOT</span> sáng dần khi tổng mức nén của COMP, MULTIBAND BALANCE và limiter cộng lại vượt khoảng 3 dB, và sáng hẳn khi tới khoảng 6 dB. Nó báo bài đang bị ép nhiều.</li>
   <li><span class="c-red">CLIP</span> sáng khi riêng limiter ép từ 3 dB trở lên. Đây <b>không phải clip thật</b> (limiter vẫn giữ đỉnh dưới 0 dB), mà là lời nhắc: ép nữa dễ nghe thấy méo, mất lực trống.</li>
 </ul>
 <div class="tip"><b>MẸO</b>Đèn CLIP thỉnh thoảng chớp ở cú trống mạnh nhất thì không sao. Nếu nó sáng liên tục, hạ Push xuống 1–2 dB. Trên mix bus, limiter ép khoảng 1–3 dB là đủ để nghe bài to, gọn; phần làm to thật sự để dành cho khâu master.</div>
@@ -325,18 +328,18 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <p>Setting tốt nhất của từng kiểu, được nạp khi bạn chọn kiểu:</p>
 <div class="table-wrap"><table>
   <tr><th>Kiểu</th><th>Attack</th><th>Release</th><th>Ratio</th></tr>
-  <tr><td><span class="ui">PUNCH</span></td><td class="num">30 ms</td><td class="num">0,2 s</td><td class="num">4:1</td></tr>
+  <tr><td><span class="ui">PUNCH</span></td><td class="num">30 ms</td><td class="num">0,1 s</td><td class="num">4:1</td></tr>
   <tr><td><span class="ui">DENSE</span></td><td class="num">30 ms</td><td class="num">Auto</td><td class="num">4:1</td></tr>
-  <tr><td><span class="ui">WARM</span></td><td class="num">0,1 ms</td><td class="num">0,3 s</td><td class="num">4:1</td></tr>
+  <tr><td><span class="ui">WARM</span></td><td class="num">0,1 ms</td><td class="num">Auto</td><td class="num">4:1</td></tr>
 </table></div>
-<p>Amount vẫn quyết định nén bao nhiêu dB, và plugin vẫn tự bù độ to theo cả ba núm này.</p>
+<p>Threshold vẫn quyết định nén bao nhiêu dB, và plugin vẫn tự bù độ to theo cả ba núm này.</p>
 <ul>
   <li>Núm Width (độ rộng cả bài) của bản cũ đã bỏ: muốn rộng hơn thì dùng Spread và Depth ở SPACE, vì chúng không đụng tới dải trầm. Project cũ có chỉnh Width vẫn nghe y như cũ; chọn một preset bất kỳ sẽ đưa nó về 100%.</li>
   <li>Bass, Mid, Treble ở DETAILS của bản cũ nay là ba núm Bass, Presence, Air của <a href="#tone">TONE</a>, với tần số mới. Project cũ mở lên giữ nguyên số dB đã chỉnh; nếu bạn từng chỉnh mạnh, nên nghe lại.</li>
 </ul>
 
 <!-- 11 -->
-<h2 id="so-sanh">A/B, COMPARE và preset</h2>
+<h2 id="so-sanh">A/B, COMPARE, GAIN MATCH và preset</h2>
 <h3>COMPARE: nghe bài gốc ở cùng độ to</h3>
 <figure><img src="img/compare.jpg" alt="Khi bật COMPARE"><figcaption>Khi bật COMPARE, nút đổi thành ORIGINAL và mặt máy có viền cam: bạn đang nghe bài gốc.</figcaption></figure>
 <p>Tai người luôn thấy bản to hơn là bản "hay hơn". Vì vậy so bài trước và sau plugin bằng nút bypass của DAW thường làm bạn chỉnh quá tay. <span class="ui">COMPARE</span> giải quyết chuyện này:</p>
@@ -347,6 +350,16 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li>Độ to được so theo 3 giây gần nhất và chuyển mượt trong khoảng 1 giây, nên đôi khi bạn sẽ nghe mức tiếng trượt nhẹ ngay sau khi bấm. Đó là bình thường.</li>
 </ul>
 <div class="tip"><b>MẸO</b>Nếu bật COMPARE mà bạn thấy bài gốc nghe tự nhiên, thoáng hơn, nghĩa là bạn đang vặn quá tay. Hạ Amount, Drive hoặc Push xuống tới khi bản qua plugin hay hơn rõ ràng.</div>
+
+<h3>GAIN MATCH: so trước và sau ở cùng độ to</h3>
+<p>COMPARE kéo bài gốc lên bằng bản đã xử lý. <span class="ui">GAIN MATCH</span> làm chiều ngược lại và giữ suốt lúc bạn làm việc: plugin tự hạ (hoặc nâng) đầu ra về <b>đúng độ to của bài gốc</b>. Nhờ vậy:</p>
+<ul>
+  <li>Bấm bypass của DAW, bật tắt plugin, hay đổi A/B, bạn đang so <b>tiếng</b>, không phải so to nhỏ. Bản nào vẫn hay hơn ở cùng độ to mới thật sự hay hơn.</li>
+  <li>Khi bật, nút hiện số dB đang bù, ví dụ <span class="ui">MATCH −3.2</span>: plugin đang làm bài to hơn bài gốc 3,2 dB.</li>
+  <li>Độ to được so theo 3 giây gần nhất và chuyển mượt trong khoảng 1 giây. Số LUFS ở thanh dưới vẫn là độ to thật của bản đã xử lý.</li>
+  <li>COMPARE vẫn dùng được khi GAIN MATCH bật: cả hai bản đều ở độ to của bài gốc.</li>
+</ul>
+<div class="note"><b>LƯU Ý</b>GAIN MATCH chỉ để nghe so sánh. <b>Tắt nó trước khi xuất bài</b>, nếu không bài xuất ra sẽ nhỏ đúng bằng phần LOUDNESS đã làm to.</div>
 
 <h3>A/B: hai bộ thiết lập</h3>
 <ul>
@@ -359,7 +372,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <p>Bấm vào tên preset để mở menu, hoặc bấm ◀ ▶ để chuyển nhanh qua từng preset.</p>
 <div class="table-wrap"><table>
   <tr><th>Preset</th><th>Dùng khi</th></tr>
-  <tr><td>Default</td><td>Điểm bắt đầu an toàn: COMP DENSE 40%, Radio Ready, Color, Space đều 50%, Push 0 dB.</td></tr>
+  <tr><td>Default</td><td>Điểm bắt đầu an toàn: COMP DENSE, Threshold −18 dB; Multiband Balance, Color đều 50%; Spread, Depth 0; Push 0 dB.</td></tr>
   <tr><td>Gentle</td><td>Chỉ cần dính nhẹ, giữ tự nhiên (COMP WARM 20%). Hợp ballad, acoustic.</td></tr>
   <tr><td>Punch</td><td>Trống chắc, có lực, thêm chút trầm (COMP PUNCH 50%).</td></tr>
   <tr><td>Warm</td><td>Ấm, tròn hơn, dải cao dịu bớt, có chiều sâu (COMP WARM 45%, Depth 20%).</td></tr>
@@ -381,10 +394,10 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><th>Meter</th><th>Ở đâu</th><th>Cho bạn biết</th></tr>
   <tr><td>Mức vào</td><td>Khu INPUT</td><td>Độ to tiếng đi vào plugin (sau núm Gain), tính bằng LUFS. Đèn xanh là đúng điểm ngọt −18 LUFS. Xem <a href="#input">INPUT</a>.</td></tr>
   <tr><td>Cột đèn COMP</td><td>Khu COMP</td><td>COMP đang nén cả bài bao nhiêu dB (0–6 dB). Xem <a href="#comp">COMP</a>.</td></tr>
-  <tr><td>LOW, MID, HIGH</td><td>Khu RADIO READY</td><td>Mỗi dải đang bị nén bao nhiêu dB (0–3 dB). Vùng viền xanh là mức của một bài cân bằng. Xem <a href="#glue">RADIO READY</a>.</td></tr>
+  <tr><td>LOW, MID, HIGH</td><td>Khu MULTIBAND BALANCE</td><td>Mỗi dải đang bị nén bao nhiêu dB (0–3 dB). Vùng viền xanh là mức của một bài cân bằng. Xem <a href="#balance">MULTIBAND BALANCE</a>.</td></tr>
   <tr><td>Độ rộng</td><td>Khu SPACE</td><td>Bài ở đầu ra rộng cỡ nào. Đỏ là nên nghe thử mono. Xem <a href="#space">SPACE</a>.</td></tr>
   <tr><td>LIMIT, LAST, MAX</td><td>Khu LOUDNESS</td><td>Limiter đang ép bao nhiêu dB, lần ép gần nhất và mạnh nhất. Xem <a href="#loudness">LOUDNESS</a>.</td></tr>
-  <tr><td>HOT, CLIP</td><td>Khu LOUDNESS</td><td>HOT: tổng mức nén (COMP, RADIO READY, limiter) đang nhiều. CLIP: limiter ép từ 3 dB trở lên. Không phải clip thật.</td></tr>
+  <tr><td>HOT, CLIP</td><td>Khu LOUDNESS</td><td>HOT: tổng mức nén (COMP, MULTIBAND BALANCE, limiter) đang nhiều. CLIP: limiter ép từ 3 dB trở lên. Không phải clip thật.</td></tr>
   <tr><td>LUFS</td><td>Thanh dưới</td><td>Độ to của <b>3 giây vừa qua</b> ở đầu ra (short-term). Dùng để so nhanh với bài tham khảo.</td></tr>
   <tr><td>PEAK</td><td>Thanh dưới</td><td>Đỉnh cao nhất ở đầu ra, tính bằng dBFS, giữ lại khoảng 1,5 giây để bạn kịp đọc.</td></tr>
   <tr><td>CPU</td><td>Thanh dưới</td><td>Phần trăm thời gian xử lý plugin đang dùng (trên một nhân CPU).</td></tr>
@@ -401,10 +414,10 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h2 id="meo">Mẹo dùng</h2>
 <ul>
   <li><b>Mix xuyên qua plugin.</b> Đặt LTA 2Bus lên mix bus từ đầu, mix các kênh trong lúc nghe qua nó. Bài sẽ được cân theo tiếng cuối cùng, bạn đỡ phải chỉnh lại khi thêm plugin vào lúc gần xong.</li>
-  <li><b>Gain trước, rồi mới tới các núm khác.</b> Đèn Input chưa xanh thì vùng xanh trên ba thanh RADIO READY không còn đúng nghĩa.</li>
-  <li><b>Vặn từng khu một, bypass để nghe.</b> Chỉnh COMP và RADIO READY xong rồi mới tới COLOR, SPACE. Bấm BYPASS từng khu để nghe khu đó thêm gì.</li>
+  <li><b>Gain trước, rồi mới tới các núm khác.</b> Đèn Input chưa xanh thì vùng xanh trên ba thanh MULTIBAND BALANCE không còn đúng nghĩa.</li>
+  <li><b>Vặn từng khu một, bypass để nghe.</b> Chỉnh COMP và MULTIBAND BALANCE xong rồi mới tới COLOR, SPACE. Bấm BYPASS từng khu để nghe khu đó thêm gì.</li>
   <li><b>Luôn kiểm tra bằng COMPARE.</b> Bản qua plugin phải hay hơn ở cùng độ to, không chỉ to hơn.</li>
-  <li><b>Một dải đỏ trên RADIO READY là lời gợi ý mix.</b> LOW đỏ thường là kick, bass quá to. MID đỏ thường là guitar, keys, pad quá dày. Sửa ở kênh gốc trước khi sửa bằng EQ trên mix bus.</li>
+  <li><b>Một dải đỏ trên MULTIBAND BALANCE là lời gợi ý mix.</b> LOW đỏ thường là kick, bass quá to. MID đỏ thường là guitar, keys, pad quá dày. Sửa ở kênh gốc trước khi sửa bằng EQ trên mix bus.</li>
   <li><b>Gửi bài đi master?</b> Để Push ở 0 hoặc thấp, hạ OUTPUT 1–3 dB, để kỹ sư master có chỗ làm việc. Nếu bạn tự master, có thể đẩy Push cao hơn, nhưng nhìn đèn CLIP và nghe COMPARE.</li>
   <li><b>Nghe mono một lần</b> sau khi chỉnh Spread hay Depth, nhất là khi meter độ rộng có đèn đỏ.</li>
   <li><b>Lưu preset theo thể loại hoặc theo khách</b> để lần sau mở là có ngay điểm bắt đầu quen tay.</li>
@@ -433,7 +446,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h3>Thanh HIGH không bao giờ sáng?</h3>
 <p>Bình thường. Dải cao của một bài mix thường gần như không bị nén. Thanh HIGH chỉ chạy khi dải cao đang gắt.</p>
 <h3>Tôi vặn Amount mà không nghe khác mấy?</h3>
-<p>Có thể mức vào đang thấp (đèn Input cam, TURN UP). Đưa Input về SWEET SPOT trước. Ngoài ra RADIO READY được làm để nén mềm, kiểu "dính" chứ không "bóp", nên khác biệt thường nghe rõ nhất ở độ chắc của trống và độ liền của bài, không phải ở độ to.</p>
+<p>Có thể mức vào đang thấp (đèn Input cam, TURN UP). Đưa Input về SWEET SPOT trước. Ngoài ra MULTIBAND BALANCE được làm để nén mềm, để cân lại chứ không "bóp", nên khác biệt thường nghe rõ nhất ở độ chắc của trống và độ liền của bài, không phải ở độ to.</p>
 <h3>Đèn CLIP sáng, bài có bị vỡ tiếng không?</h3>
 <p>Không. CLIP trong LTA 2Bus nghĩa là limiter đang ép từ 3 dB trở lên; đỉnh ở đầu ra vẫn được giữ dưới 0 dB. Đó là lời nhắc bạn đang ép nhiều, nên nghe lại xem trống còn lực không.</p>
 <h3>Có dùng LTA 2Bus để master được không?</h3>
@@ -453,15 +466,15 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td>Kênh</td><td>Stereo, mono</td></tr>
   <tr><td>CPU</td><td class="num">khoảng 1,2% một nhân ở mặc định (48 kHz, buffer 512, Mac chip Apple)</td></tr>
   <tr><td>Độ trễ</td><td class="num">khoảng 3,8 ms ở 48 kHz (DAW tự bù)</td></tr>
-  <tr><td>Chuỗi xử lý</td><td>Gain → TONE → COMP (cả bài) → chia 3 dải linear-phase → (bão hoà → nén → bão hoà, đẩy side) từng dải → Depth → Push → limiter true-peak → Output</td></tr>
+  <tr><td>Chuỗi xử lý</td><td>Gain → TONE → COMP (cả bài) → chia 3 dải linear-phase → (bão hoà → nén → bão hoà, đẩy side) từng dải → Depth → Push → limiter true-peak → Output → Gain Match (khi bật)</td></tr>
   <tr><td>Ceiling của limiter</td><td class="num">−0,1 dBFS, cố định</td></tr>
   <tr><td>Bão hoà</td><td>Oversampling 4 lần, tách riêng từng dải</td></tr>
   <tr><td>Điểm ngọt mức vào</td><td class="num">−18 LUFS (±3)</td></tr>
-  <tr><td>Khoảng chỉnh</td><td>Gain, Output: ±12 dB · COMP Amount, Radio Ready Amount, Drive, Spread, Depth: 0–100% · Push: 0 tới +12 dB · Bass, Presence, Air: ±6 dB · COMP Attack 0,1–30 ms, Release 0,1–1,2 s hoặc Auto, Ratio 1,5–10:1</td></tr>
+  <tr><td>Khoảng chỉnh</td><td>Gain, Output: ±12 dB · COMP Threshold: 0 tới −30 dB · Multiband Balance Amount, Drive, Spread, Depth: 0–100% · Push: 0 tới +12 dB · Bass, Presence, Air: ±6 dB · COMP Attack 0,1–30 ms, Release 0,1–1,2 s hoặc Auto, Ratio 1,5–10:1</td></tr>
 </table></div>
 <p>Số CPU và độ trễ đo bằng công cụ đo nội bộ của Luân Trần Audio, với tiếng ồn stereo 10 giây, lấy trung vị 7 lần.</p>
 
-<footer>LTA 2Bus · Luân Trần Audio · Hướng dẫn sử dụng bản 1.2.0</footer>
+<footer>LTA 2Bus · Luân Trần Audio · Hướng dẫn sử dụng bản 1.2.1</footer>
 </div>
 </body>
 </html>
