@@ -1,7 +1,7 @@
 {
   "version": "2.2.4",
   "notes": "- Sửa lỗi chọn thư mục bài hát xong lại quay về màn hình đầu, xảy ra trên một số máy.",
-  "pub_date": "2026-12-11T09:58:14.882Z",
+  "pub_date": "2026-12-11T10:04:14.271Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmpocXQ5WU5qY3IrM2R5VTYybURYQ0hjc0FySjA0am0vb3hQcU9XRW9zMjg1dGhWUmhQMThuNnZuRy9rQk1QTXZHdjNaYWZEeWJ6eDlWOEZDOVR0ZFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgzMDkxCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuNAplWFBrazZTY2dqck16WmFtcXFSMTZUaW5aZ2dDY3lXYWxUVEV2aUc1b0pKSWdTSUhneGhJTWN0UXlFSmRFU2R3dkVQYXN4VnFRQUI3N2crL1Y3VDlBQT09Cg==",
@@ -10,6 +10,10 @@
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmpocXQ5WU5qY3IrM2R5VTYybURYQ0hjc0FySjA0am0vb3hQcU9XRW9zMjg1dGhWUmhQMThuNnZuRy9rQk1QTXZHdjNaYWZEeWJ6eDlWOEZDOVR0ZFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgzMDkxCWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuNAplWFBrazZTY2dqck16WmFtcXFSMTZUaW5aZ2dDY3lXYWxUVEV2aUc1b0pKSWdTSUhneGhJTWN0UXlFSmRFU2R3dkVQYXN4VnFRQUI3N2crL1Y3VDlBQT09Cg==",
       "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.4_mac_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm9FNlhkcDFzYmNXTGZLaEJZbkJZc1o0Q01uM1pnTjhvZXRPeDdZbzZ1WDZWOGRmdURtd3VQc2lvK1VOaDR2ZEVPcFo5SzVFTVk4RE00akxkSHhyaFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgzNDUwCWZpbGU6TWl4IFJlYWR5XzIuMi40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjIuNApoTmNsd3IxUGlsUDZYUHd1NW5wMGd1RnVvdnQvK05zZ1dRdzlTSVRWMU5SS1VCa1VTalFtdE01bC9aTGVvS0I1czFza25RS0I4WVl1dFpyMFc0M3NEdz09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.4_win_x64-setup.exe"
     }
   }
 }
