@@ -16,10 +16,10 @@
     },
     {
       "id": "lta2bus",
-      "version": "1.2.3",
-      "notes": "COMP: PUNCH, DENSE, WARM giờ có màu tiếng riêng khớp máy gốc (bass dày ở PUNCH, sạch ở DENSE, ấm kiểu đèn ở WARM). COLOR từ 50% tới 100% đậm dần và nghe rõ, nhấn mid/high. Thử ổn thì bấm Báo lỗi, gõ OK.",
-      "macos": "beta/files/lta2bus_1.2.3_mac.pkg",
-      "windows": "beta/files/lta2bus_1.2.3_win.exe"
+      "version": "1.2.4",
+      "notes": "Bỏ khu LOUDNESS: cuối chuỗi chỉ còn lớp chống clip −0.1 dBFS (project cũ có vặn Push sẽ nhỏ hơn, cần to thì đặt limiter phía sau). COMP thành module lớn có đồng hồ VU riêng cho PUNCH, DENSE, WARM; Attack, Release, Ratio đưa ra ngoài. TONE thành cột dọc Air, Presence, Bass. Thử ổn thì bấm Báo lỗi, gõ OK.",
+      "macos": "beta/files/lta2bus_1.2.4_mac.pkg",
+      "windows": "beta/files/lta2bus_1.2.4_win.exe"
     }
   ]
 }
