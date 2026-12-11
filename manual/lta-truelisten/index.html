@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LTA True Listen – Hướng dẫn sử dụng</title>
+<style>
+:root {
+  --bg: #0b0b0b; --panel: #141414; --panel2: #1a1a1a; --line: rgba(255,255,255,.08);
+  --text: #f1ebdd; --mid: #c3bcae; --dim: #8a9099; --accent: #ff5a3c; --accentHi: #ffb09a;
+  --green: #5bd68a; --warn: #ff9a1f; --danger: #ff2b2b; --hot: #ffc247;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 400 16px/1.65 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif; }
+a { color: var(--accentHi); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 80px; }
+header.hero { padding: 56px 0 28px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.eyebrow { font: 800 12px/1 -apple-system, sans-serif; letter-spacing: .3em; color: var(--accent); }
+h1 { font: 900 clamp(40px, 8vw, 64px)/1.02 -apple-system, "Inter", sans-serif; letter-spacing: -.02em; margin: 14px 0 12px; }
+h1 b { color: var(--accent); }
+.lead { color: var(--mid); font-size: 18px; max-width: 640px; margin: 0; }
+.meta { color: var(--dim); font-size: 13px; margin-top: 14px; }
+nav.toc { margin: 28px 0 8px; padding: 18px 20px; background: var(--panel); border-radius: 12px; border: 1px solid var(--line); }
+nav.toc b { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .22em; color: var(--dim); margin-bottom: 12px; }
+nav.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 28px; font-size: 15px; }
+nav.toc li { margin: 3px 0; break-inside: avoid; }
+nav.toc a { color: var(--text); text-decoration: none; }
+nav.toc a:hover { color: var(--accentHi); }
+h2 { font: 800 26px/1.2 -apple-system, "Inter", sans-serif; margin: 56px 0 14px; padding-top: 8px; display: flex; align-items: center; gap: 12px; }
+h2::before { content: ""; width: 4px; height: 22px; border-radius: 2px; background: var(--accent); flex: none; }
+h3 { font: 700 18px/1.3 -apple-system, "Inter", sans-serif; margin: 30px 0 8px; color: var(--text); }
+p, li { color: #e4ddcf; }
+ul, ol { padding-left: 22px; }
+li { margin: 5px 0; }
+.ui { font: 800 .78em/1 -apple-system, sans-serif; letter-spacing: .12em; padding: 3px 7px; border-radius: 5px;
+  background: #222; border: 1px solid rgba(255,255,255,.12); color: var(--text); white-space: nowrap; }
+.c-green { color: var(--green); font-weight: 700; } .c-warn { color: var(--warn); font-weight: 700; }
+.c-red { color: var(--danger); font-weight: 700; } .c-acc { color: var(--accent); font-weight: 700; } .c-hot { color: var(--hot); font-weight: 700; }
+figure { margin: 18px 0 8px; }
+figure img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+figure.phone { max-width: 340px; }
+figure.crop-s { max-width: 560px; }
+.pair > div { display: flex; gap: 12px; }
+.pair img { width: calc(50% - 6px); }
+figcaption { color: var(--dim); font-size: 13px; margin-top: 8px; }
+.tip, .note { padding: 14px 16px; border-radius: 10px; margin: 16px 0; font-size: 15px; }
+.tip { background: rgba(91,214,138,.07); border: 1px solid rgba(91,214,138,.3); }
+.note { background: rgba(255,154,31,.07); border: 1px solid rgba(255,154,31,.35); }
+.tip > b:first-child, .note > b:first-child { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .2em; margin-bottom: 8px; }
+.tip > b:first-child { color: var(--green); } .note > b:first-child { color: var(--warn); }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 520px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 800 11px/1.2 -apple-system, sans-serif; letter-spacing: .16em; color: var(--dim); text-transform: uppercase; }
+td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 10px 0 10px 48px; border-bottom: 1px solid var(--line); margin: 0; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 10px; width: 30px; height: 30px; border-radius: 50%;
+  border: 1.5px solid var(--accent); color: var(--accent); font: 800 14px/27px -apple-system, sans-serif; text-align: center; }
+.review { margin-top: 64px; padding: 20px 22px; border-radius: 12px; border: 1px dashed rgba(255,90,60,.55); background: rgba(255,90,60,.05); }
+.review h2 { margin-top: 0; font-size: 20px; }
+footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (max-width: 640px) { nav.toc ol { columns: 1; } h2 { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">LUÂN TRẦN AUDIO · HƯỚNG DẪN SỬ DỤNG</div>
+  <h1>LTA <b>TRUE LISTEN</b></h1>
+  <p class="lead">Tai nghe nào cũng có "màu" riêng: chỗ thừa bass, chỗ gắt treble. LTA True Listen sửa lại để tai nghe của bạn phát phẳng như một hệ thống chuẩn. Nhờ vậy, cái bạn nghe khi mix cũng là cái người nghe nhận được.</p>
+  <div class="meta">Phiên bản 1.0.1 · Mac (VST3, AU) · Windows (VST3) · <a href="en.html">English</a></div>
+</header>
+
+<nav class="toc">
+  <b>MỤC LỤC</b>
+  <ol>
+    <li><a href="#cai-dat">Cài đặt và đăng nhập</a></li>
+    <li><a href="#bat-dau">Bắt đầu trong 1 phút</a></li>
+    <li><a href="#vi-tri">Đặt plugin ở đâu</a></li>
+    <li><a href="#giao-dien">Các phần trên màn hình</a></li>
+    <li><a href="#headphone">HEADPHONE: chọn tai nghe</a></li>
+    <li><a href="#do-thi">Đọc đồ thị</a></li>
+    <li><a href="#correction">CORRECTION: bật, tắt</a></li>
+    <li><a href="#headroom">SAFE HEADROOM: không bao giờ clip</a></li>
+    <li><a href="#khac">Cỡ giao diện, cập nhật</a></li>
+    <li><a href="#faq">Câu hỏi thường gặp</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+<h2 id="cai-dat">Cài đặt và đăng nhập</h2>
+<p>Cách dễ nhất là cài qua <b>LTA Hub</b>: mở Hub, tìm LTA True Listen, bấm cài. Khi có bản mới, Hub sẽ báo để bạn cập nhật.</p>
+<div class="table-wrap"><table>
+  <tr><th>Máy</th><th>Định dạng plugin</th><th>Ghi chú</th></tr>
+  <tr><td>Mac (macOS 11 trở lên)</td><td>VST3, AU</td><td>Chạy trên cả chip Apple (M1, M2…) và Intel</td></tr>
+  <tr><td>Windows 10, 11 (64-bit)</td><td>VST3</td><td></td></tr>
+</table></div>
+<p>Bản cho Pro Tools (AAX) sẽ có ở bản sau.</p>
+<p><b>Đăng nhập:</b> chỉ đăng nhập một lần trong <b>LTA Hub</b>, mọi plugin và app LTA đều dùng chung. Khi chưa đăng nhập, plugin hiện lớp phủ "Sign in to LTA Hub to continue" với nút <span class="ui">Open LTA Hub</span> (chưa có Hub thì nút mở trang tải Hub). Đăng nhập xong trong Hub, lớp phủ tự tắt sau khoảng 1 giây.</p>
+<div class="note"><b>LƯU Ý</b>Khi bị phủ, tiếng vẫn đi qua và project của bạn vẫn phát đúng như đã lưu; chỉ giao diện bị khoá. Không có mạng vẫn dùng được, miễn là máy kết nối mạng ít nhất một lần mỗi 30 ngày.</div>
+
+<!-- 2 -->
+<h2 id="bat-dau">Bắt đầu trong 1 phút</h2>
+<ol class="steps">
+  <li>Chèn LTA True Listen vào <b>slot cuối cùng</b> trên đường bạn nghe (master, hoặc tốt hơn là bus nghe riêng, xem <a href="#vi-tri">Đặt plugin ở đâu</a>).</li>
+  <li>Bấm ô tên tai nghe ở trên cùng, chọn đúng hãng và model tai nghe bạn đang đeo.</li>
+  <li>Núm <span class="ui">CORRECTION</span> đang ở <span class="ui">ON</span>, đèn xanh sáng, chữ <span class="c-green">FLAT</span>: tai nghe đã được sửa phẳng.</li>
+  <li>Bấm vào núm CORRECTION để tắt rồi bật lại, nghe sự khác biệt. Tắt và bật phát cùng một âm lượng nên so sánh được công bằng.</li>
+  <li><b>Trước khi xuất file</b>, nhớ tắt plugin nếu nó nằm trên master. True Listen dùng để <b>nghe</b>, không phải để in vào bài.</li>
+</ol>
+<div class="tip"><b>MẸO</b>Lần đầu bật lên, bạn có thể thấy tai nghe "lạ", nhất là khi đã quen nghe nó lâu. Hãy nghe vài bài quen thuộc trong 10–15 phút để tai làm quen với âm thanh phẳng.</div>
+
+<!-- 3 -->
+<h2 id="vi-tri">Đặt plugin ở đâu</h2>
+<p>True Listen sửa âm thanh <b>đi vào tai nghe</b>, nên nó phải nằm ở <b>cuối cùng</b>, sau mọi plugin khác. Có hai cách:</p>
+<div class="table-wrap"><table>
+  <tr><th>Cách</th><th>Ưu điểm</th><th>Cần nhớ</th></tr>
+  <tr><td><b>Bus nghe riêng</b> (khuyên dùng)<br>Studio One: Listen Bus · Cubase, Nuendo: Control Room · Reaper: Monitoring FX</td><td>Chỉ ảnh hưởng tai nghe. File xuất ra không bao giờ bị dính correction.</td><td>Không phải DAW nào cũng có bus này.</td></tr>
+  <tr><td><b>Slot cuối của master</b></td><td>DAW nào cũng làm được.</td><td><b>Tắt plugin trước khi xuất file</b> (bounce, export, mixdown).</td></tr>
+</table></div>
+<div class="note"><b>LƯU Ý</b>Khi nghe bằng loa, hãy tắt plugin. Correction được tính riêng cho tai nghe đã chọn, bật khi nghe loa sẽ làm sai âm thanh.</div>
+<p>Plugin có <b>độ trễ 0</b> nên bạn có thể để nó bật cả lúc thu âm. Nó cũng rất nhẹ, chỉ khoảng 0,25% một nhân CPU.</p>
+
+<!-- 4 -->
+<h2 id="giao-dien">Các phần trên màn hình</h2>
+<figure><img src="img/main.jpg" alt="Giao diện chính LTA True Listen"><figcaption>Giao diện chính.</figcaption></figure>
+<div class="table-wrap"><table>
+  <tr><th>Vị trí</th><th>Có gì</th></tr>
+  <tr><td>Trên cùng</td><td>Ô chọn tai nghe, cỡ giao diện.</td></tr>
+  <tr><td>Bên trái: <span class="ui">HEADPHONE</span></td><td>Đồ thị tai nghe, correction và âm thanh bạn nghe được.</td></tr>
+  <tr><td>Giữa: <span class="ui">CORRECTION</span></td><td>Núm bật, tắt correction, đèn và trạng thái <span class="c-green">FLAT</span> / BYPASS.</td></tr>
+  <tr><td>Bên phải: <span class="ui">SAFE HEADROOM</span></td><td>Nút ON / OFF, núm mức hạ âm lượng, đèn báo và mức đang hạ.</td></tr>
+  <tr><td>Dưới cùng</td><td>Phiên bản và <span class="ui">PEAK</span>, mức đỉnh ở đầu ra của plugin.</td></tr>
+</table></div>
+
+<!-- 5 -->
+<h2 id="headphone">HEADPHONE: chọn tai nghe</h2>
+<p>Bấm ô tên tai nghe ở trên cùng để mở danh sách. Tai nghe được xếp theo hãng: rê chuột vào tên hãng rồi chọn model.</p>
+<ul>
+  <li>Chọn <b>đúng model</b> bạn đang đeo. Các model cùng hãng có thể phát rất khác nhau.</li>
+  <li>Dòng dưới ô tên ghi nguồn số đo của tai nghe đó, ví dụ <b>MEASUREMENT: ORATORY1990</b>.</li>
+  <li>Mỗi project lưu tai nghe đã chọn. Mở lại project là plugin nhớ.</li>
+</ul>
+
+<!-- 6 -->
+<h2 id="do-thi">Đọc đồ thị</h2>
+<figure><img src="img/graph.jpg" alt="Đồ thị HEADPHONE"><figcaption>Ba đường trên đồ thị. Trục ngang là tần số (trầm bên trái, cao bên phải), trục dọc là dB.</figcaption></figure>
+<div class="table-wrap"><table>
+  <tr><th>Đường</th><th>Nghĩa là</th></tr>
+  <tr><td><b>HEADPHONE</b> (xám)</td><td>Tai nghe tự phát ra thế nào. Chỗ cao hơn 0 là tai nghe đang thừa, chỗ thấp hơn là đang thiếu.</td></tr>
+  <tr><td><span class="c-acc">CORRECTION</span> (cam)</td><td>Plugin sửa bao nhiêu ở từng tần số. Nó là hình ngược lại của đường tai nghe.</td></tr>
+  <tr><td><span class="c-green">WHAT YOU HEAR</span> (xanh)</td><td>Cái tai bạn thật sự nghe được. Khi correction bật, đường này gần như thẳng: tai nghe đã phẳng.</td></tr>
+</table></div>
+<p>Bấm vào tên từng đường ở chú thích để <b>ẩn hoặc hiện</b> đường đó. Khi tắt correction, đường cam mờ đi và đường xanh trùng với đường tai nghe.</p>
+
+<!-- 7 -->
+<h2 id="correction">CORRECTION: bật, tắt</h2>
+<figure class="crop-s pair"><div><img src="img/correction-off.jpg" alt="CORRECTION ở OFF"><img src="img/correction-on.jpg" alt="CORRECTION ở ON"></div><figcaption>Bên trái: OFF (BYPASS). Bên phải: ON (FLAT), đèn xanh sáng.</figcaption></figure>
+<ul>
+  <li>Núm chỉ có hai nấc: <span class="ui">OFF</span> bên trái, <span class="ui">ON</span> bên phải. <b>Bấm vào núm</b> là nó xoay sang nấc kia.</li>
+  <li><span class="c-green">FLAT</span>: đang sửa, tai nghe phát phẳng. <b>BYPASS</b>: không sửa, bạn nghe tai nghe như gốc.</li>
+  <li>Tắt và bật phát <b>cùng một âm lượng</b> (cùng mức hạ của Safe Headroom). Bạn so được đúng khác biệt về màu tiếng, không bị đánh lừa vì bên nào to hơn.</li>
+  <li><b>NO PROFILE</b>: chưa chọn tai nghe, âm thanh đi qua nguyên vẹn.</li>
+</ul>
+<p>Correction dùng bộ lọc <b>minimum phase</b>: không có độ trễ và không có tiếng "vọng trước" (pre-ringing).</p>
+
+<!-- 8 -->
+<h2 id="headroom">SAFE HEADROOM: không bao giờ clip</h2>
+<p>Để làm phẳng, correction phải <b>nâng</b> một vài dải tần lên (ví dụ chỗ tai nghe thiếu bass). Nếu bài đã sát 0 dB, phần được nâng có thể bị clip (vỡ tiếng). Safe Headroom hạ âm lượng tổng xuống đúng bằng mức được nâng, nên không bao giờ clip.</p>
+<figure class="crop-s"><img src="img/headroom.jpg" alt="SAFE HEADROOM"><figcaption>Safe Headroom đang bật, núm ở mức khuyến nghị (tam giác xanh), đèn xanh.</figcaption></figure>
+<ul>
+  <li><span class="ui">ON</span> / <span class="ui">OFF</span>: bấm để bật, tắt. Khi bật, núm tự về <b>mức khuyến nghị</b> cho tai nghe đang chọn, được đánh dấu bằng <b>tam giác xanh</b> trên vòng núm. Mức này bằng mức nâng lớn nhất của correction.</li>
+  <li><b>Núm</b>: vặn để hạ nhiều hơn hoặc ít hơn, từ 0 tới 12 dB. Số <b>LEVEL</b> dưới nút ON cho biết âm lượng đang được hạ bao nhiêu.</li>
+  <li><b>Đổi tai nghe</b> khi đang bật: núm theo mức khuyến nghị mới, và giữ phần bạn đã vặn thêm hoặc bớt.</li>
+</ul>
+<div class="table-wrap"><table>
+  <tr><th>Đèn dưới núm</th><th>Nghĩa là</th></tr>
+  <tr><td><span class="c-green">Xanh</span></td><td>Hạ đủ, không thể clip.</td></tr>
+  <tr><td><span class="c-warn">Cam</span></td><td>Hạ ít hơn mức khuyến nghị. Bài to có thể bị clip.</td></tr>
+  <tr><td><span class="c-red">Đỏ nháy</span></td><td>Đang clip ở đầu ra. Vặn núm lên hoặc bật Safe Headroom.</td></tr>
+</table></div>
+<figure class="crop-s pair"><div><img src="img/headroom-low.jpg" alt="Hạ ít hơn khuyến nghị"><img src="img/headroom-clip.jpg" alt="Tắt và đang clip"></div><figcaption>Bên trái: hạ ít hơn khuyến nghị, đèn cam. Bên phải: Safe Headroom tắt và đang clip, chữ CLIP màu đỏ.</figcaption></figure>
+<p>Khi tắt Safe Headroom, núm mờ đi, chữ ghi <b>FULL</b> (không hạ). Nếu đầu ra vượt 0 dB, chữ đổi thành <span class="c-red">CLIP</span>.</p>
+<div class="tip"><b>MẸO</b>Âm lượng nhỏ đi vài dB là bình thường. Hãy vặn to volume của card âm thanh hoặc ampli tai nghe để bù lại, đừng tắt Safe Headroom.</div>
+
+<!-- 9 -->
+<h2 id="khac">Cỡ giao diện, cập nhật</h2>
+<ul>
+  <li><b>Cỡ giao diện:</b> bấm ô phần trăm ở góc phải trên, chọn 70%, 85%, 100%, 125% hoặc 150%. Màn hình laptop nhỏ thì chọn cỡ nhỏ, màn hình lớn chọn cỡ lớn.</li>
+  <li><b>Cập nhật:</b> khi có bản mới, thanh trên hiện nhãn "Update" kèm số phiên bản. Bấm vào để tải về và cài. Bạn cũng có thể cập nhật bằng LTA Hub.</li>
+  <li><b>PEAK</b> ở góc phải dưới: mức đỉnh ở đầu ra plugin. Số đỏ nghĩa là đang vượt 0 dB.</li>
+</ul>
+
+<!-- 10 -->
+<h2 id="faq">Câu hỏi thường gặp</h2>
+<h3>Có nên để True Listen khi xuất file?</h3>
+<p>Không. Plugin sửa riêng cho tai nghe của bạn. Nếu để trong file xuất, bài sẽ bị "sửa ngược" trên mọi hệ thống khác. Hãy đặt nó trên bus nghe riêng, hoặc tắt trước khi xuất.</p>
+<h3>Bật lên thấy nhỏ tiếng hơn?</h3>
+<p>Đó là Safe Headroom đang hạ âm lượng để không clip. Tắt và bật correction vẫn cùng mức nên so sánh không bị ảnh hưởng. Vặn to volume tai nghe để bù.</p>
+<h3>Nghe lạ, thiếu bass hoặc thiếu sáng so với trước?</h3>
+<p>Đó thường là cái "màu" cũ của tai nghe vừa được bỏ đi. Nghe vài bài quen thuộc khoảng 10–15 phút để tai làm quen. Nhìn đồ thị để biết tai nghe của bạn vốn thừa, thiếu ở đâu.</p>
+<h3>Không thấy tai nghe của tôi trong danh sách?</h3>
+<p>Đừng chọn một model "gần giống": mỗi model phát khác nhau. Hãy báo tên model cho Luân Trần Audio để được thêm vào các bản sau.</p>
+<h3>Số đo tai nghe lấy từ đâu?</h3>
+<p>Từ số đo công khai của oratory1990 (đo bằng giàn đo chuẩn GRAS), được gom trong dự án AutoEQ. Luân Trần Audio tự tính đường correction từ số đo đó theo đích LTA Studio, dựa trên đích Harman over-ear 2018. Chi tiết ghi trong file CREDITS.txt ở thư mục profile.</p>
+<h3>Tai nghe không dây, chống ồn thì sao?</h3>
+<p>Tai nghe Bluetooth có độ trễ riêng và thường tự xử lý âm thanh bên trong (chống ồn, EQ của app). Để kết quả chính xác, hãy dùng tai nghe có dây và tắt EQ trong app của tai nghe nếu có.</p>
+<h3>Dùng được cho loa không?</h3>
+<p>Bản này chỉ sửa tai nghe. Sửa âm cho phòng và loa (đo bằng micro) sẽ có ở bản sau.</p>
+<h3>Plugin có gây trễ, có nặng máy không?</h3>
+<p>Không có độ trễ, dùng được cả lúc thu âm. CPU khoảng 0,25% một nhân.</p>
+
+<footer>LTA True Listen · Luân Trần Audio · Hướng dẫn sử dụng bản 1.0.1</footer>
+</div>
+</body>
+</html>

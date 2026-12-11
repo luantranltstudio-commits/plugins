@@ -120,6 +120,57 @@
       }
     },
     {
+      "id": "lta-truelisten",
+      "name": "LTA True Listen",
+      "kind": "plugin",
+      "icon": "headphones",
+      "color": "#ff5a3c",
+      "category": {
+        "vi": "Listening Correction",
+        "en": "Listening Correction"
+      },
+      "tagline": {
+        "vi": "Sửa tai nghe về phẳng, nghe đúng cái người nghe nhận được",
+        "en": "Flatten your headphones so you hear what your listeners hear"
+      },
+      "description": {
+        "vi": "Tai nghe nào cũng có màu riêng: chỗ thừa bass, chỗ gắt treble. LTA True Listen sửa tai nghe của bạn về đáp tuyến chuẩn để mix trên tai nghe đáng tin hơn. Chọn tai nghe, bật Correction là xong.",
+        "en": "Every pair of headphones has its own colour: too much bass here, harsh treble there. LTA True Listen corrects your headphones to a reference response so your headphone mixes translate. Pick your model, turn Correction on, done."
+      },
+      "features": {
+        "vi": [
+          "88 mẫu tai nghe studio, số đo công khai của oratory1990",
+          "Bật/tắt cùng âm lượng để so sánh công bằng",
+          "Safe Headroom tự hạ mức, không bao giờ clip",
+          "Đồ thị tai nghe, correction và âm bạn nghe được",
+          "Độ trễ 0, khoảng 0,25% CPU: để bật cả lúc thu"
+        ],
+        "en": [
+          "88 studio headphone models, from oratory1990's public measurements",
+          "Level-matched on/off for a fair comparison",
+          "Safe Headroom turns the level down so it never clips",
+          "See the headphone, the correction and what you hear on one graph",
+          "Zero latency, about 0.25% CPU: leave it on while tracking"
+        ]
+      },
+      "formats": [
+        "VST3",
+        "AU"
+      ],
+      "bundle": "LTA True Listen",
+      "feed": "updates/lta-truelisten.json",
+      "feed_kind": "plugin",
+      "pkg_ids": [
+        "com.luantranaudio.lta-truelisten.vst3",
+        "com.luantranaudio.lta-truelisten.au",
+        "com.luantranaudio.lta-truelisten.profiles"
+      ],
+      "manual": {
+        "vi": "https://luantranltstudio-commits.github.io/plugins/manual/lta-truelisten/",
+        "en": "https://luantranltstudio-commits.github.io/plugins/manual/lta-truelisten/en.html"
+      }
+    },
+    {
       "id": "mixready",
       "name": "Mix Ready",
       "kind": "app",

@@ -1,0 +1,7 @@
+{
+  "version": "1.0.1",
+  "notes": "First public release: headphone correction for 88 studio headphones (public oratory1990 measurements), zero latency, Safe Headroom so it never clips.",
+  "notes_vi": "Bản công khai đầu tiên: hiệu chỉnh 88 mẫu tai nghe studio (số đo công khai oratory1990), độ trễ 0, Safe Headroom chống clip.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTATrueListen_mac.pkg?v=1.0.1",
+  "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTATrueListen_win_setup.exe?v=1.0.1"
+}

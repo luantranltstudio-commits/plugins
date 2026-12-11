@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LTA True Listen – User Manual</title>
+<style>
+:root {
+  --bg: #0b0b0b; --panel: #141414; --panel2: #1a1a1a; --line: rgba(255,255,255,.08);
+  --text: #f1ebdd; --mid: #c3bcae; --dim: #8a9099; --accent: #ff5a3c; --accentHi: #ffb09a;
+  --green: #5bd68a; --warn: #ff9a1f; --danger: #ff2b2b; --hot: #ffc247;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 400 16px/1.65 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif; }
+a { color: var(--accentHi); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 80px; }
+header.hero { padding: 56px 0 28px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.eyebrow { font: 800 12px/1 -apple-system, sans-serif; letter-spacing: .3em; color: var(--accent); }
+h1 { font: 900 clamp(40px, 8vw, 64px)/1.02 -apple-system, "Inter", sans-serif; letter-spacing: -.02em; margin: 14px 0 12px; }
+h1 b { color: var(--accent); }
+.lead { color: var(--mid); font-size: 18px; max-width: 640px; margin: 0; }
+.meta { color: var(--dim); font-size: 13px; margin-top: 14px; }
+nav.toc { margin: 28px 0 8px; padding: 18px 20px; background: var(--panel); border-radius: 12px; border: 1px solid var(--line); }
+nav.toc b { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .22em; color: var(--dim); margin-bottom: 12px; }
+nav.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 28px; font-size: 15px; }
+nav.toc li { margin: 3px 0; break-inside: avoid; }
+nav.toc a { color: var(--text); text-decoration: none; }
+nav.toc a:hover { color: var(--accentHi); }
+h2 { font: 800 26px/1.2 -apple-system, "Inter", sans-serif; margin: 56px 0 14px; padding-top: 8px; display: flex; align-items: center; gap: 12px; }
+h2::before { content: ""; width: 4px; height: 22px; border-radius: 2px; background: var(--accent); flex: none; }
+h3 { font: 700 18px/1.3 -apple-system, "Inter", sans-serif; margin: 30px 0 8px; color: var(--text); }
+p, li { color: #e4ddcf; }
+ul, ol { padding-left: 22px; }
+li { margin: 5px 0; }
+.ui { font: 800 .78em/1 -apple-system, sans-serif; letter-spacing: .12em; padding: 3px 7px; border-radius: 5px;
+  background: #222; border: 1px solid rgba(255,255,255,.12); color: var(--text); white-space: nowrap; }
+.c-green { color: var(--green); font-weight: 700; } .c-warn { color: var(--warn); font-weight: 700; }
+.c-red { color: var(--danger); font-weight: 700; } .c-acc { color: var(--accent); font-weight: 700; } .c-hot { color: var(--hot); font-weight: 700; }
+figure { margin: 18px 0 8px; }
+figure img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+figure.phone { max-width: 340px; }
+figure.crop-s { max-width: 560px; }
+.pair > div { display: flex; gap: 12px; }
+.pair img { width: calc(50% - 6px); }
+figcaption { color: var(--dim); font-size: 13px; margin-top: 8px; }
+.tip, .note { padding: 14px 16px; border-radius: 10px; margin: 16px 0; font-size: 15px; }
+.tip { background: rgba(91,214,138,.07); border: 1px solid rgba(91,214,138,.3); }
+.note { background: rgba(255,154,31,.07); border: 1px solid rgba(255,154,31,.35); }
+.tip > b:first-child, .note > b:first-child { display: block; font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .2em; margin-bottom: 8px; }
+.tip > b:first-child { color: var(--green); } .note > b:first-child { color: var(--warn); }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 520px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 800 11px/1.2 -apple-system, sans-serif; letter-spacing: .16em; color: var(--dim); text-transform: uppercase; }
+td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 10px 0 10px 48px; border-bottom: 1px solid var(--line); margin: 0; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 10px; width: 30px; height: 30px; border-radius: 50%;
+  border: 1.5px solid var(--accent); color: var(--accent); font: 800 14px/27px -apple-system, sans-serif; text-align: center; }
+.review { margin-top: 64px; padding: 20px 22px; border-radius: 12px; border: 1px dashed rgba(255,90,60,.55); background: rgba(255,90,60,.05); }
+.review h2 { margin-top: 0; font-size: 20px; }
+footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (max-width: 640px) { nav.toc ol { columns: 1; } h2 { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">LUÂN TRẦN AUDIO · USER MANUAL</div>
+  <h1>LTA <b>TRUE LISTEN</b></h1>
+  <p class="lead">Every pair of headphones has its own "colour": too much bass here, harsh treble there. LTA True Listen corrects it so your headphones play flat, like a reference system. What you hear while mixing is what your listeners get.</p>
+  <div class="meta">Version 1.0.1 · Mac (VST3, AU) · Windows (VST3) · <a href="index.html">Tiếng Việt</a></div>
+</header>
+
+<nav class="toc">
+  <b>CONTENTS</b>
+  <ol>
+    <li><a href="#install">Install and sign in</a></li>
+    <li><a href="#start">Start in 1 minute</a></li>
+    <li><a href="#where">Where to put the plugin</a></li>
+    <li><a href="#screen">What's on the screen</a></li>
+    <li><a href="#headphone">HEADPHONE: choose your headphones</a></li>
+    <li><a href="#graph">Reading the graph</a></li>
+    <li><a href="#correction">CORRECTION: on, off</a></li>
+    <li><a href="#headroom">SAFE HEADROOM: never clips</a></li>
+    <li><a href="#more">Window size, updates</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+<h2 id="install">Install and sign in</h2>
+<p>The easiest way is <b>LTA Hub</b>: open Hub, find LTA True Listen and click install. When a new version is out, Hub tells you so you can update.</p>
+<div class="table-wrap"><table>
+  <tr><th>Computer</th><th>Plugin formats</th><th>Notes</th></tr>
+  <tr><td>Mac (macOS 11 or later)</td><td>VST3, AU</td><td>Runs on Apple silicon (M1, M2…) and Intel</td></tr>
+  <tr><td>Windows 10, 11 (64-bit)</td><td>VST3</td><td></td></tr>
+</table></div>
+<p>A Pro Tools version (AAX) will come in a later release.</p>
+<p><b>Sign in:</b> you sign in once, in <b>LTA Hub</b>, and every LTA plugin and app uses it. Until then the plugin shows a "Sign in to LTA Hub to continue" cover with an <span class="ui">Open LTA Hub</span> button (without the Hub it opens the Hub download page). Once you sign in to the Hub, the cover goes away within about a second.</p>
+<div class="note"><b>NOTE</b>While the cover is up, audio keeps flowing and your project plays back exactly as saved; only the interface is locked. It works offline too, as long as the computer goes online at least once every 30 days.</div>
+
+<!-- 2 -->
+<h2 id="start">Start in 1 minute</h2>
+<ol class="steps">
+  <li>Insert LTA True Listen in the <b>last slot</b> of the path you listen to (the master, or better a separate listening bus, see <a href="#where">Where to put the plugin</a>).</li>
+  <li>Click the headphone name at the top and choose the brand and model you are wearing.</li>
+  <li>The <span class="ui">CORRECTION</span> knob is at <span class="ui">ON</span>, the green light is lit and the status reads <span class="c-green">FLAT</span>: your headphones are now flat.</li>
+  <li>Click the CORRECTION knob to turn it off and on again and hear the difference. Off and on play at the same level, so the comparison is fair.</li>
+  <li><b>Before you export</b>, turn the plugin off if it sits on the master. True Listen is for <b>listening</b>, not for printing into your mix.</li>
+</ol>
+<div class="tip"><b>TIP</b>Your headphones may sound "strange" at first, especially if you have used them for a long time. Listen to a few songs you know well for 10–15 minutes and your ears will get used to the flat sound.</div>
+
+<!-- 3 -->
+<h2 id="where">Where to put the plugin</h2>
+<p>True Listen corrects the sound <b>going into your headphones</b>, so it must be <b>last</b>, after every other plugin. There are two ways:</p>
+<div class="table-wrap"><table>
+  <tr><th>Where</th><th>Why</th><th>Remember</th></tr>
+  <tr><td><b>A listening bus</b> (recommended)<br>Studio One: Listen Bus · Cubase, Nuendo: Control Room · Reaper: Monitoring FX</td><td>Only affects your headphones. Your exports never contain the correction.</td><td>Not every DAW has one.</td></tr>
+  <tr><td><b>Last slot of the master</b></td><td>Works in every DAW.</td><td><b>Turn the plugin off before you export</b> (bounce, export, mixdown).</td></tr>
+</table></div>
+<div class="note"><b>NOTE</b>Turn the plugin off when you listen on speakers. The correction is made for the chosen headphones only; on speakers it would make the sound wrong.</div>
+<p>The plugin has <b>zero latency</b>, so you can leave it on while recording. It is also very light, about 0.25% of one CPU core.</p>
+
+<!-- 4 -->
+<h2 id="screen">What's on the screen</h2>
+<figure><img src="img/main.jpg" alt="LTA True Listen main window"><figcaption>The main window.</figcaption></figure>
+<div class="table-wrap"><table>
+  <tr><th>Where</th><th>What</th></tr>
+  <tr><td>Top</td><td>Headphone menu, window size.</td></tr>
+  <tr><td>Left: <span class="ui">HEADPHONE</span></td><td>Graph of the headphone, the correction and what you hear.</td></tr>
+  <tr><td>Middle: <span class="ui">CORRECTION</span></td><td>Correction on/off knob, light and status <span class="c-green">FLAT</span> / BYPASS.</td></tr>
+  <tr><td>Right: <span class="ui">SAFE HEADROOM</span></td><td>ON / OFF button, amount knob, warning light and the current level drop.</td></tr>
+  <tr><td>Bottom</td><td>Version and <span class="ui">PEAK</span>, the peak level at the plugin output.</td></tr>
+</table></div>
+
+<!-- 5 -->
+<h2 id="headphone">HEADPHONE: choose your headphones</h2>
+<p>Click the headphone name at the top to open the list. Headphones are grouped by brand: hover a brand, then pick the model.</p>
+<ul>
+  <li>Choose the <b>exact model</b> you are wearing. Models from the same brand can sound very different.</li>
+  <li>The line under the name shows where the measurement comes from, for example <b>MEASUREMENT: ORATORY1990</b>.</li>
+  <li>Each project remembers the chosen headphones.</li>
+</ul>
+
+<!-- 6 -->
+<h2 id="graph">Reading the graph</h2>
+<figure><img src="img/graph.jpg" alt="HEADPHONE graph"><figcaption>Three curves. Across: frequency (low on the left, high on the right). Up and down: dB.</figcaption></figure>
+<div class="table-wrap"><table>
+  <tr><th>Curve</th><th>Meaning</th></tr>
+  <tr><td><b>HEADPHONE</b> (grey)</td><td>How the headphones play on their own. Above 0 they have too much, below 0 too little.</td></tr>
+  <tr><td><span class="c-acc">CORRECTION</span> (orange)</td><td>How much the plugin changes each frequency. It is the mirror image of the headphone curve.</td></tr>
+  <tr><td><span class="c-green">WHAT YOU HEAR</span> (green)</td><td>What actually reaches your ears. With correction on it is almost a straight line: the headphones are flat.</td></tr>
+</table></div>
+<p>Click a curve's name in the legend to <b>hide or show</b> it. With correction off, the orange curve fades and the green curve follows the headphone curve.</p>
+
+<!-- 7 -->
+<h2 id="correction">CORRECTION: on, off</h2>
+<figure class="crop-s pair"><div><img src="img/correction-off.jpg" alt="CORRECTION off"><img src="img/correction-on.jpg" alt="CORRECTION on"></div><figcaption>Left: OFF (BYPASS). Right: ON (FLAT), green light lit.</figcaption></figure>
+<ul>
+  <li>The knob has two positions only: <span class="ui">OFF</span> on the left, <span class="ui">ON</span> on the right. <b>Click the knob</b> and it turns to the other one.</li>
+  <li><span class="c-green">FLAT</span>: correcting, the headphones play flat. <b>BYPASS</b>: not correcting, you hear the headphones as they are.</li>
+  <li>Off and on play at <b>the same level</b> (the same Safe Headroom drop). You compare the tone itself and are not fooled by whichever side is louder.</li>
+  <li><b>NO PROFILE</b>: no headphones chosen yet; audio passes through unchanged.</li>
+</ul>
+<p>The correction uses <b>minimum phase</b> filters: no latency and no pre-ringing.</p>
+
+<!-- 8 -->
+<h2 id="headroom">SAFE HEADROOM: never clips</h2>
+<p>To make the headphones flat, the correction has to <b>raise</b> some frequencies (for example where the headphones lack bass). If your mix is already close to 0 dB, the raised part can clip. Safe Headroom turns the whole output down by exactly the amount raised, so it never clips.</p>
+<figure class="crop-s"><img src="img/headroom.jpg" alt="SAFE HEADROOM"><figcaption>Safe Headroom on, the knob at the recommendation (green triangle), green light.</figcaption></figure>
+<ul>
+  <li><span class="ui">ON</span> / <span class="ui">OFF</span>: click to switch. When you turn it on, the knob goes to the <b>recommendation</b> for the chosen headphones, marked by the <b>green triangle</b> on the knob's ring. It equals the largest boost of the correction.</li>
+  <li><b>Knob</b>: turn for more or less, from 0 to 12 dB. <b>LEVEL</b> under the ON button shows how far the output is turned down.</li>
+  <li><b>Changing headphones</b> while it is on: the knob follows the new recommendation and keeps whatever you added or removed.</li>
+</ul>
+<div class="table-wrap"><table>
+  <tr><th>Light under the knob</th><th>Meaning</th></tr>
+  <tr><td><span class="c-green">Green</span></td><td>Enough headroom, it cannot clip.</td></tr>
+  <tr><td><span class="c-warn">Amber</span></td><td>Less than the recommendation. Loud mixes may clip.</td></tr>
+  <tr><td><span class="c-red">Flashing red</span></td><td>The output is clipping. Turn the knob up or switch Safe Headroom on.</td></tr>
+</table></div>
+<figure class="crop-s pair"><div><img src="img/headroom-low.jpg" alt="Less than the recommendation"><img src="img/headroom-clip.jpg" alt="Off and clipping"></div><figcaption>Left: less than the recommendation, amber light. Right: Safe Headroom off and clipping, CLIP in red.</figcaption></figure>
+<p>With Safe Headroom off, the knob is dimmed and the level reads <b>FULL</b> (no drop). If the output goes over 0 dB it reads <span class="c-red">CLIP</span>.</p>
+<div class="tip"><b>TIP</b>A few dB quieter is normal. Turn up your audio interface or headphone amp to make up for it instead of switching Safe Headroom off.</div>
+
+<!-- 9 -->
+<h2 id="more">Window size, updates</h2>
+<ul>
+  <li><b>Window size:</b> click the percentage at the top right and choose 70%, 85%, 100%, 125% or 150%. Small laptop screens suit the smaller sizes, large screens the bigger ones.</li>
+  <li><b>Updates:</b> when a new version is out, the top bar shows an "Update" label with the version number. Click it to download and install. You can also update with LTA Hub.</li>
+  <li><b>PEAK</b> at the bottom right: the peak level at the plugin output. A red number means it is over 0 dB.</li>
+</ul>
+
+<!-- 10 -->
+<h2 id="faq">FAQ</h2>
+<h3>Should True Listen stay on when I export?</h3>
+<p>No. The plugin corrects your headphones only. Left in an export, it would "un-correct" your mix on every other system. Put it on a listening bus, or turn it off before you export.</p>
+<h3>It sounds quieter when I switch it on?</h3>
+<p>That is Safe Headroom turning the output down so it does not clip. Correction off and on stay at the same level, so the comparison is still fair. Turn up your headphone volume to make up for it.</p>
+<h3>It sounds strange, less bass or less bright than before?</h3>
+<p>Usually that is the headphones' old colour going away. Listen to a few songs you know for 10–15 minutes so your ears adjust. The graph shows where your headphones had too much or too little.</p>
+<h3>My headphones are not in the list?</h3>
+<p>Don't pick a model that is "close": every model sounds different. Send the model name to Luân Trần Audio so it can be added in a later release.</p>
+<h3>Where do the headphone measurements come from?</h3>
+<p>From the public measurements of oratory1990 (made on a standard GRAS rig), collected by the AutoEQ project. Luân Trần Audio computes the correction curves from them against the LTA Studio target, based on the Harman over-ear 2018 target. Details are in CREDITS.txt in the profile folder.</p>
+<h3>What about wireless or noise-cancelling headphones?</h3>
+<p>Bluetooth headphones add their own latency and often process the sound inside (noise cancelling, app EQ). For accurate results, use wired headphones and switch off any EQ in the headphones' app.</p>
+<h3>Can I use it for speakers?</h3>
+<p>This version corrects headphones only. Room and speaker correction (measured with a microphone) will come in a later release.</p>
+<h3>Does it add latency or use much CPU?</h3>
+<p>No latency, so you can use it while recording. About 0.25% of one CPU core.</p>
+
+<footer>LTA True Listen · Luân Trần Audio · User manual for version 1.0.1</footer>
+</div>
+</body>
+</html>
