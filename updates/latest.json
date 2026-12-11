@@ -1,7 +1,7 @@
 {
   "version": "2.2.6",
   "notes": "- Sửa lỗi fader track và bus trong project Ableton bị lệch khỏi 0 dB.",
-  "pub_date": "2026-12-11T12:58:32.712Z",
+  "pub_date": "2026-12-11T13:03:48.407Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm5IT2pVcUVMeWhmK1dBdy9NallZQTZud1pIQmRzcFlYYjRONk1BZzlPM1VINnY4MjhCbWEvVnVKSzI2VDQyVStPbC82bDcyNnhDejBWZzh2Vm1XZVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkzOTA5CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuNgozVVlNbGNNYitpRFk4TE54TklpZHlJdVJMRXc1TXpEb3IwN2E5ZFg2U0JNUGg2bk56Zmo2amZBeHkvY1pqZ3g0MDlFN0lURWhvTFQrSFF2V0tkSHlDQT09Cg==",
@@ -10,6 +10,10 @@
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm5IT2pVcUVMeWhmK1dBdy9NallZQTZud1pIQmRzcFlYYjRONk1BZzlPM1VINnY4MjhCbWEvVnVKSzI2VDQyVStPbC82bDcyNnhDejBWZzh2Vm1XZVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkzOTA5CWZpbGU6TWl4IFJlYWR5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuNgozVVlNbGNNYitpRFk4TE54TklpZHlJdVJMRXc1TXpEb3IwN2E5ZFg2U0JNUGg2bk56Zmo2amZBeHkvY1pqZ3g0MDlFN0lURWhvTFQrSFF2V0tkSHlDQT09Cg==",
       "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.6_mac_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmcvcHhqeUJlYU11VFdwRWV1VjlpWEFMU2ZzOXJ1Ky9qdkF6eFltTTg1ZXF3VGRqMHNwSmE3eVVITXNyenVUQmJtdEc3Ti9PSHUwdk5wQVI4Umt5WFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk0MjI3CWZpbGU6TWl4IFJlYWR5XzIuMi42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjIuNgpDc2R2T2tYVUxvemZRcDFwUkErN2NYWVhRQ291bGZ5MmRnT1JHNXljWjRDU1RwUkZvTU9wTWRhbTNDVjhHRHlzSno0ZnFOK0xvbmNWaTljZnA1ZzJDUT09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/MixReady_2.2.6_win_x64-setup.exe"
     }
   }
 }
