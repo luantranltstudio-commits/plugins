@@ -1,6 +1,6 @@
 {
   "version": "2.2.4",
-  "notes": "- Sửa lỗi: chọn thư mục mà file nằm trong thư mục con (vd. Audio Files của Logic/Pro Tools) thì quét xong lại quay về màn hình đầu. Giờ app tự tìm file .wav trong thư mục con.\n- Không thấy file WAV hoặc không có quyền đọc thư mục thì báo rõ ngay ở màn hình đầu.",
+  "notes": "- Sửa lỗi chọn thư mục bài hát xong lại quay về màn hình đầu, xảy ra trên một số máy.",
   "pub_date": "2026-12-11T09:58:14.882Z",
   "platforms": {
     "darwin-aarch64": {
