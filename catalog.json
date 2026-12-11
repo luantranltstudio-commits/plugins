@@ -151,6 +151,35 @@
       }
     },
     {
+      "id": "lta-truelisten",
+      "soon": true,
+      "name": "LTA True Listen",
+      "kind": "plugin",
+      "icon": "headphones",
+      "color": "#ff5a3c",
+      "category": {
+        "vi": "Listening Correction",
+        "en": "Listening Correction"
+      },
+      "tagline": {
+        "vi": "",
+        "en": ""
+      },
+      "description": {
+        "vi": "Sắp ra mắt.",
+        "en": "Coming soon."
+      },
+      "formats": [],
+      "bundle": "LTA True Listen",
+      "feed": "updates/lta-truelisten.json",
+      "feed_kind": "plugin",
+      "pkg_ids": [
+        "com.luantranaudio.lta-truelisten.vst3",
+        "com.luantranaudio.lta-truelisten.au",
+        "com.luantranaudio.lta-truelisten.profiles"
+      ]
+    },
+    {
       "id": "nhap",
       "soon": true,
       "name": "LTA Compose",
