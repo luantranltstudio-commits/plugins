@@ -222,11 +222,12 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 
 <!-- 5c -->
 <h2 id="comp">COMP: bus compression for the whole mix</h2>
-<figure class="crop-xs"><img src="img/comp.jpg" alt="The COMP section"><figcaption>The COMP module: mode buttons at the top, the VU meter, the Threshold knob and BYPASS button, and the Attack, Release and Ratio knobs at the bottom.</figcaption></figure>
+<figure class="crop-xs"><img src="img/comp.jpg" alt="The COMP section"><figcaption>The COMP module: mode buttons at the top, the VU meter, the Threshold knob, the GR number and BYPASS button, and the Attack, Release and Ratio knobs at the bottom.</figcaption></figure>
 <p>COMP is a bus compressor: it compresses <b>the whole mix at once</b>, like the compressor mix engineers often put first on the mix bus. Everything in the song "breathes" together and the mix glues into one piece. MULTIBAND BALANCE, which comes after it, is different: it compresses each band on its own to balance the mix.</p>
 <ul>
   <li><b>Threshold knob</b> (0 to −30 dB): where compression starts. Turn it right to lower the threshold and compress more. The default is −18 dB: with the mix at the SWEET SPOT, COMP reduces about 2 dB. The three modes are calibrated so the same Threshold gives a similar amount of compression, so switching modes does not make the gain reduction jump.</li>
-  <li><b>The VU meter</b> shows how many dB COMP is reducing, with a real needle. The number in its lower right corner is the same value in dB. For most songs, aim for the needle moving around 1–3 dB.</li>
+  <li><b>The VU meter</b> shows how many dB COMP is reducing, with a real needle. For most songs, aim for the needle moving around 1–3 dB.</li>
+  <li><b>The GR number</b> above the BYPASS button shows the same thing in red LED digits, for example −3.5 dB. It rises at once and falls back gently, so it is easy to read.</li>
   <li><b>The plugin makes up the level automatically</b>, based on perceived loudness: lower the Threshold and the mix gets tighter without getting louder, so you hear what the compression is really doing.</li>
   <li><span class="ui">BYPASS</span> button: switches off just the COMP section. The latency does not change.</li>
 </ul>
@@ -355,8 +356,8 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td>Warm</td><td>Warmer, rounder, a softer top end, with some depth (COMP WARM at 45%, Depth at 20%).</td></tr>
   <tr><td>Bright &amp; Open</td><td>Brighter, airier, a little wider and deeper.</td></tr>
   <tr><td>Wide</td><td>Wider and deeper: Spread 75%, Depth 55%.</td></tr>
-  <tr><td>Loud</td><td>Dense and thick, for pop, EDM, rap (COMP DENSE at 50%).</td></tr>
-  <tr><td>Clean Loud</td><td>Very little change in tone: COMP off, light compression and saturation.</td></tr>
+  <tr><td>Dense</td><td>Dense and thick, for pop, EDM, rap (COMP DENSE at 50%).</td></tr>
+  <tr><td>Clean</td><td>Very little change in tone: COMP off, light compression and saturation.</td></tr>
 </table></div>
 <ul>
   <li><b>Presets do not change Gain or OUTPUT.</b> Gain has already been set to your song by AUTO GAIN, so changing presets does not mess up the input level.</li>
@@ -449,7 +450,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 </table></div>
 <p>CPU and latency figures were measured with Luân Trần Audio's internal benchmark tool, using 10 seconds of stereo noise, median of 7 runs.</p>
 
-<footer>LTA 2Bus · Luân Trần Audio · User manual, version 1.2.4</footer>
+<footer>LTA 2Bus · Luân Trần Audio · User manual, version 1.2.5</footer>
 </div>
 </body>
 </html>
