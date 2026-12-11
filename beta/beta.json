@@ -16,10 +16,10 @@
     },
     {
       "id": "lta2bus",
-      "version": "1.2.4",
-      "notes": "Bỏ khu LOUDNESS: cuối chuỗi chỉ còn lớp chống clip −0.1 dBFS (project cũ có vặn Push sẽ nhỏ hơn, cần to thì đặt limiter phía sau). COMP thành module lớn có đồng hồ VU riêng cho PUNCH, DENSE, WARM; Attack, Release, Ratio đưa ra ngoài. TONE thành cột dọc Air, Presence, Bass. Thử ổn thì bấm Báo lỗi, gõ OK.",
-      "macos": "beta/files/lta2bus_1.2.4_mac.pkg",
-      "windows": "beta/files/lta2bus_1.2.4_win.exe"
+      "version": "1.2.5",
+      "notes": "COMP: đồng hồ VU dẹt hơn, mặt kính có chiều sâu; thêm ô số GR đèn LED (dB đang nén) phía trên nút BYPASS. Preset Loud đổi tên thành Dense, Clean Loud thành Clean. Thử ổn thì bấm Báo lỗi, gõ OK.",
+      "macos": "beta/files/lta2bus_1.2.5_mac.pkg",
+      "windows": "beta/files/lta2bus_1.2.5_win.exe"
     }
   ]
 }
