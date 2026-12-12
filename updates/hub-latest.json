@@ -1,19 +1,15 @@
 {
-  "version": "1.2.12",
-  "notes": "New: FIX LOG in the Beta tab: testers see the bugs they reported, CHECKING or SOLVED, and the version that fixed them. Fix: a bug report could be sent twice; the report panel now shows its ID once sent and says clearly when it did not go through. Fix: in Vietnamese, the Hub showed plugin update notes in English.",
-  "pub_date": "2026-12-11T10:29:16.397Z",
+  "version": "1.2.13",
+  "notes": "Maintenance update.",
+  "pub_date": "2026-12-12T02:38:01.523Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmpMVXRpTWExVnptdFordmVoWmJJcVFKb3VibittU3ZkNWpuc1B6TWNvem95aC9PMTV0clNKZ1JJeXhNODlMNzVpK0ZuWmdVcU5HclBLU3ZzRjN2eFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg0NjQ2CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEyCmhwYmtjd1hodUZ2ZnNJUXFSeUt2TGNlVjkzMFJMdUJOQVRHbVJielVsd1QxM1RFY1JVVXNsT2pOWWFkVGlCRkVQYmtCOGdmemRBMndCSEtuSi9tTUFBPT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.12_mac_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm1UQjRWd0FJd3pRdzdlc3NJd2ZaczE5UUFSV3BrVTZjS0ZUc3o3NkUrU1c2WjE2NHJSWmpRZUltVWR5K05aK2RGWUtHTUNqOHB3L3hTd2wyRE51YlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQzMDc4CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEzCll0MnE3endYWFVXeUllbFpzS1M5OEZEQ1hEL1R0VE5HQTRPdDNpSDA3ajJaWnNBak54R09ZaGdvN3NFRFdjSFZTL04zVjBLQjNWWkVkMFdGdXRDUUFBPT0K",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.13_mac_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRmpMVXRpTWExVnptdFordmVoWmJJcVFKb3VibittU3ZkNWpuc1B6TWNvem95aC9PMTV0clNKZ1JJeXhNODlMNzVpK0ZuWmdVcU5HclBLU3ZzRjN2eFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg0NjQ2CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEyCmhwYmtjd1hodUZ2ZnNJUXFSeUt2TGNlVjkzMFJMdUJOQVRHbVJielVsd1QxM1RFY1JVVXNsT2pOWWFkVGlCRkVQYmtCOGdmemRBMndCSEtuSi9tTUFBPT0K",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.12_mac_universal.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm1RQWVIbmRGUFJrMDhPc3oxZGh0bXk2OUM5b1ZSdUM0R2ZlajBiMmJxNXR1U0xqaG10a0lmMFNNQVA1TVMvNWdDYUg2ODhDYng2MUc3bk16ekY3Z3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg0OTUzCWZpbGU6TFRBSHViXzEuMi4xMl93aW5feDY0LXNldHVwLmV4ZQpGYWpSaGxEalFvUWo1VG9IU1hWWGVIL1dXUE1ibURLdmEvTnJuRHlhSFUwS1dSbGZnTWhVVFNqbEk3NjJHMmNCU28vOVRHUmVRMFlBMU9jZnoyeEtCZz09Cg==",
-      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.12_win_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm1UQjRWd0FJd3pRdzdlc3NJd2ZaczE5UUFSV3BrVTZjS0ZUc3o3NkUrU1c2WjE2NHJSWmpRZUltVWR5K05aK2RGWUtHTUNqOHB3L3hTd2wyRE51YlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQzMDc4CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEzCll0MnE3endYWFVXeUllbFpzS1M5OEZEQ1hEL1R0VE5HQTRPdDNpSDA3ajJaWnNBak54R09ZaGdvN3NFRFdjSFZTL04zVjBLQjNWWkVkMFdGdXRDUUFBPT0K",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.13_mac_universal.app.tar.gz"
     }
   }
 }
