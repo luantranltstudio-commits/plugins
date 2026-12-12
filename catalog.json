@@ -142,6 +142,7 @@
           "88 mẫu tai nghe studio, số đo công khai của oratory1990",
           "Bật/tắt cùng âm lượng để so sánh công bằng",
           "Safe Headroom tự hạ mức để chống clip",
+          "Tự bypass khi xuất file: file giữ nguyên bài gốc",
           "Đồ thị tai nghe, correction và âm bạn nghe được",
           "Độ trễ 0, khoảng 0,25% CPU: để bật cả lúc thu"
         ],
@@ -149,6 +150,7 @@
           "88 studio headphone models, from oratory1990's public measurements",
           "Level-matched on/off for a fair comparison",
           "Safe Headroom turns the level down to protect against clipping",
+          "Bypasses itself when you export: the file gets your mix untouched",
           "See the headphone, the correction and what you hear on one graph",
           "Zero latency, about 0.25% CPU: leave it on while tracking"
         ]

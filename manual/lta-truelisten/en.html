@@ -110,7 +110,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li>Click the headphone name at the top and choose the brand and model you are wearing.</li>
   <li>The <span class="ui">CORRECTION</span> knob is at <span class="ui">ON</span>, the green light is lit and the status reads <span class="c-green">FLAT</span>: your headphones are now flat.</li>
   <li>Click the CORRECTION knob to turn it off and on again and hear the difference. Off and on play at the same level, so the comparison is fair.</li>
-  <li><b>Before you export</b>, turn the plugin off if it sits on the master. True Listen is for <b>listening</b>, not for printing into your mix.</li>
+  <li><b>When you export</b>, the plugin bypasses itself: the file gets your mix untouched. True Listen is for <b>listening</b>, not for printing into your mix. A realtime export (played and recorded) is not reported by the DAW, so turn the plugin off yourself for those.</li>
 </ol>
 <div class="tip"><b>TIP</b>Your headphones may sound "strange" at first, especially if you have used them for a long time. Listen to a few songs you know well for 10–15 minutes and your ears will get used to the flat sound.</div>
 
@@ -120,7 +120,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <div class="table-wrap"><table>
   <tr><th>Where</th><th>Why</th><th>Remember</th></tr>
   <tr><td><b>A listening bus</b> (recommended)<br>Studio One: Listen Bus · Cubase, Nuendo: Control Room · Reaper: Monitoring FX</td><td>Only affects your headphones. Your exports never contain the correction.</td><td>Not every DAW has one.</td></tr>
-  <tr><td><b>Last slot of the master</b></td><td>Works in every DAW.</td><td><b>Turn the plugin off before you export</b> (bounce, export, mixdown).</td></tr>
+  <tr><td><b>Last slot of the master</b></td><td>Works in every DAW.</td><td>Offline exports bypass it automatically. For realtime exports, <b>turn it off first</b>.</td></tr>
 </table></div>
 <div class="note"><b>NOTE</b>Turn the plugin off when you listen on speakers. The correction is made for the chosen headphones only; on speakers it would make the sound wrong.</div>
 <p>The plugin has <b>zero latency</b>, so you can leave it on while recording. It is also very light, about 0.25% of one CPU core.</p>
@@ -134,7 +134,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td>Left: <span class="ui">HEADPHONE</span></td><td>Graph of the headphone, the correction and what you hear.</td></tr>
   <tr><td>Middle: <span class="ui">CORRECTION</span></td><td>Correction on/off knob, light and status <span class="c-green">FLAT</span> / BYPASS.</td></tr>
   <tr><td>Right: <span class="ui">SAFE HEADROOM</span></td><td>ON / OFF button, amount knob, warning light and the current level drop.</td></tr>
-  <tr><td>Bottom</td><td>Version and <span class="ui">PEAK</span>, the peak level at the plugin output.</td></tr>
+  <tr><td>Bottom</td><td>Version, the <span class="ui">BYPASS WHEN EXPORTING</span> button (bypasses itself when you export) and <span class="ui">PEAK</span>, the peak level at the plugin output.</td></tr>
 </table></div>
 
 <!-- 5 -->
@@ -198,7 +198,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <!-- 10 -->
 <h2 id="faq">FAQ</h2>
 <h3>Should True Listen stay on when I export?</h3>
-<p>No. The plugin corrects your headphones only. Left in an export, it would "un-correct" your mix on every other system. Put it on a listening bus, or turn it off before you export.</p>
+<p>No. The plugin corrects your headphones only. Left in an export, it would "un-correct" your mix on every other system. So by default the plugin <b>bypasses itself when you export</b> (the <b>BYPASS WHEN EXPORTING</b> button in the middle of the bottom bar, ON by default; switch it OFF only if you really want the correction in the file). Realtime exports are not reported by the DAW: use a listening bus or turn it off before you export.</p>
 <h3>It sounds quieter when I switch it on?</h3>
 <p>That is Safe Headroom turning the output down to protect against clipping. Correction off and on stay at the same level, so the comparison is still fair. Turn up your headphone volume to make up for it.</p>
 <h3>It sounds strange, less bass or less bright than before?</h3>

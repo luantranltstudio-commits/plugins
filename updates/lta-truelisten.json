@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "notes": "Minor update.",
-  "notes_vi": "Cập nhật nhỏ.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTATrueListen_mac.pkg?v=1.0.2",
-  "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTATrueListen_win_setup.exe?v=1.0.2"
+  "version": "1.0.3",
+  "notes": "New: Bypass when exporting (button in the bottom bar, on by default). Offline exports and bounces get your mix untouched, without the correction.",
+  "notes_vi": "Mới: Bypass when exporting (nút ở thanh dưới, mặc định bật). Khi xuất file offline, file giữ nguyên bài gốc, không dính correction.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTATrueListen_mac.pkg?v=1.0.3",
+  "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTATrueListen_win_setup.exe?v=1.0.3"
 }

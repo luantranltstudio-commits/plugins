@@ -110,7 +110,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li>Bấm ô tên tai nghe ở trên cùng, chọn đúng hãng và model tai nghe bạn đang đeo.</li>
   <li>Núm <span class="ui">CORRECTION</span> đang ở <span class="ui">ON</span>, đèn xanh sáng, chữ <span class="c-green">FLAT</span>: tai nghe đã được sửa phẳng.</li>
   <li>Bấm vào núm CORRECTION để tắt rồi bật lại, nghe sự khác biệt. Tắt và bật phát cùng một âm lượng nên so sánh được công bằng.</li>
-  <li><b>Trước khi xuất file</b>, nhớ tắt plugin nếu nó nằm trên master. True Listen dùng để <b>nghe</b>, không phải để in vào bài.</li>
+  <li><b>Khi xuất file</b>, plugin tự bypass: file xuất ra giữ nguyên bài gốc. True Listen dùng để <b>nghe</b>, không phải để in vào bài. Riêng khi xuất kiểu realtime (phát thật rồi thu lại), DAW không báo đang xuất nên bạn vẫn phải tự tắt plugin.</li>
 </ol>
 <div class="tip"><b>MẸO</b>Lần đầu bật lên, bạn có thể thấy tai nghe "lạ", nhất là khi đã quen nghe nó lâu. Hãy nghe vài bài quen thuộc trong 10–15 phút để tai làm quen với âm thanh phẳng.</div>
 
@@ -120,7 +120,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <div class="table-wrap"><table>
   <tr><th>Cách</th><th>Ưu điểm</th><th>Cần nhớ</th></tr>
   <tr><td><b>Bus nghe riêng</b> (khuyên dùng)<br>Studio One: Listen Bus · Cubase, Nuendo: Control Room · Reaper: Monitoring FX</td><td>Chỉ ảnh hưởng tai nghe. File xuất ra không bao giờ bị dính correction.</td><td>Không phải DAW nào cũng có bus này.</td></tr>
-  <tr><td><b>Slot cuối của master</b></td><td>DAW nào cũng làm được.</td><td><b>Tắt plugin trước khi xuất file</b> (bounce, export, mixdown).</td></tr>
+  <tr><td><b>Slot cuối của master</b></td><td>DAW nào cũng làm được.</td><td>Xuất offline thì plugin tự bypass. Xuất realtime thì <b>tự tắt plugin trước</b>.</td></tr>
 </table></div>
 <div class="note"><b>LƯU Ý</b>Khi nghe bằng loa, hãy tắt plugin. Correction được tính riêng cho tai nghe đã chọn, bật khi nghe loa sẽ làm sai âm thanh.</div>
 <p>Plugin có <b>độ trễ 0</b> nên bạn có thể để nó bật cả lúc thu âm. Nó cũng rất nhẹ, chỉ khoảng 0,25% một nhân CPU.</p>
@@ -134,7 +134,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td>Bên trái: <span class="ui">HEADPHONE</span></td><td>Đồ thị tai nghe, correction và âm thanh bạn nghe được.</td></tr>
   <tr><td>Giữa: <span class="ui">CORRECTION</span></td><td>Núm bật, tắt correction, đèn và trạng thái <span class="c-green">FLAT</span> / BYPASS.</td></tr>
   <tr><td>Bên phải: <span class="ui">SAFE HEADROOM</span></td><td>Nút ON / OFF, núm mức hạ âm lượng, đèn báo và mức đang hạ.</td></tr>
-  <tr><td>Dưới cùng</td><td>Phiên bản và <span class="ui">PEAK</span>, mức đỉnh ở đầu ra của plugin.</td></tr>
+  <tr><td>Dưới cùng</td><td>Phiên bản, nút <span class="ui">BYPASS WHEN EXPORTING</span> (tự bypass khi xuất file) và <span class="ui">PEAK</span>, mức đỉnh ở đầu ra của plugin.</td></tr>
 </table></div>
 
 <!-- 5 -->
@@ -198,7 +198,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <!-- 10 -->
 <h2 id="faq">Câu hỏi thường gặp</h2>
 <h3>Có nên để True Listen khi xuất file?</h3>
-<p>Không. Plugin sửa riêng cho tai nghe của bạn. Nếu để trong file xuất, bài sẽ bị "sửa ngược" trên mọi hệ thống khác. Hãy đặt nó trên bus nghe riêng, hoặc tắt trước khi xuất.</p>
+<p>Không. Plugin sửa riêng cho tai nghe của bạn. Nếu để trong file xuất, bài sẽ bị "sửa ngược" trên mọi hệ thống khác. Vì vậy mặc định plugin <b>tự bypass khi xuất file</b> (nút <b>BYPASS WHEN EXPORTING</b> ở giữa thanh dưới, mặc định ON; chuyển OFF nếu bạn thật sự muốn in correction vào file). Xuất realtime thì DAW không báo, nên hãy đặt plugin trên bus nghe riêng hoặc tự tắt trước khi xuất.</p>
 <h3>Bật lên thấy nhỏ tiếng hơn?</h3>
 <p>Đó là Safe Headroom đang hạ âm lượng để chống clip. Tắt và bật correction vẫn cùng mức nên so sánh không bị ảnh hưởng. Vặn to volume tai nghe để bù.</p>
 <h3>Nghe lạ, thiếu bass hoặc thiếu sáng so với trước?</h3>
