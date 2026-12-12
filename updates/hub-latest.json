@@ -1,7 +1,7 @@
 {
   "version": "1.2.13",
   "notes": "Maintenance update.",
-  "pub_date": "2026-12-12T02:38:01.523Z",
+  "pub_date": "2026-12-12T02:41:34.870Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm1UQjRWd0FJd3pRdzdlc3NJd2ZaczE5UUFSV3BrVTZjS0ZUc3o3NkUrU1c2WjE2NHJSWmpRZUltVWR5K05aK2RGWUtHTUNqOHB3L3hTd2wyRE51YlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQzMDc4CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEzCll0MnE3endYWFVXeUllbFpzS1M5OEZEQ1hEL1R0VE5HQTRPdDNpSDA3ajJaWnNBak54R09ZaGdvN3NFRFdjSFZTL04zVjBLQjNWWkVkMFdGdXRDUUFBPT0K",
@@ -10,6 +10,10 @@
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRm1UQjRWd0FJd3pRdzdlc3NJd2ZaczE5UUFSV3BrVTZjS0ZUc3o3NkUrU1c2WjE2NHJSWmpRZUltVWR5K05aK2RGWUtHTUNqOHB3L3hTd2wyRE51YlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQzMDc4CWZpbGU6TFRBIEh1Yi5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEzCll0MnE3endYWFVXeUllbFpzS1M5OEZEQ1hEL1R0VE5HQTRPdDNpSDA3ajJaWnNBak54R09ZaGdvN3NFRFdjSFZTL04zVjBLQjNWWkVkMFdGdXRDUUFBPT0K",
       "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.13_mac_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWkRiR2xrODAyRnZNQnhMZUZuTUNuVkdndE1VUndZMCtPUEVlNUFKK1RXckFWbE5nYW1xb3VkQUl2MTdPMmxDR2lPK1BHNCtnbkl5TDNFQTBHdkNFc1VBTVYxYjBuTnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQzMjkxCWZpbGU6TFRBSHViXzEuMi4xM193aW5feDY0LXNldHVwLmV4ZQoveGpDV1pjNk03VDJ2LzVPQXQ5RkQwVmtnd2ZPWHZYbWVqWGFhQVRiZHpzVy9VRkJCUFdHWTd2eFUrWDdiTkt2aVF5TWowNDh4bFVsQ29SakcyTktCUT09Cg==",
+      "url": "https://luantranltstudio-commits.github.io/plugins/updates/LTAHub_1.2.13_win_x64-setup.exe"
     }
   }
 }
