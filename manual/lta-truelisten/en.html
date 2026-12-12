@@ -85,7 +85,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
     <li><a href="#headphone">HEADPHONE: choose your headphones</a></li>
     <li><a href="#graph">Reading the graph</a></li>
     <li><a href="#correction">CORRECTION: on, off</a></li>
-    <li><a href="#headroom">SAFE HEADROOM: never clips</a></li>
+    <li><a href="#headroom">SAFE HEADROOM: clip protection</a></li>
     <li><a href="#more">Window size, updates</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ol>
@@ -169,8 +169,8 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <p>The correction uses <b>minimum phase</b> filters: no latency and no pre-ringing.</p>
 
 <!-- 8 -->
-<h2 id="headroom">SAFE HEADROOM: never clips</h2>
-<p>To make the headphones flat, the correction has to <b>raise</b> some frequencies (for example where the headphones lack bass). If your mix is already close to 0 dB, the raised part can clip. Safe Headroom turns the whole output down by exactly the amount raised, so it never clips.</p>
+<h2 id="headroom">SAFE HEADROOM: clip protection</h2>
+<p>To make the headphones flat, the correction has to <b>raise</b> some frequencies (for example where the headphones lack bass). If your mix is already close to 0 dB, the raised part can clip. Safe Headroom turns the whole output down by exactly the amount raised, so in most cases nothing clips. With very loud masters the waveform peaks can still go about 1 dB over 0 dB. The light then flashes red: turn the knob up 1 to 2 dB more.</p>
 <figure class="crop-s"><img src="img/headroom.jpg" alt="SAFE HEADROOM"><figcaption>Safe Headroom on, the knob at the recommendation (green triangle), green light.</figcaption></figure>
 <ul>
   <li><span class="ui">ON</span> / <span class="ui">OFF</span>: click to switch. When you turn it on, the knob goes to the <b>recommendation</b> for the chosen headphones, marked by the <b>green triangle</b> on the knob's ring. It equals the largest boost of the correction.</li>
@@ -179,7 +179,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 </ul>
 <div class="table-wrap"><table>
   <tr><th>Light under the knob</th><th>Meaning</th></tr>
-  <tr><td><span class="c-green">Green</span></td><td>Enough headroom, it cannot clip.</td></tr>
+  <tr><td><span class="c-green">Green</span></td><td>At or above the recommendation.</td></tr>
   <tr><td><span class="c-warn">Amber</span></td><td>Less than the recommendation. Loud mixes may clip.</td></tr>
   <tr><td><span class="c-red">Flashing red</span></td><td>The output is clipping. Turn the knob up or switch Safe Headroom on.</td></tr>
 </table></div>
@@ -200,7 +200,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h3>Should True Listen stay on when I export?</h3>
 <p>No. The plugin corrects your headphones only. Left in an export, it would "un-correct" your mix on every other system. Put it on a listening bus, or turn it off before you export.</p>
 <h3>It sounds quieter when I switch it on?</h3>
-<p>That is Safe Headroom turning the output down so it does not clip. Correction off and on stay at the same level, so the comparison is still fair. Turn up your headphone volume to make up for it.</p>
+<p>That is Safe Headroom turning the output down to protect against clipping. Correction off and on stay at the same level, so the comparison is still fair. Turn up your headphone volume to make up for it.</p>
 <h3>It sounds strange, less bass or less bright than before?</h3>
 <p>Usually that is the headphones' old colour going away. Listen to a few songs you know for 10–15 minutes so your ears adjust. The graph shows where your headphones had too much or too little.</p>
 <h3>My headphones are not in the list?</h3>

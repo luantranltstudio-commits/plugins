@@ -141,14 +141,14 @@
         "vi": [
           "88 mẫu tai nghe studio, số đo công khai của oratory1990",
           "Bật/tắt cùng âm lượng để so sánh công bằng",
-          "Safe Headroom tự hạ mức, không bao giờ clip",
+          "Safe Headroom tự hạ mức để chống clip",
           "Đồ thị tai nghe, correction và âm bạn nghe được",
           "Độ trễ 0, khoảng 0,25% CPU: để bật cả lúc thu"
         ],
         "en": [
           "88 studio headphone models, from oratory1990's public measurements",
           "Level-matched on/off for a fair comparison",
-          "Safe Headroom turns the level down so it never clips",
+          "Safe Headroom turns the level down to protect against clipping",
           "See the headphone, the correction and what you hear on one graph",
           "Zero latency, about 0.25% CPU: leave it on while tracking"
         ]

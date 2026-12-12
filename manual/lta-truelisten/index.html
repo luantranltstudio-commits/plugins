@@ -85,7 +85,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
     <li><a href="#headphone">HEADPHONE: chọn tai nghe</a></li>
     <li><a href="#do-thi">Đọc đồ thị</a></li>
     <li><a href="#correction">CORRECTION: bật, tắt</a></li>
-    <li><a href="#headroom">SAFE HEADROOM: không bao giờ clip</a></li>
+    <li><a href="#headroom">SAFE HEADROOM: chống clip</a></li>
     <li><a href="#khac">Cỡ giao diện, cập nhật</a></li>
     <li><a href="#faq">Câu hỏi thường gặp</a></li>
   </ol>
@@ -169,8 +169,8 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <p>Correction dùng bộ lọc <b>minimum phase</b>: không có độ trễ và không có tiếng "vọng trước" (pre-ringing).</p>
 
 <!-- 8 -->
-<h2 id="headroom">SAFE HEADROOM: không bao giờ clip</h2>
-<p>Để làm phẳng, correction phải <b>nâng</b> một vài dải tần lên (ví dụ chỗ tai nghe thiếu bass). Nếu bài đã sát 0 dB, phần được nâng có thể bị clip (vỡ tiếng). Safe Headroom hạ âm lượng tổng xuống đúng bằng mức được nâng, nên không bao giờ clip.</p>
+<h2 id="headroom">SAFE HEADROOM: chống clip</h2>
+<p>Để làm phẳng, correction phải <b>nâng</b> một vài dải tần lên (ví dụ chỗ tai nghe thiếu bass). Nếu bài đã sát 0 dB, phần được nâng có thể bị clip (vỡ tiếng). Safe Headroom hạ âm lượng tổng xuống đúng bằng mức được nâng, nên phần lớn trường hợp sẽ không clip. Riêng bài đã master rất to, đỉnh sóng đôi khi vẫn nhô quá 0 dB khoảng 1 dB. Khi đó đèn đỏ nháy, bạn vặn núm thêm 1 đến 2 dB là được.</p>
 <figure class="crop-s"><img src="img/headroom.jpg" alt="SAFE HEADROOM"><figcaption>Safe Headroom đang bật, núm ở mức khuyến nghị (tam giác xanh), đèn xanh.</figcaption></figure>
 <ul>
   <li><span class="ui">ON</span> / <span class="ui">OFF</span>: bấm để bật, tắt. Khi bật, núm tự về <b>mức khuyến nghị</b> cho tai nghe đang chọn, được đánh dấu bằng <b>tam giác xanh</b> trên vòng núm. Mức này bằng mức nâng lớn nhất của correction.</li>
@@ -179,7 +179,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 </ul>
 <div class="table-wrap"><table>
   <tr><th>Đèn dưới núm</th><th>Nghĩa là</th></tr>
-  <tr><td><span class="c-green">Xanh</span></td><td>Hạ đủ, không thể clip.</td></tr>
+  <tr><td><span class="c-green">Xanh</span></td><td>Hạ bằng hoặc hơn mức khuyến nghị.</td></tr>
   <tr><td><span class="c-warn">Cam</span></td><td>Hạ ít hơn mức khuyến nghị. Bài to có thể bị clip.</td></tr>
   <tr><td><span class="c-red">Đỏ nháy</span></td><td>Đang clip ở đầu ra. Vặn núm lên hoặc bật Safe Headroom.</td></tr>
 </table></div>
@@ -200,7 +200,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h3>Có nên để True Listen khi xuất file?</h3>
 <p>Không. Plugin sửa riêng cho tai nghe của bạn. Nếu để trong file xuất, bài sẽ bị "sửa ngược" trên mọi hệ thống khác. Hãy đặt nó trên bus nghe riêng, hoặc tắt trước khi xuất.</p>
 <h3>Bật lên thấy nhỏ tiếng hơn?</h3>
-<p>Đó là Safe Headroom đang hạ âm lượng để không clip. Tắt và bật correction vẫn cùng mức nên so sánh không bị ảnh hưởng. Vặn to volume tai nghe để bù.</p>
+<p>Đó là Safe Headroom đang hạ âm lượng để chống clip. Tắt và bật correction vẫn cùng mức nên so sánh không bị ảnh hưởng. Vặn to volume tai nghe để bù.</p>
 <h3>Nghe lạ, thiếu bass hoặc thiếu sáng so với trước?</h3>
 <p>Đó thường là cái "màu" cũ của tai nghe vừa được bỏ đi. Nghe vài bài quen thuộc khoảng 10–15 phút để tai làm quen. Nhìn đồ thị để biết tai nghe của bạn vốn thừa, thiếu ở đâu.</p>
 <h3>Không thấy tai nghe của tôi trong danh sách?</h3>
