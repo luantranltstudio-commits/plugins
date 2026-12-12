@@ -9,10 +9,11 @@
     },
     {
       "id": "lta2bus",
-      "version": "1.2.6",
-      "notes": "TONE: thêm nút Δ (DELTA) để nghe riêng phần TONE thêm vào hoặc bớt đi. INPUT: núm Gain to hơn, bố cục cân đối. Từ 1.2.5: ô số GR đèn LED ở COMP, đồng hồ VU mới, preset Loud đổi tên Dense, Clean Loud thành Clean. Thử ổn thì bấm Báo lỗi, gõ OK.",
-      "macos": "beta/files/lta2bus_1.2.6_mac.pkg",
-      "windows": "beta/files/lta2bus_1.2.6_win.exe"
+      "version": "1.3.0",
+      "notes": "TONE CHECK: compare your mix's tone with hit songs, in 4 regions. True-peak ceiling: the output stays at or below -0.1 dBTP, and PEAK now reads TRUE PEAK. Stronger SPACE (Spread, Depth). Harmonics lamp in COLOR. The GR number holds its peak. Fixed a strong treble boost at 88.2-192 kHz on some systems. Works fine? Press Report a bug and type OK.",
+      "notes_vi": "KIỂM ÂM SẮC (TONE CHECK): so màu tiếng bản mix với các bài hit theo 4 dải. Trần true peak: đầu ra không vượt −0,1 dBTP, đồng hồ PEAK thành TRUE PEAK. SPACE mạnh hơn (Spread, Depth). Đèn harmonic ở COLOR. Ô số GR giữ đỉnh. Sửa lỗi dải cao bị đẩy mạnh ở 88,2–192 kHz trên một số máy. Giao diện tiếng Việt: nút Δ hết đè chữ MÀU TIẾNG. Thử ổn thì bấm Báo lỗi, gõ OK.",
+      "macos": "beta/files/lta2bus_1.3.0_mac.pkg",
+      "windows": "beta/files/lta2bus_1.3.0_win.exe"
     }
   ]
 }
