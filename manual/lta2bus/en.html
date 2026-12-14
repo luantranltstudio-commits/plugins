@@ -91,6 +91,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
     <li><a href="#layout">What is on the screen</a></li>
     <li><a href="#input">INPUT and AUTO GAIN</a></li>
     <li><a href="#tone">TONE: shaping the tone</a></li>
+    <li><a href="#tonecheck">TONE CHECK: compare with hit songs</a></li>
     <li><a href="#comp">COMP (GLUE): bus compression for the whole mix</a></li>
     <li><a href="#balance">MULTIBAND BALANCE: balancing the three bands</a></li>
     <li><a href="#color">COLOR: warmth and weight</a></li>
@@ -131,7 +132,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td><b>COLOR</b></td><td>Gentle saturation in each band.</td><td>Warmer, thicker, more body.</td></tr>
   <tr><td><b>SPACE</b></td><td>Lifts the sides of the mid and high bands (Spread) and of the low-mid band (Depth).</td><td>An open, wider top end and a deeper mix, while the centre (vocal, kick, bass) stays solid.</td></tr>
 </table></div>
-<p>At the very end, a <b>clip guard</b> keeps peaks below −0.1 dBFS. It has no knob; it only touches the rare peak that would clip (see <a href="#clipguard">Clip guard and loudness</a>).</p>
+<p>At the very end, a <b>clip guard</b> keeps peaks at or below −0.1 dBTP (true peak). It has no knob; it only touches the rare peak that would clip (see <a href="#clipguard">Clip guard and loudness</a>).</p>
 <p>LTA 2Bus is made for the <b>mix bus</b>: a song that is being mixed, not yet mastered. You can mix "into" it from the start (put the plugin on the mix bus first, then mix the tracks), or insert it near the end.</p>
 
 <!-- 3 -->
@@ -157,7 +158,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td>COMP section</td><td>The three mode buttons, the VU meter, the <b>Threshold</b> knob, a <span class="ui">BYPASS</span> button and the <b>Attack</b>, <b>Release</b> and <b>Ratio</b> knobs.</td></tr>
   <tr><td>MULTIBAND BALANCE section (centre)</td><td>The big <b>Amount</b> knob and the LOW, MID, HIGH compression bars.</td></tr>
   <tr><td>COLOR and SPACE sections (right)</td><td>The <b>Drive</b> knob and the <b>Spread</b> and <b>Depth</b> knobs, each section with its own <span class="ui">BYPASS</span> button. Under Spread and Depth is the stereo width meter.</td></tr>
-  <tr><td>Bottom bar</td><td>Version, CPU load, <b>LUFS</b>, <b>PEAK</b> and <b>OUTPUT</b>.</td></tr>
+  <tr><td>Bottom bar</td><td>Version, CPU load, the <span class="ui">TONE CHECK</span> button, <b>LUFS</b>, <b>TRUE PEAK</b> and <b>OUTPUT</b>.</td></tr>
 </table></div>
 <h3>Top bar</h3>
 <figure><img src="img/topbar.jpg" alt="Top bar."><figcaption>Top bar.</figcaption></figure>
@@ -171,7 +172,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 </ul>
 <h3>Bottom bar</h3>
 <figure><img src="img/bottombar.jpg" alt="Bottom bar."><figcaption>Bottom bar.</figcaption></figure>
-<p>On the left are the version number and the CPU load of the plugin. On the right are loudness (<b>LUFS</b>), the output peak (<b>PEAK</b>) and the <b>OUTPUT</b> level (see <a href="#meters">Reading the meters</a>).</p>
+<p>On the left are the version number and the CPU load of the plugin. In the middle is the <span class="ui">TONE CHECK</span> button (see <a href="#tonecheck">TONE CHECK</a>). On the right are loudness (<b>LUFS</b>), the output true peak (<b>TRUE PEAK</b>) and the <b>OUTPUT</b> level (see <a href="#meters">Reading the meters</a>).</p>
 <p>All your settings (knobs, A/B, the selected preset, window size) are saved with the project. Reopen the project and everything is as you left it.</p>
 
 <!-- 5 -->
@@ -222,13 +223,26 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <p><b>The Δ (DELTA) button</b> in the TONE header lets you hear only what TONE adds or removes: everything else goes silent and you hear just the difference. Useful for checking that a Bass or Air boost lands on the right part of the mix. Press it again to go back. DELTA is for listening only: it is not saved with the session and does not change your settings.</p>
 
 <!-- 5c -->
+<!-- 5b2 -->
+<h2 id="tonecheck">TONE CHECK: compare your tone with hit songs</h2>
+<figure><img src="img/tonecheck.jpg" alt="The TONE CHECK drawer"><figcaption>The TONE CHECK drawer while a song plays: HIGH-MID sits under the target, so the note suggests a little more Presence.</figcaption></figure>
+<p>The <span class="ui">TONE CHECK</span> button in the bottom bar opens a drawer under the faceplate. It measures the tonal balance of your mix (the output of LTA 2Bus) in four regions, <b>LOW</b> (20–120 Hz), <b>LOW-MID</b> (120–700 Hz), <b>HIGH-MID</b> (700 Hz–5 kHz) and <b>HIGH</b> (5–16 kHz), and compares it with a target made from hit songs in a genre.</p>
+<ul>
+  <li><b>COMPARE WITH</b>: choose the target. The menu shows how many songs each target was made from. If you use LTA Reference, its genre targets appear here too.</li>
+  <li>Play the whole song, or at least a loud chorus. The line under RESET says how much loud music has been measured; quiet parts are left out.</li>
+  <li>Each region has a green zone: the bright part is where half of the hit songs sit, the whole zone covers 80% of them. The bar is your song so far, the small ticks are the last 3 seconds. The number under each region is how far you are from the middle of the target.</li>
+  <li><b>WHAT TO DO</b>: a short suggestion for the region furthest from the target, for example which TONE knob to turn and by how much.</li>
+  <li><span class="ui">RESET</span>: start measuring again, for a new song or after big changes.</li>
+</ul>
+<p>TONE CHECK only measures: it never changes the sound. It runs only while the drawer is open, so it costs nothing when closed. Press the button again to close it.</p>
+
 <h2 id="comp">COMP: bus compression for the whole mix</h2>
 <figure class="crop-xs"><img src="img/comp.jpg" alt="The COMP section"><figcaption>The COMP module: mode buttons at the top, the VU meter, the Threshold knob, the GR number and BYPASS button, and the Attack, Release and Ratio knobs at the bottom.</figcaption></figure>
 <p>COMP is a bus compressor: it compresses <b>the whole mix at once</b>, like the compressor mix engineers often put first on the mix bus. Everything in the song "breathes" together and the mix glues into one piece. MULTIBAND BALANCE, which comes after it, is different: it compresses each band on its own to balance the mix.</p>
 <ul>
   <li><b>Threshold knob</b> (0 to −30 dB): where compression starts. Turn it right to lower the threshold and compress more. The default is −18 dB: with the mix at the SWEET SPOT, COMP reduces about 2 dB. The three modes are calibrated so the same Threshold gives a similar amount of compression, so switching modes does not make the gain reduction jump.</li>
   <li><b>The VU meter</b> shows how many dB COMP is reducing, with a real needle. For most songs, aim for the needle moving around 1–3 dB.</li>
-  <li><b>The GR number</b> above the BYPASS button shows the same thing in red LED digits, for example −3.5 dB. It rises at once and falls back gently, so it is easy to read.</li>
+  <li><b>The GR number</b> above the BYPASS button shows the same thing in red LED digits, for example −3.5 dB. It rises at once, holds the highest value for about 1.2 seconds, then falls back slowly, so it is easy to read.</li>
   <li><b>The plugin makes up the level automatically</b>, based on perceived loudness: lower the Threshold and the mix gets tighter without getting louder, so you hear what the compression is really doing.</li>
   <li><span class="ui">BYPASS</span> button: switches off just the COMP section. The latency does not change.</li>
 </ul>
@@ -287,10 +301,11 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 
 <!-- 7 -->
 <h2 id="color">COLOR: warmth and weight</h2>
-<figure class="half"><img src="img/color.jpg" alt="The COLOR section"><figcaption>The COLOR section: Drive knob and BYPASS button.</figcaption></figure>
+<figure class="half"><img src="img/color.jpg" alt="The COLOR section"><figcaption>The COLOR section: Drive knob, harmonics lamp and BYPASS button.</figcaption></figure>
 <p>COLOR is saturation: a very gentle distortion, like audio passing through analog gear. The result is a warmer, thicker mix that "sits forward", with quiet details lifted a little.</p>
 <ul>
   <li><b>Drive knob</b> (0–100): turn it up for more warmth and weight. The default is 0 (nothing added). Up to 50% the colour is subtle and hard to hear at normal volume; from 50% to 100% it gets clearly stronger, with the mid and high bands driven harder than the low band so vocals and lead instruments come forward. Turn it up until it feels right and check with COMPARE.</li>
+  <li><b>Harmonics lamp</b> (the small square next to DRIVE) shows how much harmonic colour COLOR is adding. Off: none. Green: light and safe. Green with orange flashes: the recommended thick, full sound. Mostly orange: clearly thicker. Red flashes: a lot, distortion may be audible.</li>
   <li>The saturation works <b>on each band separately</b> (low, mid, high), both <b>before and after</b> the compressor. Because the bands are split, a loud bass does not smear distortion into the vocal or the top end, so the sound stays clean even with Drive turned up.</li>
   <li><span class="ui">BYPASS</span> button: switches off just the COLOR section so you can hear the difference. A lit button means COLOR is off, and the Drive knob dims. The plugin's latency does not change when you press it, so you can toggle it freely during playback.</li>
 </ul>
@@ -301,12 +316,12 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <figure class="half"><img src="img/space.jpg" alt="The SPACE section"><figcaption>The SPACE section: Spread knob, Depth knob, BYPASS button and stereo width meter.</figcaption></figure>
 <p>SPACE only touches the <b>sides</b> of the mix. The centre (vocal, kick, bass, snare) stays where it is, so the mix sounds the same in mono.</p>
 <ul>
-  <li><b>Spread knob</b> (0–100): lifts the sides of the mid and high bands. The top end opens up and gets wider. The default is 0: SPACE changes nothing until you turn it up.</li>
-  <li><b>Depth knob</b> (0–100): lifts the sides of the <b>low-mid</b> band (centred around 300 Hz, from about 130 Hz to 700 Hz), by up to +6 dB. This is the "stereo shuffling" technique used by classic recording engineers: the body of the instruments spreads out to the sides, giving the mix depth and a sense of room instead of width only in the top end. The default is 0.</li>
+  <li><b>Spread knob</b> (0–100): lifts the sides of the mid and high bands (up to about +4 dB on the mids and +7 dB on the highs). The top end opens up and gets wider. The default is 0: SPACE changes nothing until you turn it up.</li>
+  <li><b>Depth knob</b> (0–100): lifts the sides of the <b>low-mid</b> band (centred around 300 Hz, from about 130 Hz to 700 Hz), by up to +9 dB. This is the "stereo shuffling" technique used by classic recording engineers: the body of the instruments spreads out to the sides, giving the mix depth and a sense of room instead of width only in the top end. The default is 0.</li>
   <li><span class="ui">BYPASS</span> button: switches off both Spread and Depth, like the COLOR bypass.</li>
 </ul>
 <h3>Width meter</h3>
-<p>The row of LEDs under the two knobs shows <b>how wide the output is</b>. A mono signal lights only the centre LED; the wider the mix, the further the LEDs spread to both sides.</p>
+<p>The row of LEDs under the two knobs shows <b>how wide the output is</b>. The wider the mix, the further the LEDs spread to both sides. When the sound is mono (a mono track or mono file), the meter shows <span class="ui">MONO</span> in the middle: SPACE has nothing to widen then.</p>
 <ul>
   <li><span class="c-green">Green</span>: normal width. A typical mix lights about 4 green LEDs on each side.</li>
   <li><span class="c-acc">Orange</span>: quite wide.</li>
@@ -315,7 +330,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 
 <!-- 9 -->
 <h2 id="clipguard">Clip guard and loudness</h2>
-<p>At the very end of the chain there is a <b>clip guard</b>: it keeps the output peaks <b>below −0.1 dBFS</b>, including peaks that fall between two samples (true peaks). It has no knob and is always on. On a mix at the sweet spot it does nothing at all; it only catches the odd peak that would otherwise clip.</p>
+<p>At the very end of the chain there is a <b>clip guard</b>: it keeps the output <b>at or below −0.1 dBTP</b>: true peaks, including the peaks that fall between two samples, the way a true-peak meter reads them. It has no knob and is always on. On a mix at the sweet spot it does nothing at all; it only catches the odd peak that would otherwise clip.</p>
 <p><b>Why there is no loudness knob any more:</b> on a mix bus, the final loudness is always set by a limiter at the mastering stage. Squeezing the mix here would only take away room the mastering limiter needs. So LTA 2Bus focuses on the sound (balance, glue, colour, width) and leaves loudness to mastering.</p>
 <ul>
   <li>Want to check how loud the mix is? Read <b>LUFS</b> in the bottom bar, or put <b>LTA Meter</b> after LTA 2Bus.</li>
@@ -376,7 +391,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td>LOW, MID, HIGH</td><td>MULTIBAND BALANCE section</td><td>How many dB each band is being compressed (0–3 dB). The green box is where a balanced mix sits. See <a href="#balance">MULTIBAND BALANCE</a>.</td></tr>
   <tr><td>Width</td><td>SPACE section</td><td>How wide the output is. Red means check in mono. See <a href="#space">SPACE</a>.</td></tr>
   <tr><td>LUFS</td><td>Bottom bar</td><td>Loudness of <b>the last 3 seconds</b> at the output (short-term). Handy for a quick comparison with a reference track.</td></tr>
-  <tr><td>PEAK</td><td>Bottom bar</td><td>The highest peak at the output, in dBFS, held for about 1.5 seconds so you can read it.</td></tr>
+  <tr><td>TRUE PEAK</td><td>Bottom bar</td><td>The highest true peak at the output (peaks between samples included, like a dBTP meter), held for about 1.5 seconds so you can read it.</td></tr>
   <tr><td>CPU</td><td>Bottom bar</td><td>The share of processing time the plugin is using (on one CPU core).</td></tr>
 </table></div>
 <h3>OUTPUT</h3>
@@ -385,7 +400,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li>Lowering OUTPUT is the safe way to match levels with the plugins after it, or to leave headroom for mastering.</li>
   <li>Raising OUTPUT above 0 dB can push peaks over 0 dBFS. If you want the song louder, use a limiter after the plugin.</li>
 </ul>
-<div class="tip"><b>TIP</b>This plugin has no integrated (whole-song) LUFS or detailed true-peak meter. To measure the whole song carefully before release, put <b>LTA Meter</b> at the end of the mix bus, after LTA 2Bus.</div>
+<div class="tip"><b>TIP</b>This plugin has no integrated (whole-song) LUFS meter. To measure the whole song carefully before release, put <b>LTA Meter</b> at the end of the mix bus, after LTA 2Bus.</div>
 
 <!-- 13 -->
 <h2 id="tips">Tips</h2>
@@ -425,15 +440,15 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <h3>I turn Amount but do not hear much difference?</h3>
 <p>The input may be too low (orange input lamp, TURN UP). Get the input to SWEET SPOT first. Also, MULTIBAND BALANCE is designed to compress softly, to even things out rather than "squash", so the difference is usually clearest in how tight the drums feel and how well the mix holds together, not in how loud it is.</p>
 <h3>Will the plugin clip my mix?</h3>
-<p>No. The clip guard at the end keeps the output peaks below −0.1 dBFS. Only raising OUTPUT above 0 dB can make peaks go over.</p>
+<p>No. The clip guard at the end keeps the output at or below −0.1 dBTP (true peak). Only raising OUTPUT above 0 dB can make peaks go over.</p>
 <h3>Can I use LTA 2Bus for mastering?</h3>
 <p>LTA 2Bus is designed and tuned for the mix bus, on songs that are not yet mastered. On a song that is already mastered (already loud, already limited), the plugin will squeeze far too much. Do not put it on a mastered file.</p>
 <h3>Does the plugin add latency?</h3>
-<p>Yes, about 3.8 ms. Your DAW compensates for it automatically, so everything stays in time. The latency is low enough to leave the plugin on while recording.</p>
+<p>Yes, about 4.4 ms at 48 kHz. Your DAW compensates for it automatically, so everything stays in time. The latency is low enough to leave the plugin on while recording.</p>
 <h3>Does pressing a section's BYPASS cause a jump in the audio?</h3>
 <p>No. The plugin's latency stays the same when you bypass COMP, COLOR or SPACE, so you can toggle them freely during playback.</p>
 <h3>Does it work on mono tracks?</h3>
-<p>Yes, the plugin runs in both mono and stereo. On a mono track, SPACE (Spread, Depth) and the width meter have no effect.</p>
+<p>Yes, the plugin runs in both mono and stereo. On a mono track, SPACE (Spread, Depth) has no effect and the width meter shows <span class="ui">MONO</span>.</p>
 
 <!-- 16 -->
 <h2 id="specs">Specifications</h2>
@@ -442,16 +457,16 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td>Formats</td><td>Mac: VST3, AU (Apple Silicon and Intel). Windows: VST3 (64-bit).</td></tr>
   <tr><td>Channels</td><td>Stereo, mono</td></tr>
   <tr><td>CPU</td><td class="num">about 1.2% of one core at default settings (48 kHz, 512 buffer, Apple-chip Mac)</td></tr>
-  <tr><td>Latency</td><td class="num">about 3.8 ms at 48 kHz (compensated by the DAW)</td></tr>
+  <tr><td>Latency</td><td class="num">about 4.4 ms at 48 kHz (compensated by the DAW)</td></tr>
   <tr><td>Signal chain</td><td>Gain → TONE → COMP (whole mix) → linear-phase 3-band split → per band (saturation → compression → saturation, side lift) → Depth → true-peak clip guard → Output</td></tr>
-  <tr><td>Clip guard ceiling</td><td class="num">−0.1 dBFS, fixed, always on</td></tr>
+  <tr><td>Clip guard ceiling</td><td class="num">−0.1 dBTP (true peak), fixed, always on</td></tr>
   <tr><td>Saturation</td><td>4× oversampling, separate per band</td></tr>
   <tr><td>Input sweet spot</td><td class="num">−18 LUFS (±3)</td></tr>
   <tr><td>Ranges</td><td>Gain, Output: ±12 dB · COMP Threshold: 0 to −30 dB · Multiband Balance Amount, Drive, Spread, Depth: 0–100% · Bass, Presence, Air: ±6 dB · COMP Attack 0.1–30 ms, Release 0.1–1.2 s or Auto, Ratio 1.5–10:1</td></tr>
 </table></div>
 <p>CPU and latency figures were measured with Luân Trần Audio's internal benchmark tool, using 10 seconds of stereo noise, median of 7 runs.</p>
 
-<footer>LTA 2Bus · Luân Trần Audio · User manual, version 1.2.6</footer>
+<footer>LTA 2Bus · Luân Trần Audio · User manual, version 1.3.1</footer>
 </div>
 </body>
 </html>
