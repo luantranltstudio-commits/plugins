@@ -6,14 +6,6 @@
       "notes": "Bảng hợp âm mới: chọn tông ngay cạnh hợp âm; kéo thả hợp âm xuống khuông; nhấp một hợp âm trên khuông để đổi hợp âm, loại, thế đảo và xem gợi ý đi tiếp. Thêm hợp âm ly điệu, chuỗi 2-5-1 và vòng hòa âm phổ biến theo tông (bấm là chèn). Nút phát + Metronome nổi ở đáy màn hình. Thử ổn thì bấm Báo lỗi, gõ OK.",
       "macos": "beta/files/nhap_0.2.0_mac.dmg",
       "windows": "beta/files/nhap_0.2.0_win.exe"
-    },
-    {
-      "id": "lta2bus",
-      "version": "1.3.1",
-      "notes": "SPACE width meter shows MONO when the sound is mono (SPACE can't widen mono). Fixed sending bug reports from inside the plugin on some Windows systems. Also in 1.3.0: TONE CHECK, true-peak ceiling (-0.1 dBTP), TRUE PEAK meter, stronger SPACE, harmonics lamp, fixes at 88.2-192 kHz. Works fine? Press Report a bug and type OK.",
-      "notes_vi": "Đèn SPACE hiện chữ MONO khi tiếng là mono (SPACE không mở rộng được tiếng mono). Sửa lỗi không gửi được báo lỗi từ trong plugin trên một số máy Windows. Kèm các điểm mới của 1.3.0: KIỂM ÂM SẮC (TONE CHECK), trần true peak −0,1 dBTP, đồng hồ TRUE PEAK, SPACE mạnh hơn, đèn harmonic, sửa lỗi ở 88,2–192 kHz. Thử ổn thì bấm Báo lỗi, gõ OK.",
-      "macos": "beta/files/lta2bus_1.3.1_mac.pkg",
-      "windows": "beta/files/lta2bus_1.3.1_win.exe"
     }
   ]
 }
