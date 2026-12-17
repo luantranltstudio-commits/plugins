@@ -70,7 +70,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <div class="eyebrow">LUÂN TRẦN AUDIO · USER MANUAL</div>
   <h1>LTA <b>METER</b></h1>
   <p class="lead">LTA Meter tells you how loud your track is, whether it will distort, and how it fits where you are releasing it: Spotify, YouTube, Apple Music, TV and more. Put it last on your master, play the song and read the numbers. You can also watch the readings on a phone placed next to your screen.</p>
-  <div class="meta">Version 1.0.2 · Mac (VST3, AU) · Windows (VST3) · <a href="index.html">Tiếng Việt</a></div>
+  <div class="meta">Version 1.1.1 · Mac (VST3, AU) · Windows (VST3) · <a href="index.html">Tiếng Việt</a></div>
 </header>
 
 <nav class="toc">
@@ -135,26 +135,23 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <figure><img src="img/main.jpg" alt="LTA Meter main window"><figcaption>The main window while music is playing.</figcaption></figure>
 <div class="table-wrap"><table>
   <tr><th>Where</th><th>What</th></tr>
-  <tr><td>Top bar</td><td>The function buttons (see right below).</td></tr>
-  <tr><td>Next to METER</td><td><span class="c-hot">HOT</span> and <span class="c-red">CLIP</span> lamps: the signal peaks are too high.</td></tr>
-  <tr><td>Top row</td><td><b>INTEGRATED</b> (left): the most important numbers. <b>SPECTRUM</b> (right): the frequency balance.</td></tr>
-  <tr><td>Middle row</td><td><b>TRUE PEAK</b> for the left (L) and right (R) channels.</td></tr>
-  <tr><td>Bottom row</td><td><b>STEREO</b> (width, phase) and <b>HISTORY</b> (loudness over time).</td></tr>
-  <tr><td>Bottom bar</td><td>Version, the plugin's CPU use, <span class="ui">AUTO RESET</span>, <span class="ui">RESET</span>. Rest reminders also appear here.</td></tr>
+  <tr><td>Top bar</td><td>Target box, language and window size (see right below).</td></tr>
+  <tr><td>Top left</td><td><b>SPECTRUM</b>: the frequency balance. Right under it, <b>TRUE PEAK</b>: a slim strip for the left (L) and right (R) channels, with the <span class="c-hot">HOT</span> and <span class="c-red">CLIP</span> lamps next to its title.</td></tr>
+  <tr><td>Right side</td><td><b>INTEGRATED</b>: the most important numbers, as tall as SPECTRUM and TRUE PEAK together. The <span class="ui">AUTO RESET</span> and <span class="ui">RESET</span> buttons sit right under the big number.</td></tr>
+  <tr><td>Bottom row</td><td><b>STEREO</b> (width, phase, stereo image by frequency) and <b>HISTORY</b> (loudness over time).</td></tr>
+  <tr><td>Bottom bar</td><td>Version, the <span class="ui">WIRELESS</span> and <span class="ui">ANALYZE FILE</span> buttons and the plugin's CPU use. Rest reminders also appear here.</td></tr>
 </table></div>
 <h3>Top bar</h3>
 <figure><img src="img/topbar.jpg" alt="Top bar"><figcaption>The top bar.</figcaption></figure>
 <ul>
-  <li><span class="ui">WIRELESS</span>: watch the readings on a phone or iPad (see <a href="#wireless">WIRELESS</a>).</li>
-  <li><span class="ui">ANALYZE FILE</span>: measure an existing audio file (see <a href="#file">ANALYZE FILE</a>).</li>
   <li><b>Target box</b>, for example <span class="ui">Streaming −14 LUFS</span> (see <a href="#target">Choosing a target</a>).</li>
   <li><span class="ui">EN</span> / <span class="ui">VI</span>: switch the interface between English and Vietnamese.</li>
   <li><span class="ui">S</span> <span class="ui">M</span> <span class="ui">L</span>: small, medium or large window.</li>
-  <li><b>Bug icon</b> (left of WIRELESS): report a problem to Luân Trần Audio.</li>
+  <li><b>Bug icon</b> (left of the target box): report a problem to Luân Trần Audio.</li>
 </ul>
 <h3>Bottom bar</h3>
 <figure><img src="img/bottombar.jpg" alt="Bottom bar"><figcaption>The bottom bar.</figcaption></figure>
-<p>From the left: the version number, the <b>Update label</b> (only shows when a new version is available) and the plugin's CPU use. Rest reminders also appear in this bar.</p>
+<p>From the left: the version number, the <span class="ui">WIRELESS · BETA</span> button (watch the readings on a phone or iPad, see <a href="#wireless">WIRELESS</a>), the <span class="ui">ANALYZE FILE</span> button (measure an existing audio file, see <a href="#file">ANALYZE FILE</a>), the <b>Update label</b> (only shows when a new version is available) and the plugin's CPU use. Rest reminders also appear in this bar.</p>
 <p>All your settings (target, window size, rest reminder, WIRELESS sharing…) are saved with the project. Reopen the project and everything is as you left it.</p>
 
 <!-- 5 -->
@@ -170,7 +167,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td>ATSC A/85</td><td class="num">−24 LUFS</td><td class="num">−2 dBTP</td><td>Audio for US TV. Also a hard requirement.</td></tr>
   <tr><td>Loud master</td><td class="num">−8 LUFS</td><td class="num">−1 dBTP</td><td>A loud, commercial-style master (pop, EDM, rap), close to today's Spotify top-chart average.</td></tr>
 </table></div>
-<figure class="crop-s"><img src="img/integrated-loud.jpg" alt="A −8.8 LUFS master with the Streaming target"><figcaption>A −8.8 LUFS master with the Streaming target: the number turns red, and "+5.2 LU vs target" means Spotify and YouTube will turn it down about 5 dB.</figcaption></figure>
+<figure class="crop-s"><img src="img/integrated-loud.jpg" alt="A −8.0 LUFS master with the Streaming target"><figcaption>A −8.0 LUFS master with the Streaming target: the number turns red, and "+6.0 LU vs target" means Spotify and YouTube will turn it down about 6 dB.</figcaption></figure>
 <h3>Master loud, or master to −14?</h3>
 <p>Both are fine. What matters is that the song sounds good <b>after it has been turned down to the playback level</b>:</p>
 <ul>
@@ -179,12 +176,12 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li><b>Quieter than −14 LUFS:</b> YouTube and some other platforms won't turn it up, so it will sound quieter than other songs.</li>
 </ul>
 <div class="tip"><b>TIP</b>A common workflow: pick <span class="ui">Streaming</span> to see how much Spotify and YouTube will turn your song down. For a loud, commercial-style master, pick <span class="ui">Loud master</span>: Integrated turns green when the song is between −9 and −7 LUFS.</div>
-<figure class="crop-s"><img src="img/integrated-loudmaster.jpg" alt="The same −8.8 LUFS song with the Loud master target"><figcaption>The same −8.8 LUFS song with the Loud master target: the number is green, just 0.8 LU under the target.</figcaption></figure>
+<figure class="crop-s"><img src="img/integrated-loudmaster.jpg" alt="The same −8.0 LUFS song with the Loud master target"><figcaption>The same −8.0 LUFS song with the Loud master target: the number is green and reads "on target". True peak stays red because it is above the −1 dBTP ceiling.</figcaption></figure>
 
 <!-- 6 -->
 <h2 id="integrated">INTEGRATED: how loud is the song</h2>
 <figure class="crop-s"><img src="img/integrated.jpg" alt="INTEGRATED panel"><figcaption>The INTEGRATED panel.</figcaption></figure>
-<p>This is the most important panel. The big number is the <b>average loudness of everything you have played</b>, measured to the EBU R128 standard, the same way Spotify and YouTube measure your song. Silent parts (the start and end of a song) are ignored automatically, so they don't skew the number. The <span class="ui">AUTO RESET</span> and <span class="ui">RESET</span> buttons sit right on top of the panel (see <a href="#reset">RESET and AUTO RESET</a>).</p>
+<p>This is the most important panel. The big number is the <b>average loudness of everything you have played</b>, measured to the EBU R128 standard, the same way Spotify and YouTube measure your song. Silent parts (the start and end of a song) are ignored automatically, so they don't skew the number. The <span class="ui">AUTO RESET</span> and <span class="ui">RESET</span> buttons sit right under the big number (see <a href="#reset">RESET and AUTO RESET</a>).</p>
 <ul>
   <li><b>Number colour:</b>
     <ul>
@@ -194,11 +191,12 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
     </ul>
   </li>
   <li><b>The line under the number:</b> how far the song is from the target. "−8.5 LU vs target" means 8.5 LU quieter than the target.</li>
-  <li><b>Top right:</b> how long the meter has been measuring. When the DAW stops, it shows <span class="c-acc">PAUSED</span> and the numbers are kept.</li>
+  <li><b>The ELAPSED row (above the big number):</b> how long the meter has been measuring, shown on the right. When the DAW stops, it shows <span class="c-acc">PAUSED</span> and the numbers are kept.</li>
 </ul>
 <p>Integrated is only accurate once you have played <b>the whole song</b>. After 20 seconds it only tells you about those 20 seconds.</p>
 
 <h3>The six readings below</h3>
+<p>The six readings sit in 2 columns and 3 rows: SHORT-TERM and MOMENTARY, TRUE PEAK and RANGE LRA, PLR and PSR.</p>
 <div class="table-wrap"><table>
   <tr><th>Reading</th><th>Tells you</th><th>When to pay attention</th></tr>
   <tr><td>SHORT-TERM</td><td>Loudness of the <b>last 3 seconds</b>. Shows how loud each section (verse, chorus) is.</td><td>Turns <span class="c-red">red</span> when that section is more than 1 LU above the target.</td></tr>
@@ -211,8 +209,9 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 
 <!-- 7 -->
 <h2 id="true-peak">TRUE PEAK: will it distort</h2>
+<p>TRUE PEAK is the slim strip right under SPECTRUM.</p>
 <p><b>True peak is the real highest point of the signal.</b> It is measured more carefully than the usual peak meter in your DAW, catching peaks that fall "between" two samples, which ordinary meters miss. Those peaks are what make audio crackle or distort on phones, Bluetooth speakers, or when Spotify and YouTube encode your file.</p>
-<figure><img src="img/truepeak-hot.jpg" alt="True peak above 0 dBTP"><figcaption>A song with true peak above 0 dBTP: the bars turn orange and the MAX numbers on the right turn red.</figcaption></figure>
+<figure><img src="img/truepeak-hot.jpg" alt="True peak above 0 dBTP"><figcaption>A song with true peak above 0 dBTP: the bars reach the orange and red zones, the HOT and CLIP lamps light up and the numbers on the right turn red.</figcaption></figure>
 <ul>
   <li><b>The L and R bars</b> run from −21 to +3 dBTP. The highest segment is held for 2 seconds so you can see it.</li>
   <li><b>Colours:</b>
@@ -225,6 +224,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li><b>The number next to each bar:</b> the highest peak of that channel since the last reset, coloured the same way.</li>
 </ul>
 <h3>HOT and CLIP lamps</h3>
+<p>The two lamps sit next to the TRUE PEAK title.</p>
 <ul>
   <li><span class="c-hot">HOT</span> lights up when a peak goes above the target's ceiling. With Streaming, for example, it lights above −1 dBTP.</li>
   <li><span class="c-red">CLIP</span> flashes when a peak reaches or goes above 0 dBTP.</li>
@@ -234,12 +234,35 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <!-- 8 -->
 <h2 id="spectrum">SPECTRUM: lows, mids and highs</h2>
 <p>The spectrum shows how much energy the song has in each frequency range: <b>lows on the left (bass, kick), mids in the middle (vocals, guitars), highs on the right (hi-hats, brightness)</b>. The graph is scaled the way the ear hears, so a balanced song slopes gently down from left to right. A bump means that range is too strong; a dip means it is lacking.</p>
-<figure><img src="img/spectrum.jpg" alt="SPECTRUM panel"><figcaption>The SPECTRUM panel, with the SLOW, MAX, SONG and HOLD buttons at the top right.</figcaption></figure>
+<figure><img src="img/spectrum.jpg" alt="SPECTRUM panel"><figcaption>The SPECTRUM panel: L+R, SLOPE, dB and the expand button at the top left; SLOW, MAX, SONG and HOLD at the top right.</figcaption></figure>
 <ul>
   <li><b>Red-orange fill:</b> the spectrum of what is playing now.</li>
   <li><b>Cream line (SONG):</b> the average spectrum of the <b>whole song</b> since the last reset. It doesn't jump with each section, so use it to judge the overall balance.</li>
-  <li><b>Hover over the graph</b> to see the frequency and level at that point.</li>
+  <li><b>Hover over the graph</b> to see the frequency, the musical note and the level at that point. For example, "141 Hz C#3 +33¢" means 141 Hz is close to C#3, 33 cents above it. Handy for finding which note a bass or kick rings at.</li>
 </ul>
+<h3>The buttons at the top left</h3>
+<p>Click a button to go to the next choice. Right-click to go back.</p>
+<div class="table-wrap"><table>
+  <tr><th>Button</th><th>What it does</th></tr>
+  <tr><td><span class="ui">L+R</span> / <span class="ui">M/S</span> / <span class="ui">L/R</span></td><td>How the spectrum is shown.
+    <ul>
+      <li><b>L+R:</b> one curve for the whole song, as before.</li>
+      <li><b>M/S:</b> two curves. <span class="c-acc">MID</span> (orange) is the centre, <b>SIDE</b> (grey-blue) is the sides. Shows which ranges are wide: the closer SIDE gets to MID, the wider that range is.</li>
+      <li><b>L/R:</b> two curves, LEFT and RIGHT. Shows which side has too much or too little in which range.</li>
+    </ul>
+  </td></tr>
+  <tr><td><span class="ui">SLOPE 0</span> / <span class="ui">3</span> / <span class="ui">4.5</span></td><td>How much the graph is tilted, in dB per octave, pivoting at 1 kHz.
+    <ul>
+      <li><b>SLOPE 3:</b> the default, the same look as earlier versions. Pink noise reads flat.</li>
+      <li><b>SLOPE 4.5:</b> like many popular spectrum analysers; the highs are lifted a little.</li>
+      <li><b>SLOPE 0:</b> no tilt. The highs look much lower than with the other two.</li>
+    </ul>
+  </td></tr>
+  <tr><td><span class="ui">48 dB</span> / <span class="ui">72 dB</span> / <span class="ui">96 dB</span></td><td>The dB range shown on the graph. 48 dB shows small differences clearly. 96 dB also shows very quiet sounds.</td></tr>
+  <tr><td>Expand button (four corner brackets)</td><td>Enlarges SPECTRUM over the whole plugin window for a closer look. Click it again or press ESC to go back.</td></tr>
+</table></div>
+<p>The MAX and SONG lines always follow L+R. In M/S and L/R, the bottom of the graph says "SONG = L+R" as a reminder. When you hover in M/S or L/R, you see two levels: M and S, or L and R.</p>
+<figure><img src="img/spectrum-big.jpg" alt="Expanded SPECTRUM in M/S with SLOPE 4.5, hovering over the bass peak"><figcaption>SPECTRUM expanded, M/S, SLOPE 4.5. Hovering over the bass peak: 40 Hz, note E1, MID far louder than SIDE, so the bass sits tight in the centre.</figcaption></figure>
 <h3>The buttons at the top right</h3>
 <div class="table-wrap"><table>
   <tr><th>Button</th><th>What it does</th></tr>
@@ -248,11 +271,12 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td><span class="ui">SONG</span></td><td>Shows or hides the whole-song average line.</td></tr>
   <tr><td><span class="ui">HOLD</span></td><td>Freezes the graph so you can look closely. Clicking the graph does the same.</td></tr>
 </table></div>
+<p>All these choices are saved with the project. The WIRELESS view on your phone still shows the L+R spectrum, as before.</p>
 
 <!-- 9 -->
 <h2 id="stereo">STEREO: width and phase</h2>
 <p>This panel checks two things: whether the song is a sensible width, and whether anything will disappear on mono speakers (phone speakers, small Bluetooth speakers).</p>
-<figure class="crop-s"><img src="img/stereo.jpg" alt="STEREO panel"><figcaption>The STEREO panel: the circle on the left, CORRELATION and BALANCE on the right.</figcaption></figure>
+<figure><img src="img/stereo.jpg" alt="STEREO panel"><figcaption>The STEREO panel: the circle on the left, the stereo image by frequency on the right, CORRELATION and BALANCE below it.</figcaption></figure>
 <ul>
   <li><b>The circle:</b> a picture of the stereo sound.
     <ul>
@@ -270,11 +294,22 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   </li>
   <li><b>BALANCE:</b> which side is louder, and by how many dB. Past 1.5 dB the bar turns red-orange.</li>
 </ul>
+<h3>Stereo image by frequency</h3>
+<p>The circle and CORRELATION tell you how wide the whole song is. The <b>STEREO IMAGE BY FREQUENCY</b> panel tells you where <b>each frequency range</b> sits and how wide it is.</p>
+<ul>
+  <li><b>Left to right:</b> frequency, from low to high (marked at 100, 1k, 10k).</li>
+  <li><b>Each range is a vertical stroke.</b> The bright mark on it is where that range is panned: L at the top, C in the middle, R at the bottom.</li>
+  <li><b>The stroke's height is its width.</b> A single dot is mono. A stroke as tall as the box is fully wide.</li>
+  <li><span class="c-red">Red</span>: that range is out of phase. In mono it will vanish or drop.</li>
+  <li><b>Dim stroke:</b> that range is quiet, so it matters less.</li>
+</ul>
+<p>The readings are averaged over about 1 second, so the strokes don't jump around too fast.</p>
+<div class="tip"><b>TIP</b>In a tight mix, bass and kick are usually a single dot at C. The highs (hi-hats, reverb, pads) can be wider. If a range turns red, check the phase of the instruments in that range, then listen in mono.</div>
 
 <!-- 10 -->
 <h2 id="history">HISTORY: loudness over time</h2>
 <p>This graph draws the song's loudness over time. You can see at a glance which section jumps up or drops away from the rest.</p>
-<figure><img src="img/history.jpg" alt="HISTORY panel"><figcaption>The HISTORY panel. The time window ("1 min") is shown at the top left.</figcaption></figure>
+<figure class="crop-s"><img src="img/history.jpg" alt="HISTORY panel"><figcaption>The HISTORY panel. The time window ("1 min") is shown at the top left.</figcaption></figure>
 <ul>
   <li>Thick line: Short-term (3-second loudness).</li>
   <li>Thin line: Momentary (0.4-second loudness).</li>
@@ -285,7 +320,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <!-- 11 -->
 <h2 id="reset">RESET and AUTO RESET</h2>
 <p>The meter <b>follows your DAW's transport</b>. While playing, it measures. When you stop, it pauses (showing PAUSED) and keeps its numbers. Press play again and it carries on.</p>
-<figure class="crop-s"><img src="img/integrated.jpg" alt="AUTO RESET and RESET buttons on top of the INTEGRATED panel"><figcaption>AUTO RESET and RESET sit on top of the INTEGRATED panel.</figcaption></figure>
+<figure class="crop-s"><img src="img/integrated.jpg" alt="AUTO RESET and RESET buttons under the big number in the INTEGRATED panel"><figcaption>AUTO RESET and RESET sit right under the big number in the INTEGRATED panel.</figcaption></figure>
 <ul>
   <li><span class="ui">RESET</span>: clears everything and starts over: Integrated, LRA, highest true peak, History, and the MAX and SONG lines.</li>
   <li><span class="ui">AUTO RESET</span>: when its light is on, the meter resets every time you press play. Handy if you always listen from the top after each change.</li>
@@ -376,8 +411,8 @@ If you clicked Deny by mistake, the phone won't be able to open the page. See th
 <ul>
   <li><b>Window size:</b> <span class="ui">S</span> (small, 80%), <span class="ui">M</span> (medium, 100%), <span class="ui">L</span> (large, 125%) at the top right. Use S on a small laptop screen and L on a large display.</li>
   <li><b>Language:</b> the <span class="ui">EN</span> / <span class="ui">VI</span> button in the top bar switches the interface between English and Vietnamese. The choice is shared by all LTA plugins.</li>
-  <li><b>Updates:</b> when a new version is out, the top bar shows an "Update" label with the version number. Click it to download and install. You can also update through LTA Hub.</li>
-  <li><b>Bug reports:</b> click the bug icon in the top bar (left of WIRELESS), describe the problem and click send.
+  <li><b>Updates:</b> when a new version is out, the bottom bar shows an "Update" label with the version number. Click it to download and install. You can also update through LTA Hub.</li>
+  <li><b>Bug reports:</b> click the bug icon in the top bar (left of the target box), describe the problem and click send.
     <ul>
       <li>The plugin attaches a screenshot of its window. You can add up to 3 images (with the add-image button or by dragging them in).</li>
       <li>The report automatically includes the plugin version, your operating system, DAW, sample rate and buffer size, so Luân Trần Audio can track the problem down faster. You don't need to type these yourself.</li>
@@ -387,7 +422,7 @@ If you clicked Deny by mistake, the phone won't be able to open the page. See th
 
 <!-- 16 -->
 <h2 id="faq">FAQ</h2>
-<h3>Integrated isn't moving and the top right says PAUSED?</h3>
+<h3>Integrated isn't moving and the row above the big number says PAUSED?</h3>
 <p>The meter only measures while your DAW is playing, so press play. If it still doesn't move while playing, press RESET or reopen the plugin.</p>
 <h3>My number is different from what Spotify or YouTube reports?</h3>
 <p>The platforms measure the whole file; the meter only measures what you played. Turn on AUTO RESET and play the song from start to finish before comparing. Faster: export the file and use <span class="ui">ANALYZE FILE</span>.</p>
@@ -406,7 +441,7 @@ If you clicked Deny by mistake, the phone won't be able to open the page. See th
 <h3>Does the plugin change my sound?</h3>
 <p>No. LTA Meter only measures. Audio passes through untouched, with no latency.</p>
 
-<footer>LTA Meter · Luân Trần Audio · User manual, version 1.0.2</footer>
+<footer>LTA Meter · Luân Trần Audio · User manual, version 1.1.1</footer>
 </div>
 </body>
 </html>

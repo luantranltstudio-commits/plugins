@@ -70,7 +70,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <div class="eyebrow">LUÂN TRẦN AUDIO · HƯỚNG DẪN SỬ DỤNG</div>
   <h1>LTA <b>METER</b></h1>
   <p class="lead">LTA Meter cho bạn biết bài nhạc đang to cỡ nào, có bị vỡ tiếng không và có hợp với nơi bạn sắp phát hành (Spotify, YouTube, Apple Music, truyền hình…) không. Đặt plugin ở cuối master, phát bài và đọc số. Bạn cũng có thể xem số đo trên điện thoại đặt cạnh màn hình.</p>
-  <div class="meta">Phiên bản 1.0.2 · Mac (VST3, AU) · Windows (VST3) · <a href="en.html">English</a></div>
+  <div class="meta">Phiên bản 1.1.1 · Mac (VST3, AU) · Windows (VST3) · <a href="en.html">English</a></div>
 </header>
 
 <nav class="toc">
@@ -135,26 +135,23 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <figure><img src="img/main.jpg" alt="Giao diện chính LTA Meter"><figcaption>Giao diện chính khi đang phát nhạc.</figcaption></figure>
 <div class="table-wrap"><table>
   <tr><th>Vị trí</th><th>Có gì</th></tr>
-  <tr><td>Thanh trên cùng</td><td>Các nút chức năng (xem ngay bên dưới).</td></tr>
-  <tr><td>Cạnh chữ METER</td><td>Đèn <span class="c-hot">HOT</span> và <span class="c-red">CLIP</span>: báo đỉnh tín hiệu đang quá cao.</td></tr>
-  <tr><td>Hàng trên</td><td><b>INTEGRATED</b> (bên trái): bảng số quan trọng nhất. <b>SPECTRUM</b> (bên phải): dải tần của bài.</td></tr>
-  <tr><td>Hàng giữa</td><td><b>TRUE PEAK</b> của kênh trái (L) và phải (R).</td></tr>
-  <tr><td>Hàng dưới</td><td><b>STEREO</b> (độ rộng, pha) và <b>HISTORY</b> (độ to theo thời gian).</td></tr>
-  <tr><td>Thanh dưới cùng</td><td>Phiên bản, mức CPU plugin đang dùng, <span class="ui">AUTO RESET</span>, <span class="ui">RESET</span>. Khi tới giờ nghỉ, lời nhắc cũng hiện ở đây.</td></tr>
+  <tr><td>Thanh trên cùng</td><td>Ô chọn target, ngôn ngữ, cỡ giao diện (xem ngay bên dưới).</td></tr>
+  <tr><td>Bên trái, trên</td><td><b>SPECTRUM</b>: dải tần của bài. Ngay dưới là <b>TRUE PEAK</b>, một dải mỏng cho kênh trái (L) và phải (R), có đèn <span class="c-hot">HOT</span> và <span class="c-red">CLIP</span> cạnh tiêu đề.</td></tr>
+  <tr><td>Bên phải</td><td><b>INTEGRATED</b>: bảng số quan trọng nhất, cao bằng cả SPECTRUM và TRUE PEAK. Hai nút <span class="ui">AUTO RESET</span> và <span class="ui">RESET</span> nằm ngay dưới số to.</td></tr>
+  <tr><td>Hàng dưới</td><td><b>STEREO</b> (độ rộng, pha, ảnh stereo theo tần số) và <b>HISTORY</b> (độ to theo thời gian).</td></tr>
+  <tr><td>Thanh dưới cùng</td><td>Phiên bản, nút <span class="ui">WIRELESS</span> và <span class="ui">ANALYZE FILE</span>, mức CPU plugin đang dùng. Khi tới giờ nghỉ, lời nhắc cũng hiện ở đây.</td></tr>
 </table></div>
 <h3>Thanh trên cùng</h3>
 <figure><img src="img/topbar.jpg" alt="Thanh trên cùng."><figcaption>Thanh trên cùng.</figcaption></figure>
 <ul>
-  <li><span class="ui">WIRELESS</span>: xem số đo trên điện thoại, iPad (mục <a href="#wireless">WIRELESS</a>).</li>
-  <li><span class="ui">ANALYZE FILE</span>: đo một file nhạc có sẵn (mục <a href="#file">ANALYZE FILE</a>).</li>
   <li><b>Ô chọn target</b>, ví dụ <span class="ui">Streaming −14 LUFS</span> (mục <a href="#target">Chọn target</a>).</li>
   <li><span class="ui">EN</span> / <span class="ui">VI</span>: đổi ngôn ngữ giao diện giữa tiếng Anh và tiếng Việt.</li>
   <li><span class="ui">S</span> <span class="ui">M</span> <span class="ui">L</span>: cỡ giao diện nhỏ, vừa, lớn.</li>
-  <li><b>Biểu tượng con bọ</b> (bên trái nút WIRELESS): báo lỗi cho Luân Trần Audio.</li>
+  <li><b>Biểu tượng con bọ</b> (bên trái ô chọn target): báo lỗi cho Luân Trần Audio.</li>
 </ul>
 <h3>Thanh dưới cùng</h3>
 <figure><img src="img/bottombar.jpg" alt="Thanh dưới cùng."><figcaption>Thanh dưới cùng.</figcaption></figure>
-<p>Từ trái sang: số phiên bản, <b>nhãn Update</b> (chỉ hiện khi có bản mới) và mức CPU plugin đang dùng. Khi tới giờ nghỉ, lời nhắc nghỉ cũng hiện ở thanh này.</p>
+<p>Từ trái sang: số phiên bản, nút <span class="ui">WIRELESS · BETA</span> (xem số đo trên điện thoại, iPad, mục <a href="#wireless">WIRELESS</a>), nút <span class="ui">ANALYZE FILE</span> (đo một file nhạc có sẵn, mục <a href="#file">ANALYZE FILE</a>), <b>nhãn Update</b> (chỉ hiện khi có bản mới) và mức CPU plugin đang dùng. Khi tới giờ nghỉ, lời nhắc nghỉ cũng hiện ở thanh này.</p>
 <p>Mọi thiết lập của bạn (target, cỡ giao diện, nhắc nghỉ, chia sẻ WIRELESS…) được lưu cùng project. Mở lại project là mọi thứ như cũ.</p>
 
 <!-- 5 -->
@@ -170,7 +167,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td>ATSC A/85</td><td class="num">−24 LUFS</td><td class="num">−2 dBTP</td><td>Làm tiếng cho truyền hình chuẩn Mỹ. Cũng bắt buộc đúng target.</td></tr>
   <tr><td>Loud master</td><td class="num">−8 LUFS</td><td class="num">−1 dBTP</td><td>Master to theo kiểu bài thương mại (pop, EDM, rap), gần mức trung bình của các bài top Spotify hiện nay.</td></tr>
 </table></div>
-<figure class="crop-s"><img src="img/integrated-loud.jpg" alt="Master −8.8 LUFS với target Streaming: số chuyển đỏ, "+5.2 LU vs target" nghĩa là Spotify, YouTube sẽ vặn bài nhỏ đi khoảng 5 dB."><figcaption>Master −8.8 LUFS với target Streaming: số chuyển đỏ, "+5.2 LU vs target" nghĩa là Spotify, YouTube sẽ vặn bài nhỏ đi khoảng 5 dB.</figcaption></figure>
+<figure class="crop-s"><img src="img/integrated-loud.jpg" alt="Master −8.0 LUFS với target Streaming: số chuyển đỏ, "+6.0 LU vs target" nghĩa là Spotify, YouTube sẽ vặn bài nhỏ đi khoảng 6 dB."><figcaption>Master −8.0 LUFS với target Streaming: số chuyển đỏ, "+6.0 LU vs target" nghĩa là Spotify, YouTube sẽ vặn bài nhỏ đi khoảng 6 dB.</figcaption></figure>
 <h3>Nên master to hay master đúng −14?</h3>
 <p>Cả hai đều được. Điều quan trọng là bài nghe hay <b>sau khi đã bị vặn về mức phát</b>:</p>
 <ul>
@@ -179,12 +176,12 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li><b>Nhỏ hơn −14 LUFS:</b> YouTube và một số nền tảng không vặn to lên, nên bài sẽ nghe nhỏ hơn bài khác.</li>
 </ul>
 <div class="tip"><b>MẸO</b>Cách dùng phổ biến: chọn <span class="ui">Streaming</span> để xem bài sẽ bị vặn nhỏ bao nhiêu trên Spotify, YouTube. Muốn master to theo kiểu bài thương mại thì chọn <span class="ui">Loud master</span>: số Integrated xanh khi bài nằm trong khoảng −9 tới −7 LUFS.</div>
-<figure class="crop-s"><img src="img/integrated-loudmaster.jpg" alt="Cùng bài −8.8 LUFS với target Loud master"><figcaption>Cùng bài −8.8 LUFS, chuyển sang target Loud master: số hiện xanh, chỉ thấp hơn target 0.8 LU.</figcaption></figure>
+<figure class="crop-s"><img src="img/integrated-loudmaster.jpg" alt="Cùng bài −8.0 LUFS với target Loud master"><figcaption>Cùng bài −8.0 LUFS, chuyển sang target Loud master: số hiện xanh, ghi "on target". True peak vẫn đỏ vì vượt ceiling −1 dBTP.</figcaption></figure>
 
 <!-- 6 -->
 <h2 id="integrated">INTEGRATED: bài to cỡ nào</h2>
 <figure class="crop-s"><img src="img/integrated.jpg" alt="Bảng INTEGRATED."><figcaption>Bảng INTEGRATED.</figcaption></figure>
-<p>Đây là bảng quan trọng nhất. Số to ở giữa là <b>độ to trung bình của cả đoạn bạn đã phát</b>, đo theo chuẩn quốc tế EBU R128, giống cách Spotify, YouTube đo bài của bạn. Những đoạn im lặng (đầu bài, cuối bài) được tự bỏ qua nên không làm sai số. Hai nút <span class="ui">AUTO RESET</span> và <span class="ui">RESET</span> nằm ngay trên đầu bảng (mục <a href="#reset">RESET và AUTO RESET</a>).</p>
+<p>Đây là bảng quan trọng nhất. Số to ở giữa là <b>độ to trung bình của cả đoạn bạn đã phát</b>, đo theo chuẩn quốc tế EBU R128, giống cách Spotify, YouTube đo bài của bạn. Những đoạn im lặng (đầu bài, cuối bài) được tự bỏ qua nên không làm sai số. Hai nút <span class="ui">AUTO RESET</span> và <span class="ui">RESET</span> nằm ngay dưới số to (mục <a href="#reset">RESET và AUTO RESET</a>).</p>
 <ul>
   <li><b>Màu của số:</b>
     <ul>
@@ -194,11 +191,12 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
     </ul>
   </li>
   <li><b>Dòng ngay dưới số:</b> bài đang cách target bao nhiêu. Ví dụ "−8.5 LU vs target" nghĩa là bài nhỏ hơn target 8,5 LU.</li>
-  <li><b>Góc phải trên:</b> thời gian đã đo. Khi DAW dừng, chỗ này hiện <span class="c-acc">PAUSED</span> và số được giữ nguyên.</li>
+  <li><b>Dòng ELAPSED (trên số to):</b> thời gian đã đo, ghi ở bên phải. Khi DAW dừng, chỗ này hiện <span class="c-acc">PAUSED</span> và số được giữ nguyên.</li>
 </ul>
 <p>Số Integrated chỉ chính xác khi bạn đã phát <b>trọn bài</b>. Mới phát 20 giây thì nó chỉ phản ánh 20 giây đó.</p>
 
 <h3>Sáu ô số bên dưới</h3>
+<p>Sáu ô xếp thành 2 cột, 3 hàng: SHORT-TERM và MOMENTARY, TRUE PEAK và RANGE LRA, PLR và PSR.</p>
 <div class="table-wrap"><table>
   <tr><th>Ô</th><th>Cho bạn biết</th><th>Khi nào cần để ý</th></tr>
   <tr><td>SHORT-TERM</td><td>Độ to của <b>3 giây vừa qua</b>. Dùng để xem từng đoạn (verse, điệp khúc) to cỡ nào.</td><td>Chuyển <span class="c-red">đỏ</span> khi đoạn đó to hơn target quá 1 LU.</td></tr>
@@ -211,8 +209,9 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 
 <!-- 7 -->
 <h2 id="true-peak">TRUE PEAK: có bị vỡ tiếng không</h2>
+<p>TRUE PEAK là dải mỏng nằm ngay dưới SPECTRUM.</p>
 <p><b>True peak là đỉnh cao nhất thật sự của tín hiệu.</b> Nó được đo kỹ hơn peak thường trong DAW, vì bắt được cả những đỉnh nằm "giữa" hai mẫu số mà meter thường bỏ sót. Những đỉnh này chính là thứ làm tiếng bị rè, vỡ khi phát trên điện thoại, loa bluetooth hoặc khi Spotify, YouTube nén file của bạn.</p>
-<figure><img src="img/truepeak-hot.jpg" alt="Một bài có true peak vượt 0 dBTP: thanh chuyển cam, số MAX bên phải màu đỏ."><figcaption>Một bài có true peak vượt 0 dBTP: thanh chuyển cam, số MAX bên phải màu đỏ.</figcaption></figure>
+<figure><img src="img/truepeak-hot.jpg" alt="Một bài có true peak vượt 0 dBTP: thanh lên tới vùng cam và đỏ, đèn HOT và CLIP sáng, số bên phải màu đỏ."><figcaption>Một bài có true peak vượt 0 dBTP: thanh lên tới vùng cam và đỏ, đèn HOT và CLIP sáng, số bên phải màu đỏ.</figcaption></figure>
 <ul>
   <li><b>Hai thanh L và R</b> chạy từ −21 tới +3 dBTP. Ô cao nhất được giữ lại 2 giây để bạn kịp nhìn.</li>
   <li><b>Màu:</b>
@@ -225,6 +224,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <li><b>Số bên phải mỗi thanh:</b> đỉnh cao nhất của kênh đó từ lúc reset. Đổi màu theo cùng quy tắc.</li>
 </ul>
 <h3>Đèn HOT và CLIP</h3>
+<p>Hai đèn nằm cạnh tiêu đề TRUE PEAK.</p>
 <ul>
   <li><span class="c-hot">HOT</span> sáng khi đỉnh vượt ceiling của target. Ví dụ với Streaming, đèn sáng khi đỉnh lên trên −1 dBTP.</li>
   <li><span class="c-red">CLIP</span> nháy khi đỉnh chạm hoặc vượt 0 dBTP.</li>
@@ -234,12 +234,35 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <!-- 8 -->
 <h2 id="spectrum">SPECTRUM: cân bằng trầm, trung, cao</h2>
 <p>Spectrum cho bạn thấy năng lượng của bài ở từng dải tần: <b>bên trái là tiếng trầm (bass, kick), giữa là tiếng trung (vocal, guitar), bên phải là tiếng cao (hi-hat, độ sáng)</b>. Đồ thị được chia theo cách tai người nghe, nên một bài cân bằng sẽ có dáng thoai thoải đi xuống từ trái sang phải. Chỗ nào nhô lên hẳn là dải đó đang dư, chỗ nào lõm xuống là đang thiếu.</p>
-<figure><img src="img/spectrum.jpg" alt="Bảng SPECTRUM, các nút SLOW, MAX, SONG, HOLD ở góc phải trên."><figcaption>Bảng SPECTRUM, các nút SLOW, MAX, SONG, HOLD ở góc phải trên.</figcaption></figure>
+<figure><img src="img/spectrum.jpg" alt="Bảng SPECTRUM: các nút L+R, SLOPE, dB và nút phóng to ở góc trái trên; SLOW, MAX, SONG, HOLD ở góc phải trên."><figcaption>Bảng SPECTRUM: các nút L+R, SLOPE, dB và nút phóng to ở góc trái trên; SLOW, MAX, SONG, HOLD ở góc phải trên.</figcaption></figure>
 <ul>
   <li><b>Vùng tô đỏ cam:</b> phổ của đoạn đang phát.</li>
   <li><b>Đường màu kem (SONG):</b> phổ trung bình của <b>cả bài</b> từ lúc reset. Đường này không nhảy theo từng đoạn, nên dùng để đánh giá cân bằng tổng thể.</li>
-  <li><b>Rê chuột lên đồ thị:</b> hiện tần số và mức tại điểm đó.</li>
+  <li><b>Rê chuột lên đồ thị:</b> hiện tần số, nốt nhạc và mức tại điểm đó. Ví dụ "141 Hz C#3 +33¢" nghĩa là 141 Hz nằm gần nốt Đô thăng (C#3), cao hơn nốt đó 33 cent. Tiện để biết tiếng bass, tiếng kick đang ngân ở nốt nào.</li>
 </ul>
+<h3>Các nút góc trái</h3>
+<p>Bấm vào nút để đổi sang lựa chọn kế tiếp. Chuột phải để quay lại lựa chọn trước.</p>
+<div class="table-wrap"><table>
+  <tr><th>Nút</th><th>Tác dụng</th></tr>
+  <tr><td><span class="ui">L+R</span> / <span class="ui">M/S</span> / <span class="ui">L/R</span></td><td>Cách xem phổ.
+    <ul>
+      <li><b>L+R:</b> một đường cho cả bài, như trước giờ.</li>
+      <li><b>M/S:</b> hai đường. <span class="c-acc">MID</span> (cam) là phần ở giữa, <b>SIDE</b> (xám xanh) là phần hai bên. Dùng để xem dải nào đang rộng: SIDE càng gần MID thì dải đó càng rộng.</li>
+      <li><b>L/R:</b> hai đường LEFT và RIGHT. Dùng để xem bên nào dư hay thiếu ở dải nào.</li>
+    </ul>
+  </td></tr>
+  <tr><td><span class="ui">SLOPE 0</span> / <span class="ui">3</span> / <span class="ui">4.5</span></td><td>Độ nghiêng của đồ thị, tính bằng dB mỗi quãng tám, xoay quanh 1 kHz.
+    <ul>
+      <li><b>SLOPE 3:</b> cách nhìn mặc định, như các bản trước. Tiếng ồn hồng (pink noise) nằm ngang.</li>
+      <li><b>SLOPE 4.5:</b> giống nhiều máy phân tích phổ phổ biến, tiếng cao được nâng lên một chút.</li>
+      <li><b>SLOPE 0:</b> không nghiêng. Tiếng cao trông thấp hơn hẳn so với hai cách kia.</li>
+    </ul>
+  </td></tr>
+  <tr><td><span class="ui">48 dB</span> / <span class="ui">72 dB</span> / <span class="ui">96 dB</span></td><td>Khoảng dB hiện trên đồ thị. 48 dB nhìn rõ chênh lệch nhỏ. 96 dB thấy được cả những tiếng rất nhỏ.</td></tr>
+  <tr><td>Nút phóng to (bốn góc vuông)</td><td>Phóng SPECTRUM ra cả cửa sổ plugin để xem kỹ. Bấm lại nút này hoặc nhấn ESC để quay về.</td></tr>
+</table></div>
+<p>Đường MAX và SONG luôn tính theo L+R. Ở chế độ M/S và L/R, góc dưới đồ thị ghi "SONG = L+R" để nhắc điều này. Khi rê chuột ở M/S hoặc L/R, bạn thấy hai mức: M và S, hoặc L và R.</p>
+<figure><img src="img/spectrum-big.jpg" alt="SPECTRUM phóng to, chế độ M/S, SLOPE 4.5, rê chuột lên đỉnh bass."><figcaption>SPECTRUM phóng to, chế độ M/S, SLOPE 4.5. Rê chuột lên đỉnh bass: 40 Hz, nốt E1, MID to hơn SIDE rất nhiều, tức bass gọn ở giữa.</figcaption></figure>
 <h3>Các nút góc phải</h3>
 <div class="table-wrap"><table>
   <tr><th>Nút</th><th>Tác dụng</th></tr>
@@ -248,11 +271,12 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   <tr><td><span class="ui">SONG</span></td><td>Hiện hoặc ẩn đường trung bình cả bài.</td></tr>
   <tr><td><span class="ui">HOLD</span></td><td>Dừng hình để xem kỹ. Bấm thẳng vào đồ thị cũng được.</td></tr>
 </table></div>
+<p>Mọi lựa chọn trên được lưu cùng project. Màn hình WIRELESS trên điện thoại vẫn hiện phổ L+R như cũ.</p>
 
 <!-- 9 -->
 <h2 id="stereo">STEREO: độ rộng và pha</h2>
 <p>Phần này giúp bạn kiểm tra hai điều: bài có rộng vừa phải không, và có bị mất tiếng khi nghe trên loa mono (loa điện thoại, loa bluetooth nhỏ) không.</p>
-<figure class="crop-s"><img src="img/stereo.jpg" alt="Bảng STEREO: ô tròn bên trái, CORRELATION và BALANCE bên phải."><figcaption>Bảng STEREO: ô tròn bên trái, CORRELATION và BALANCE bên phải.</figcaption></figure>
+<figure><img src="img/stereo.jpg" alt="Bảng STEREO: ô tròn bên trái, ẢNH STEREO THEO TẦN SỐ ở giữa, CORRELATION và BALANCE bên dưới."><figcaption>Bảng STEREO: ô tròn bên trái, ảnh stereo theo tần số bên phải, CORRELATION và BALANCE bên dưới.</figcaption></figure>
 <ul>
   <li><b>Ô tròn:</b> hình ảnh của âm thanh stereo.
     <ul>
@@ -270,11 +294,22 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
   </li>
   <li><b>BALANCE:</b> bên trái hay bên phải đang to hơn, to hơn bao nhiêu dB. Lệch quá 1,5 dB thì thanh chuyển đỏ cam.</li>
 </ul>
+<h3>Ảnh stereo theo tần số</h3>
+<p>Ô tròn và CORRELATION cho biết cả bài rộng cỡ nào. Ô <b>ẢNH STEREO THEO TẦN SỐ</b> cho biết <b>từng dải tần</b> đang nằm ở đâu và rộng cỡ nào.</p>
+<ul>
+  <li><b>Từ trái sang phải:</b> tần số, từ trầm tới cao (có mốc 100, 1k, 10k).</li>
+  <li><b>Mỗi dải tần là một vạch dọc.</b> Điểm sáng trên vạch là chỗ dải đó đang nằm: L ở trên, C ở giữa, R ở dưới.</li>
+  <li><b>Chiều cao của vạch là độ rộng.</b> Chỉ một chấm là mono. Vạch cao hết khung là rất rộng.</li>
+  <li><span class="c-red">Màu đỏ</span>: dải đó đang ngược pha. Nghe mono, dải này sẽ bị mất hoặc nhỏ đi.</li>
+  <li><b>Vạch mờ:</b> dải đó đang nhỏ tiếng, ít ảnh hưởng.</li>
+</ul>
+<p>Số đo được lấy trung bình khoảng 1 giây, nên vạch không nhảy quá nhanh.</p>
+<div class="tip"><b>MẸO</b>Bài mix gọn thường có bass, kick là một chấm nằm ở C. Tiếng cao (hi-hat, reverb, pad) có thể rộng hơn. Thấy dải nào chuyển đỏ thì kiểm tra pha của nhạc cụ ở dải đó, rồi thử nghe mono.</div>
 
 <!-- 10 -->
 <h2 id="history">HISTORY: độ to theo thời gian</h2>
 <p>Đồ thị vẽ độ to của bài theo thời gian. Nhìn vào là thấy ngay đoạn nào to vọt lên hay tụt hẳn xuống so với phần còn lại.</p>
-<figure><img src="img/history.jpg" alt="Bảng HISTORY. Khung thời gian ("1 min") ở góc trên bên trái."><figcaption>Bảng HISTORY. Khung thời gian ("1 min") ở góc trên bên trái.</figcaption></figure>
+<figure class="crop-s"><img src="img/history.jpg" alt="Bảng HISTORY. Khung thời gian ("1 min") ở góc trên bên trái."><figcaption>Bảng HISTORY. Khung thời gian ("1 min") ở góc trên bên trái.</figcaption></figure>
 <ul>
   <li>Đường đậm: Short-term (độ to 3 giây).</li>
   <li>Đường mảnh: Momentary (độ to 0,4 giây).</li>
@@ -285,7 +320,7 @@ footer { color: var(--dim); font-size: 13px; margin-top: 48px; border-top: 1px s
 <!-- 11 -->
 <h2 id="reset">RESET và AUTO RESET</h2>
 <p>Meter <b>chạy theo nút play của DAW</b>. Đang phát thì đo. Dừng thì tạm ngưng (hiện PAUSED) và giữ nguyên số. Phát tiếp thì đo nối vào.</p>
-<figure class="crop-s"><img src="img/integrated.jpg" alt="Nút AUTO RESET và RESET trên đầu bảng INTEGRATED."><figcaption>Nút AUTO RESET và RESET trên đầu bảng INTEGRATED. Khi giao diện tiếng Việt, hai nút ghi TỰ ĐO LẠI và ĐO LẠI.</figcaption></figure>
+<figure class="crop-s"><img src="img/integrated.jpg" alt="Nút AUTO RESET và RESET ngay dưới số to trong bảng INTEGRATED."><figcaption>Nút AUTO RESET và RESET nằm ngay dưới số to trong bảng INTEGRATED. Khi giao diện tiếng Việt, hai nút ghi TỰ ĐO LẠI và ĐO LẠI.</figcaption></figure>
 <ul>
   <li><span class="ui">RESET</span>: xoá hết để đo lại từ đầu, gồm Integrated, LRA, true peak cao nhất, History, đường MAX và SONG.</li>
   <li><span class="ui">AUTO RESET</span>: khi đèn bật, mỗi lần bạn bấm play, meter tự reset. Hợp với thói quen nghe lại bài từ đầu sau mỗi lần chỉnh.</li>
@@ -376,8 +411,8 @@ Nếu lỡ chọn từ chối, điện thoại sẽ không mở được trang. 
 <ul>
   <li><b>Cỡ giao diện:</b> <span class="ui">S</span> (nhỏ, 80%), <span class="ui">M</span> (vừa, 100%), <span class="ui">L</span> (lớn, 125%) ở góc phải trên. Màn hình laptop nhỏ thì dùng S, màn hình lớn dùng L.</li>
   <li><b>Ngôn ngữ:</b> nút <span class="ui">EN</span> / <span class="ui">VI</span> ở thanh trên đổi giao diện giữa tiếng Anh và tiếng Việt. Lựa chọn này dùng chung cho các plugin LTA. Manual này ghi tên nút bằng tiếng Anh.</li>
-  <li><b>Cập nhật:</b> khi có bản mới, thanh trên hiện nhãn "Update" kèm số phiên bản. Bấm vào để tải về và cài. Bạn cũng có thể cập nhật bằng LTA Hub.</li>
-  <li><b>Báo lỗi:</b> bấm biểu tượng con bọ trên thanh trên (bên trái nút WIRELESS), mô tả lỗi bạn gặp rồi bấm gửi.
+  <li><b>Cập nhật:</b> khi có bản mới, thanh dưới cùng hiện nhãn "Update" kèm số phiên bản. Bấm vào để tải về và cài. Bạn cũng có thể cập nhật bằng LTA Hub.</li>
+  <li><b>Báo lỗi:</b> bấm biểu tượng con bọ trên thanh trên (bên trái ô chọn target), mô tả lỗi bạn gặp rồi bấm gửi.
     <ul>
       <li>Plugin tự chụp kèm ảnh cửa sổ. Bạn thêm được tối đa 3 ảnh (bấm nút thêm ảnh hoặc kéo thả vào).</li>
       <li>Báo cáo tự gửi kèm phiên bản plugin, hệ điều hành, DAW, sample rate và buffer, để Luân Trần Audio tìm ra lỗi nhanh hơn. Bạn không cần tự ghi những thông tin này.</li>
@@ -387,7 +422,7 @@ Nếu lỡ chọn từ chối, điện thoại sẽ không mở được trang. 
 
 <!-- 16 -->
 <h2 id="faq">Câu hỏi thường gặp</h2>
-<h3>Số Integrated không chạy, góc phải ghi PAUSED?</h3>
+<h3>Số Integrated không chạy, dòng trên số to ghi PAUSED?</h3>
 <p>Meter chỉ đo khi DAW đang phát, hãy bấm play. Nếu đang phát mà vẫn không chạy, thử bấm RESET hoặc mở lại plugin.</p>
 <h3>Số của tôi khác số Spotify, YouTube báo?</h3>
 <p>Nền tảng đo cả file, còn meter chỉ đo đoạn bạn đã phát. Bật AUTO RESET, phát bài từ đầu tới hết rồi mới so. Cách nhanh hơn: xuất file rồi dùng <span class="ui">ANALYZE FILE</span>.</p>
@@ -407,7 +442,7 @@ Nếu lỡ chọn từ chối, điện thoại sẽ không mở được trang. 
 <p>Không. LTA Meter chỉ đo. Âm thanh đi qua nguyên vẹn và không bị trễ.</p>
 
 
-<footer>LTA Meter · Luân Trần Audio · Hướng dẫn sử dụng bản 1.0.2</footer>
+<footer>LTA Meter · Luân Trần Audio · Hướng dẫn sử dụng bản 1.1.1</footer>
 </div>
 </body>
 </html>
