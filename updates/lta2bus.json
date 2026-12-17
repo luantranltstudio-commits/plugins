@@ -2,6 +2,6 @@
   "version": "1.3.2",
   "notes": "GR MAX readout in COMP: shows the most gain reduction, click it to reset. Delta button in COLOR: hear only the harmonics COLOR adds.",
   "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.3.2",
-  "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_win_setup.exe?v=1.3.1",
+  "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_win_setup.exe?v=1.3.2",
   "notes_vi": "Ô GR MAX ở COMP: hiện mức nén lớn nhất, bấm vào ô để xoá. Nút Δ ở COLOR: nghe riêng phần harmonic COLOR thêm vào."
 }
