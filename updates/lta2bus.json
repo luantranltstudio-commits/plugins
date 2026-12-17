@@ -1,7 +1,7 @@
 {
-  "version": "1.3.1",
-  "notes": "Big update. New COMP glues the whole mix: PUNCH (EDM, R&B, hip-hop), DENSE (pop) and WARM (ballads), with a VU meter, Threshold knob, GR readout and Attack/Release/Ratio. New TONE: Bass, Presence, Air, plus a delta button to hear only what TONE changes. TONE CHECK: compare your mix's tone with hit songs in 4 regions. RADIO READY is now MULTIBAND BALANCE. Stronger SPACE with Depth; its meter shows MONO on mono sound. Harmonics lamp in COLOR. LOUDNESS section removed: the chain now ends in a -0.1 dBTP true-peak ceiling (old projects that used Push will be quieter; add a limiter after the plugin for more level). TRUE PEAK meter. Vietnamese interface. Fixed a strong treble boost at 88.2-192 kHz on some systems. Fixed true peak going over the ceiling on some systems. Fixed sending bug reports from inside the plugin on some Windows systems.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.3.1",
+  "version": "1.3.2",
+  "notes": "GR MAX readout in COMP: shows the most gain reduction, click it to reset. Delta button in COLOR: hear only the harmonics COLOR adds.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.3.2",
   "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_win_setup.exe?v=1.3.1",
-  "notes_vi": "Bản lớn. COMP mới nén cả bài: 3 kiểu PUNCH (EDM, R&B, hip-hop), DENSE (pop), WARM (ballad), có đồng hồ VU, núm Threshold, ô số GR, chỉnh Attack/Release/Ratio. TONE mới: Bass, Presence, Air, nút Δ để nghe riêng phần thay đổi. KIỂM ÂM SẮC (TONE CHECK): so màu tiếng bản mix với các bài hit theo 4 dải. RADIO READY đổi tên MULTIBAND BALANCE. SPACE mạnh hơn, thêm Depth, đèn hiện MONO khi tiếng mono. Đèn harmonic ở COLOR. Bỏ khu LOUDNESS: cuối chuỗi là trần true peak −0,1 dBTP (project cũ có vặn Push sẽ nhỏ hơn, cần to thì đặt limiter phía sau). Đồng hồ TRUE PEAK. Giao diện tiếng Việt. Sửa lỗi dải cao bị đẩy mạnh ở 88,2–192 kHz trên một số máy. Sửa lỗi true peak vượt trần trên một số máy. Sửa lỗi không gửi được báo lỗi từ trong plugin trên một số máy Windows."
+  "notes_vi": "Ô GR MAX ở COMP: hiện mức nén lớn nhất, bấm vào ô để xoá. Nút Δ ở COLOR: nghe riêng phần harmonic COLOR thêm vào."
 }
