@@ -120,6 +120,50 @@
       }
     },
     {
+      "id": "lta-carve",
+      "name": "LTA Carve",
+      "kind": "plugin",
+      "icon": "eq",
+      "color": "#ff5a3c",
+      "category": {
+        "vi": "Khoét beat cho vocal",
+        "en": "Vocal space on the beat"
+      },
+      "tagline": {
+        "vi": "Đặt trên beat, vocal vào sidechain: beat tự nhường chỗ cho giọng",
+        "en": "On the beat, vocal on the sidechain: the beat makes room for the voice"
+      },
+      "description": {
+        "vi": "Đặt LTA Carve trên track beat, đưa vocal vào sidechain. Carve tự khoét 32 dải tần của beat đúng chỗ giọng đang hát, giọng nổi rõ mà beat không bị nhỏ đi. Chế độ SMART chỉ khoét chỗ beat che giọng, giữ độ rộng stereo.",
+        "en": "Put LTA Carve on the beat and send the vocal to its sidechain. It carves 32 bands of the beat right where the voice sings, so the vocal comes through without turning the beat down. SMART mode only carves where the beat covers the voice and keeps the stereo width."
+      },
+      "features": {
+        "vi": [
+          "32 dải khoét theo vocal ở sidechain, màn hình xem đường khoét trực tiếp",
+          "SMART: chỉ khoét chỗ beat che giọng, giữ độ rộng stereo",
+          "Cảnh báo khi khoét quá sâu làm mỏng beat",
+          "Tối ưu CPU và độ trễ: khoảng 0,6% CPU, không thêm độ trễ"
+        ],
+        "en": [
+          "32 bands carved by the vocal on the sidechain, with a live carve display",
+          "SMART: carves only where the beat covers the voice, keeps the stereo width",
+          "Warns you when the carve gets deep enough to thin out the beat",
+          "Optimized for CPU and latency: about 0.6% CPU and zero added latency"
+        ]
+      },
+      "formats": [
+        "VST3",
+        "AU"
+      ],
+      "bundle": "LTA Carve",
+      "feed": "updates/lta-carve.json",
+      "feed_kind": "plugin",
+      "pkg_ids": [
+        "com.luantranaudio.lta-carve.vst3",
+        "com.luantranaudio.lta-carve.au"
+      ]
+    },
+    {
       "id": "lta-truelisten",
       "name": "LTA True Listen",
       "kind": "plugin",
