@@ -2,5 +2,6 @@
   "version": "0.5.2",
   "notes": "First release.",
   "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTACarve_mac.pkg?v=0.5.2",
-  "notes_vi": "Bản phát hành đầu tiên."
+  "notes_vi": "Bản phát hành đầu tiên.",
+  "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTACarve_win_setup.exe?v=0.5.2"
 }
