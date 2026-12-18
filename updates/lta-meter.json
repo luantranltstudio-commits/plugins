@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "notes": "New, cleaner look: WIRELESS and ANALYZE FILE moved to the bottom bar, HOT/CLIP lamps next to TRUE PEAK. Bigger spectrum: full-window view, M/S and L/R curves, slope 0/3/4.5 dB/oct, 48/72/96 dB range, note names on hover. New stereo image by frequency (pan, width and phase of each frequency region).",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.1.1",
+  "version": "1.1.2",
+  "notes": "Fixed the plugin failing to open in FL Studio on some Windows machines.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_mac.pkg?v=1.1.2",
   "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTAMeter_win_setup.exe?v=1.1.1",
-  "notes_vi": "Giao diện mới gọn và hiện đại hơn: WIRELESS và ANALYZE FILE chuyển xuống thanh dưới, đèn HOT/CLIP nằm cạnh TRUE PEAK. Phổ lớn hơn: phóng to cả cửa sổ, xem M/S và L/R, SLOPE 0/3/4.5 dB/oct, khoảng 48/72/96 dB, rê chuột hiện tên nốt. Thêm đồng hồ ảnh stereo theo tần số (pan, độ rộng, lệch pha của từng vùng tần số)."
+  "notes_vi": "Sửa lỗi không mở được plugin trong FL Studio trên một số máy Windows."
 }
