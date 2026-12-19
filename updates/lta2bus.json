@@ -1,7 +1,7 @@
 {
-  "version": "1.3.2",
-  "notes": "GR MAX readout in COMP: shows the most gain reduction, click it to reset. Delta button in COLOR: hear only the harmonics COLOR adds.",
-  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.3.2",
+  "version": "1.3.3",
+  "notes": "TONE CHECK now compares your mix with 728 released Vietnamese hit songs, split into the usual four regions (250 Hz, 2 kHz, 8 kHz). Removed the Δ button in COLOR.",
+  "macos": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_mac.pkg?v=1.3.3",
   "windows": "https://luantranltstudio-commits.github.io/plugins/download/LTA2Bus_win_setup.exe?v=1.3.2",
-  "notes_vi": "Ô GR MAX ở COMP: hiện mức nén lớn nhất, bấm vào ô để xoá. Nút Δ ở COLOR: nghe riêng phần harmonic COLOR thêm vào."
+  "notes_vi": "TONE CHECK giờ so bản mix với 728 bài hit Việt Nam đã phát hành, chia 4 dải theo cách quen thuộc (250 Hz, 2 kHz, 8 kHz). Bỏ nút Δ ở COLOR."
 }
